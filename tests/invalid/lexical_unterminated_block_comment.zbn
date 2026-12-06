@@ -1,0 +1,8 @@
+# Invalid: Block comment opened with #* but never closed with *#
+zubaan UnterminatedBlockComment {
+    kaam shuru() {
+        #* Ye block comment shuru hua hai
+           lekin isko band nahi kiya gaya hai
+        banao poora x = 10;
+        likho(x);
+}

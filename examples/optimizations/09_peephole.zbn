@@ -1,0 +1,11 @@
+# Optimization Demo: Peephole Optimization (Jump over Jump / Redundant Jumps)
+zubaan DemoPeephole {
+    kaam shuru() {
+        banao poora val;
+        pucho(val);
+        agar (val < 10) {
+            likho("Single digit");
+        }
+        likho("Done");
+    }
+}

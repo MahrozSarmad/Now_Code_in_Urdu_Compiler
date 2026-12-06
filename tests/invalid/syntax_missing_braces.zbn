@@ -1,0 +1,8 @@
+# Invalid: Zubaan strictly requires braces for control flow blocks
+zubaan MissingBraces {
+    kaam shuru() {
+        banao poora x = 10;
+        agar (x > 5)
+            likho("No braces"); # Error: block requires '{' and '}'
+    }
+}

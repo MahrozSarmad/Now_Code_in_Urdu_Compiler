@@ -1,0 +1,7 @@
+# Invalid: Calling a non-function variable
+zubaan CallNonFunction {
+    kaam shuru() {
+        banao poora total = 100;
+        total(1, 2); # Error: 'total' is a variable, not a function
+    }
+}

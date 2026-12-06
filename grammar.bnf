@@ -1,0 +1,247 @@
+# ==============================================================================
+# Zubaan Programming Language Grammar Specification
+# Format: Backus-Naur Form (BNF) with Stratified Precedence Levels
+# File: grammar.bnf
+# Single Source of Truth for Lexical, Syntactic, and Semantic Analysis
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Program & Top-Level Structure
+# ------------------------------------------------------------------------------
+<program> ::= "zubaan" <identifier> "{" <top_level_list> "}"
+
+<top_level_list> ::= <top_level_decl> <top_level_list>
+                   | /* empty */
+
+<top_level_decl> ::= <var_decl>
+                   | <function_decl>
+
+# ------------------------------------------------------------------------------
+# 2. Type System
+# ------------------------------------------------------------------------------
+<type> ::= <primitive_type>
+         | <array_type>
+
+<primitive_type> ::= "poora"
+                   | "asharia"
+                   | "harf"
+                   | "lafz"
+                   | "sach"
+
+<return_type> ::= <primitive_type>
+                | "khali"
+
+<array_type> ::= <primitive_type> "[" <int_literal> "]"
+
+# ------------------------------------------------------------------------------
+# 3. Declarations
+# ------------------------------------------------------------------------------
+<var_decl> ::= "banao" <type> <identifier> <var_init_opt> ";"
+
+<var_init_opt> ::= "=" <expr>
+                 | "=" <array_literal>
+                 | /* empty */
+
+<array_literal> ::= "[" <expr_list_opt> "]"
+
+<expr_list_opt> ::= <expr_list>
+                  | /* empty */
+
+<expr_list> ::= <expr> <expr_list_tail>
+
+<expr_list_tail> ::= "," <expr> <expr_list_tail>
+                   | /* empty */
+
+<function_decl> ::= "kaam" <identifier> "(" <param_list_opt> ")" <return_type_opt> <block>
+
+<param_list_opt> ::= <param_list>
+                   | /* empty */
+
+<param_list> ::= <param> <param_list_tail>
+
+<param_list_tail> ::= "," <param> <param_list_tail>
+                    | /* empty */
+
+<param> ::= <type> <identifier>
+          | <primitive_type> "[" "]" <identifier>
+
+<return_type_opt> ::= "->" <return_type>
+                    | /* empty */
+
+# ------------------------------------------------------------------------------
+# 4. Statements & Blocks
+# ------------------------------------------------------------------------------
+<block> ::= "{" <stmt_list> "}"
+
+<stmt_list> ::= <stmt> <stmt_list>
+              | /* empty */
+
+<stmt> ::= <var_decl>
+         | <assignment_stmt>
+         | <if_stmt>
+         | <switch_stmt>
+         | <for_stmt>
+         | <while_stmt>
+         | <do_while_stmt>
+         | <break_stmt>
+         | <return_stmt>
+         | <io_stmt>
+         | <expr_stmt>
+         | <block>
+
+<assignment_stmt> ::= <lvalue> <assign_op> <expr> ";"
+
+<assign_op> ::= "="
+              | "+="
+              | "-="
+              | "*="
+              | "/="
+
+<lvalue> ::= <identifier>
+           | <identifier> "[" <expr> "]"
+
+<if_stmt> ::= "agar" "(" <expr> ")" <block> <warna_agar_list> <warna_opt>
+
+<warna_agar_list> ::= "warna" "agar" "(" <expr> ")" <block> <warna_agar_list>
+                    | /* empty */
+
+<warna_opt> ::= "warna" <block>
+              | /* empty */
+
+<switch_stmt> ::= "chuno" "(" <expr> ")" "{" <case_list> <default_opt> "}"
+
+<case_list> ::= <case_clause> <case_list>
+              | /* empty */
+
+<case_clause> ::= "surat" <const_expr> ":" <stmt_list>
+
+<default_opt> ::= "baaqi" ":" <stmt_list>
+                | /* empty */
+
+<for_stmt> ::= "dohrao" "(" <for_init> ";" <for_cond> ";" <for_step> ")" <block>
+
+<for_init> ::= "banao" <type> <identifier> "=" <expr>
+             | <lvalue> <assign_op> <expr>
+             | /* empty */
+
+<for_cond> ::= <expr>
+             | /* empty */
+
+<for_step> ::= <lvalue> <assign_op> <expr>
+             | <expr>
+             | /* empty */
+
+<while_stmt> ::= "jabtak" "(" <expr> ")" <block>
+
+<do_while_stmt> ::= "karo" <block> "jabtak" "(" <expr> ")" ";"
+
+<break_stmt> ::= "roko" ";"
+
+<return_stmt> ::= "wapis" <expr_opt> ";"
+
+<expr_opt> ::= <expr>
+             | /* empty */
+
+<io_stmt> ::= "likho" "(" <expr_list_opt> ")" ";"
+            | "pucho" "(" <lvalue> ")" ";"
+
+<expr_stmt> ::= <expr> ";"
+
+# ------------------------------------------------------------------------------
+# 5. Expressions (Precedence Stratified, Left-Factored for Recursive Descent)
+# ------------------------------------------------------------------------------
+# Precedence Order (Lowest to Highest):
+# 1. Logical OR  (ya)                   [Left-associative]
+# 2. Logical AND (aur)                  [Left-associative]
+# 3. Equality    (==, !=)               [Left-associative]
+# 4. Relational  (<, <=, >, >=)         [Left-associative]
+# 5. Additive    (+, -)                 [Left-associative]
+# 6. Multiplicative (*, /, %)           [Left-associative]
+# 7. Unary Prefix (ulta, -, +, casts)   [Right-associative]
+# 8. Postfix (calls, indexing)          [Left-associative]
+# 9. Primary (literals, parens, id)     [Non-associative]
+
+<expr> ::= <logical_or_expr>
+
+<logical_or_expr> ::= <logical_and_expr> <logical_or_tail>
+
+<logical_or_tail> ::= "ya" <logical_and_expr> <logical_or_tail>
+                    | /* empty */
+
+<logical_and_expr> ::= <equality_expr> <logical_and_tail>
+
+<logical_and_tail> ::= "aur" <equality_expr> <logical_and_tail>
+                     | /* empty */
+
+<equality_expr> ::= <relational_expr> <equality_tail>
+
+<equality_tail> ::= "==" <relational_expr> <equality_tail>
+                  | "!=" <relational_expr> <equality_tail>
+                  | /* empty */
+
+<relational_expr> ::= <additive_expr> <relational_tail>
+
+<relational_tail> ::= "<" <additive_expr> <relational_tail>
+                    | "<=" <additive_expr> <relational_tail>
+                    | ">" <additive_expr> <relational_tail>
+                    | ">=" <additive_expr> <relational_tail>
+                    | /* empty */
+
+<additive_expr> ::= <multiplicative_expr> <additive_tail>
+
+<additive_tail> ::= "+" <multiplicative_expr> <additive_tail>
+                  | "-" <multiplicative_expr> <additive_tail>
+                  | /* empty */
+
+<multiplicative_expr> ::= <unary_expr> <multiplicative_tail>
+
+<multiplicative_tail> ::= "*" <unary_expr> <multiplicative_tail>
+                        | "/" <unary_expr> <multiplicative_tail>
+                        | "%" <unary_expr> <multiplicative_tail>
+                        | /* empty */
+
+<unary_expr> ::= "ulta" <unary_expr>
+               | "-" <unary_expr>
+               | "+" <unary_expr>
+               | <cast_expr>
+               | <postfix_expr>
+
+<cast_expr> ::= <primitive_type> "(" <expr> ")"
+
+<postfix_expr> ::= <primary_expr> <postfix_tail>
+
+<postfix_tail> ::= "[" <expr> "]" <postfix_tail>
+                 | "(" <arg_list_opt> ")" <postfix_tail>
+                 | /* empty */
+
+<arg_list_opt> ::= <expr_list>
+                 | /* empty */
+
+<primary_expr> ::= <identifier>
+                 | <int_literal>
+                 | <float_literal>
+                 | <char_literal>
+                 | <string_literal>
+                 | <bool_literal>
+                 | "(" <expr> ")"
+
+<const_expr> ::= <int_literal>
+               | <char_literal>
+               | <string_literal>
+               | <bool_literal>
+
+<bool_literal> ::= "sahi"
+                 | "ghalat"
+
+# ------------------------------------------------------------------------------
+# 6. Lexical Terminals (Tokens defined by regular expressions)
+# ------------------------------------------------------------------------------
+# <identifier>     ::= [A-Za-z_][A-Za-z0-9_]*  (excluding keywords)
+# <int_literal>    ::= [0-9]+
+# <float_literal>  ::= [0-9]+ "." [0-9]+
+# <char_literal>   ::= "'" ( [^'\\\n\r\t] | "\\" [nrt\\'"] ) "'"
+# <string_literal> ::= '"' ( [^"\\\n\r]   | "\\" [nrt\\'"] )* '"'
+#
+# Line comments:   # ...
+# Block comments:  #* ... *#
+# ==============================================================================

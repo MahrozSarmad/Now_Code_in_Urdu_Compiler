@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zubaan"
+version = "0.1.0"
+description = "A university compiler construction project for the Zubaan programming language in Python 3.11+"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Compiler Construction Student" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

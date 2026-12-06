@@ -1,0 +1,9 @@
+# Optimization Demo: Constant Folding & Cast Folding
+zubaan DemoConstantFolding {
+    kaam shuru() {
+        banao poora x = 10 * 5 + (100 / 4) - (15 % 4);
+        banao asharia pi = 3.14159;
+        banao poora truncated = poora(pi);
+        likho("x: ", x, "truncated: ", truncated);
+    }
+}

@@ -1,0 +1,6 @@
+# Invalid: Identifier exceeding maximum allowed length of 128 characters
+zubaan IdentifierTooLong {
+    kaam shuru() {
+        banao poora variable_naam_jo_ke_bohat_hi_zyada_lamba_hai_aur_compiler_ki_muqarrar_karda_had_se_zyada_tajawoz_kar_gaya_hai_jis_ki_waja_se_lexical_error_hoga = 42;
+    }
+}

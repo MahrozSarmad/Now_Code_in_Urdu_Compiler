@@ -1,0 +1,13 @@
+# Optimization Demo: Loop-Invariant Code Motion (LICM)
+zubaan DemoLICM {
+    kaam shuru() {
+        banao poora a = 7;
+        banao poora b = 9;
+        banao poora total = 0;
+        dohrao (banao poora i = 0; i < 10; i = i + 1) {
+            banao poora invariant = a * b;   # a and b are invariant in this loop
+            total = total + invariant + i;
+        }
+        likho("Total: ", total);
+    }
+}

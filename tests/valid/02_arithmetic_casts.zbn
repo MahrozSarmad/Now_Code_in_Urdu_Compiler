@@ -1,0 +1,13 @@
+zubaan ArithmeticAndCasts {
+    kaam shuru() {
+        banao poora a = 10;
+        banao poora b = 3;
+        banao poora c = a + b * 2 - 4 / 2 + (a % b);
+        banao asharia pi = 3.14159;
+        banao asharia widened = a;
+        banao poora truncated = poora(pi);
+        likho("c = ", c);
+        likho("widened = ", widened);
+        likho("truncated = ", truncated);
+    }
+}

@@ -1,0 +1,19 @@
+zubaan OverloadingDemo {
+    # Function overloading by parameter types
+    kaam hisab(poora x) -> poora {
+        wapis x * 2;
+    }
+
+    kaam hisab(asharia x) -> asharia {
+        wapis x * 2.5;
+    }
+
+    kaam shuru() {
+        banao poora i_val = 5;
+        banao asharia f_val = 4.0;
+        banao poora r1 = hisab(i_val);
+        banao asharia r2 = hisab(f_val);
+        likho("r1 = ", r1);
+        likho("r2 = ", r2);
+    }
+}

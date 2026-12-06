@@ -1,0 +1,9 @@
+# Invalid: 'roko' (break) used outside of any loop or switch
+zubaan BreakOutsideLoop {
+    kaam shuru() {
+        banao poora x = 5;
+        agar (x > 0) {
+            roko; # Error: 'roko' not enclosed in loop or switch
+        }
+    }
+}

@@ -1,0 +1,8 @@
+# Invalid: Missing semicolon after variable declaration
+zubaan MissingSemicolon {
+    kaam shuru() {
+        banao poora x = 5
+        banao poora y = 10;
+        likho(x + y);
+    }
+}

@@ -1,0 +1,7 @@
+# Invalid: Malformed expression syntax (operator without left operand)
+zubaan BadExpression {
+    kaam shuru() {
+        banao poora total = * 5;
+        likho(total);
+    }
+}

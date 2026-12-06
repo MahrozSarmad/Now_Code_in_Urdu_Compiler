@@ -1,0 +1,9 @@
+# Optimization Demo: Constant Propagation
+zubaan DemoConstantPropagation {
+    kaam shuru() {
+        banao poora a = 10;
+        banao poora b = 20;
+        banao poora c = a + b;
+        likho("Total: ", c);
+    }
+}

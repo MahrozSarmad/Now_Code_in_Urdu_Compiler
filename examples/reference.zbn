@@ -1,0 +1,22 @@
+zubaan Demo {
+    kaam jama(poora a, poora b) -> poora { wapis a + b; }
+
+    kaam shuru() {
+        banao poora[5] nums = [4, 8, 15, 16, 23];
+        banao poora total = 0;
+        dohrao (banao poora i = 0; i < 5; i = i + 1) {
+            total = jama(total, nums[i]);
+        }
+        agar (total > 50 aur ulta (total == 0)) { likho("Total: ", total); }
+        warna { likho("Small"); }
+
+        banao poora choice;
+        pucho(choice);
+        chuno (choice) {
+            surat 1: likho("One"); roko;
+            surat 2: likho("Two"); roko;
+            baaqi:   likho("Other");
+        }
+        karo { total = total - 10; } jabtak (total > 0);
+    }
+}

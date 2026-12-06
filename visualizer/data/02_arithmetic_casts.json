@@ -1,0 +1,2655 @@
+{
+  "metadata": {
+    "compiler": "Zubaan Compiler v1.0",
+    "source_filename": "02_arithmetic_casts.zbn",
+    "source_path": "/home/mahroz-sarmad/Desktop/cc_project/tests/valid/02_arithmetic_casts.zbn",
+    "lines_of_code": 13,
+    "exported_at": "2026-11-14T06:42:58.852292+00:00"
+  },
+  "source": {
+    "content": "zubaan ArithmeticAndCasts {\n    kaam shuru() {\n        banao poora a = 10;\n        banao poora b = 3;\n        banao poora c = a + b * 2 - 4 / 2 + (a % b);\n        banao asharia pi = 3.14159;\n        banao asharia widened = a;\n        banao poora truncated = poora(pi);\n        likho(\"c = \", c);\n        likho(\"widened = \", widened);\n        likho(\"truncated = \", truncated);\n    }\n}\n",
+    "lines": [
+      "zubaan ArithmeticAndCasts {",
+      "    kaam shuru() {",
+      "        banao poora a = 10;",
+      "        banao poora b = 3;",
+      "        banao poora c = a + b * 2 - 4 / 2 + (a % b);",
+      "        banao asharia pi = 3.14159;",
+      "        banao asharia widened = a;",
+      "        banao poora truncated = poora(pi);",
+      "        likho(\"c = \", c);",
+      "        likho(\"widened = \", widened);",
+      "        likho(\"truncated = \", truncated);",
+      "    }",
+      "}"
+    ]
+  },
+  "tokens": {
+    "count": 85,
+    "token_list": [
+      {
+        "index": 0,
+        "type": "ZUBAAN",
+        "lexeme": "zubaan",
+        "literal": null,
+        "line": 1,
+        "column": 1,
+        "length": 6,
+        "category": "Keyword"
+      },
+      {
+        "index": 1,
+        "type": "IDENTIFIER",
+        "lexeme": "ArithmeticAndCasts",
+        "literal": null,
+        "line": 1,
+        "column": 8,
+        "length": 18,
+        "category": "Identifier"
+      },
+      {
+        "index": 2,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 1,
+        "column": 27,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 3,
+        "type": "KAAM",
+        "lexeme": "kaam",
+        "literal": null,
+        "line": 2,
+        "column": 5,
+        "length": 4,
+        "category": "Keyword"
+      },
+      {
+        "index": 4,
+        "type": "IDENTIFIER",
+        "lexeme": "shuru",
+        "literal": null,
+        "line": 2,
+        "column": 10,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 5,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 2,
+        "column": 15,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 6,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 2,
+        "column": 16,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 7,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 2,
+        "column": 18,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 8,
+        "type": "BANAO",
+        "lexeme": "banao",
+        "literal": null,
+        "line": 3,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 9,
+        "type": "POORA",
+        "lexeme": "poora",
+        "literal": null,
+        "line": 3,
+        "column": 15,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 10,
+        "type": "IDENTIFIER",
+        "lexeme": "a",
+        "literal": null,
+        "line": 3,
+        "column": 21,
+        "length": 1,
+        "category": "Identifier"
+      },
+      {
+        "index": 11,
+        "type": "ASSIGN",
+        "lexeme": "=",
+        "literal": null,
+        "line": 3,
+        "column": 23,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 12,
+        "type": "INT_LITERAL",
+        "lexeme": "10",
+        "literal": 10,
+        "line": 3,
+        "column": 25,
+        "length": 2,
+        "category": "Literal"
+      },
+      {
+        "index": 13,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 3,
+        "column": 27,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 14,
+        "type": "BANAO",
+        "lexeme": "banao",
+        "literal": null,
+        "line": 4,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 15,
+        "type": "POORA",
+        "lexeme": "poora",
+        "literal": null,
+        "line": 4,
+        "column": 15,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 16,
+        "type": "IDENTIFIER",
+        "lexeme": "b",
+        "literal": null,
+        "line": 4,
+        "column": 21,
+        "length": 1,
+        "category": "Identifier"
+      },
+      {
+        "index": 17,
+        "type": "ASSIGN",
+        "lexeme": "=",
+        "literal": null,
+        "line": 4,
+        "column": 23,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 18,
+        "type": "INT_LITERAL",
+        "lexeme": "3",
+        "literal": 3,
+        "line": 4,
+        "column": 25,
+        "length": 1,
+        "category": "Literal"
+      },
+      {
+        "index": 19,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 4,
+        "column": 26,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 20,
+        "type": "BANAO",
+        "lexeme": "banao",
+        "literal": null,
+        "line": 5,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 21,
+        "type": "POORA",
+        "lexeme": "poora",
+        "literal": null,
+        "line": 5,
+        "column": 15,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 22,
+        "type": "IDENTIFIER",
+        "lexeme": "c",
+        "literal": null,
+        "line": 5,
+        "column": 21,
+        "length": 1,
+        "category": "Identifier"
+      },
+      {
+        "index": 23,
+        "type": "ASSIGN",
+        "lexeme": "=",
+        "literal": null,
+        "line": 5,
+        "column": 23,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 24,
+        "type": "IDENTIFIER",
+        "lexeme": "a",
+        "literal": null,
+        "line": 5,
+        "column": 25,
+        "length": 1,
+        "category": "Identifier"
+      },
+      {
+        "index": 25,
+        "type": "PLUS",
+        "lexeme": "+",
+        "literal": null,
+        "line": 5,
+        "column": 27,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 26,
+        "type": "IDENTIFIER",
+        "lexeme": "b",
+        "literal": null,
+        "line": 5,
+        "column": 29,
+        "length": 1,
+        "category": "Identifier"
+      },
+      {
+        "index": 27,
+        "type": "STAR",
+        "lexeme": "*",
+        "literal": null,
+        "line": 5,
+        "column": 31,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 28,
+        "type": "INT_LITERAL",
+        "lexeme": "2",
+        "literal": 2,
+        "line": 5,
+        "column": 33,
+        "length": 1,
+        "category": "Literal"
+      },
+      {
+        "index": 29,
+        "type": "MINUS",
+        "lexeme": "-",
+        "literal": null,
+        "line": 5,
+        "column": 35,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 30,
+        "type": "INT_LITERAL",
+        "lexeme": "4",
+        "literal": 4,
+        "line": 5,
+        "column": 37,
+        "length": 1,
+        "category": "Literal"
+      },
+      {
+        "index": 31,
+        "type": "SLASH",
+        "lexeme": "/",
+        "literal": null,
+        "line": 5,
+        "column": 39,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 32,
+        "type": "INT_LITERAL",
+        "lexeme": "2",
+        "literal": 2,
+        "line": 5,
+        "column": 41,
+        "length": 1,
+        "category": "Literal"
+      },
+      {
+        "index": 33,
+        "type": "PLUS",
+        "lexeme": "+",
+        "literal": null,
+        "line": 5,
+        "column": 43,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 34,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 5,
+        "column": 45,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 35,
+        "type": "IDENTIFIER",
+        "lexeme": "a",
+        "literal": null,
+        "line": 5,
+        "column": 46,
+        "length": 1,
+        "category": "Identifier"
+      },
+      {
+        "index": 36,
+        "type": "PERCENT",
+        "lexeme": "%",
+        "literal": null,
+        "line": 5,
+        "column": 48,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 37,
+        "type": "IDENTIFIER",
+        "lexeme": "b",
+        "literal": null,
+        "line": 5,
+        "column": 50,
+        "length": 1,
+        "category": "Identifier"
+      },
+      {
+        "index": 38,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 5,
+        "column": 51,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 39,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 5,
+        "column": 52,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 40,
+        "type": "BANAO",
+        "lexeme": "banao",
+        "literal": null,
+        "line": 6,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 41,
+        "type": "ASHARIA",
+        "lexeme": "asharia",
+        "literal": null,
+        "line": 6,
+        "column": 15,
+        "length": 7,
+        "category": "Keyword"
+      },
+      {
+        "index": 42,
+        "type": "IDENTIFIER",
+        "lexeme": "pi",
+        "literal": null,
+        "line": 6,
+        "column": 23,
+        "length": 2,
+        "category": "Identifier"
+      },
+      {
+        "index": 43,
+        "type": "ASSIGN",
+        "lexeme": "=",
+        "literal": null,
+        "line": 6,
+        "column": 26,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 44,
+        "type": "FLOAT_LITERAL",
+        "lexeme": "3.14159",
+        "literal": 3.14159,
+        "line": 6,
+        "column": 28,
+        "length": 7,
+        "category": "Literal"
+      },
+      {
+        "index": 45,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 6,
+        "column": 35,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 46,
+        "type": "BANAO",
+        "lexeme": "banao",
+        "literal": null,
+        "line": 7,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 47,
+        "type": "ASHARIA",
+        "lexeme": "asharia",
+        "literal": null,
+        "line": 7,
+        "column": 15,
+        "length": 7,
+        "category": "Keyword"
+      },
+      {
+        "index": 48,
+        "type": "IDENTIFIER",
+        "lexeme": "widened",
+        "literal": null,
+        "line": 7,
+        "column": 23,
+        "length": 7,
+        "category": "Identifier"
+      },
+      {
+        "index": 49,
+        "type": "ASSIGN",
+        "lexeme": "=",
+        "literal": null,
+        "line": 7,
+        "column": 31,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 50,
+        "type": "IDENTIFIER",
+        "lexeme": "a",
+        "literal": null,
+        "line": 7,
+        "column": 33,
+        "length": 1,
+        "category": "Identifier"
+      },
+      {
+        "index": 51,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 7,
+        "column": 34,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 52,
+        "type": "BANAO",
+        "lexeme": "banao",
+        "literal": null,
+        "line": 8,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 53,
+        "type": "POORA",
+        "lexeme": "poora",
+        "literal": null,
+        "line": 8,
+        "column": 15,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 54,
+        "type": "IDENTIFIER",
+        "lexeme": "truncated",
+        "literal": null,
+        "line": 8,
+        "column": 21,
+        "length": 9,
+        "category": "Identifier"
+      },
+      {
+        "index": 55,
+        "type": "ASSIGN",
+        "lexeme": "=",
+        "literal": null,
+        "line": 8,
+        "column": 31,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 56,
+        "type": "POORA",
+        "lexeme": "poora",
+        "literal": null,
+        "line": 8,
+        "column": 33,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 57,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 8,
+        "column": 38,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 58,
+        "type": "IDENTIFIER",
+        "lexeme": "pi",
+        "literal": null,
+        "line": 8,
+        "column": 39,
+        "length": 2,
+        "category": "Identifier"
+      },
+      {
+        "index": 59,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 8,
+        "column": 41,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 60,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 8,
+        "column": 42,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 61,
+        "type": "LIKHO",
+        "lexeme": "likho",
+        "literal": null,
+        "line": 9,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 62,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 9,
+        "column": 14,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 63,
+        "type": "STRING_LITERAL",
+        "lexeme": "\"c = \"",
+        "literal": "c = ",
+        "line": 9,
+        "column": 15,
+        "length": 6,
+        "category": "Literal"
+      },
+      {
+        "index": 64,
+        "type": "COMMA",
+        "lexeme": ",",
+        "literal": null,
+        "line": 9,
+        "column": 21,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 65,
+        "type": "IDENTIFIER",
+        "lexeme": "c",
+        "literal": null,
+        "line": 9,
+        "column": 23,
+        "length": 1,
+        "category": "Identifier"
+      },
+      {
+        "index": 66,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 9,
+        "column": 24,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 67,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 9,
+        "column": 25,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 68,
+        "type": "LIKHO",
+        "lexeme": "likho",
+        "literal": null,
+        "line": 10,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 69,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 10,
+        "column": 14,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 70,
+        "type": "STRING_LITERAL",
+        "lexeme": "\"widened = \"",
+        "literal": "widened = ",
+        "line": 10,
+        "column": 15,
+        "length": 12,
+        "category": "Literal"
+      },
+      {
+        "index": 71,
+        "type": "COMMA",
+        "lexeme": ",",
+        "literal": null,
+        "line": 10,
+        "column": 27,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 72,
+        "type": "IDENTIFIER",
+        "lexeme": "widened",
+        "literal": null,
+        "line": 10,
+        "column": 29,
+        "length": 7,
+        "category": "Identifier"
+      },
+      {
+        "index": 73,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 10,
+        "column": 36,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 74,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 10,
+        "column": 37,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 75,
+        "type": "LIKHO",
+        "lexeme": "likho",
+        "literal": null,
+        "line": 11,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 76,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 11,
+        "column": 14,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 77,
+        "type": "STRING_LITERAL",
+        "lexeme": "\"truncated = \"",
+        "literal": "truncated = ",
+        "line": 11,
+        "column": 15,
+        "length": 14,
+        "category": "Literal"
+      },
+      {
+        "index": 78,
+        "type": "COMMA",
+        "lexeme": ",",
+        "literal": null,
+        "line": 11,
+        "column": 29,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 79,
+        "type": "IDENTIFIER",
+        "lexeme": "truncated",
+        "literal": null,
+        "line": 11,
+        "column": 31,
+        "length": 9,
+        "category": "Identifier"
+      },
+      {
+        "index": 80,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 11,
+        "column": 40,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 81,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 11,
+        "column": 41,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 82,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 12,
+        "column": 5,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 83,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 13,
+        "column": 1,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 84,
+        "type": "EOF",
+        "lexeme": "",
+        "literal": null,
+        "line": 14,
+        "column": 1,
+        "length": 0,
+        "category": "Delimiter"
+      }
+    ]
+  },
+  "ast": {
+    "root": {
+      "node_type": "Program",
+      "line": 1,
+      "column": 1,
+      "name": "ArithmeticAndCasts",
+      "declarations": [
+        {
+          "node_type": "FunctionDecl",
+          "line": 2,
+          "column": 5,
+          "name": "shuru",
+          "params": [],
+          "return_type": "khali",
+          "body": {
+            "node_type": "Block",
+            "line": 2,
+            "column": 18,
+            "statements": [
+              {
+                "node_type": "VarDecl",
+                "line": 3,
+                "column": 9,
+                "var_type": "poora",
+                "name": "a",
+                "array_size": null,
+                "init": {
+                  "node_type": "IntLiteral",
+                  "line": 3,
+                  "column": 25,
+                  "value": 10
+                }
+              },
+              {
+                "node_type": "VarDecl",
+                "line": 4,
+                "column": 9,
+                "var_type": "poora",
+                "name": "b",
+                "array_size": null,
+                "init": {
+                  "node_type": "IntLiteral",
+                  "line": 4,
+                  "column": 25,
+                  "value": 3
+                }
+              },
+              {
+                "node_type": "VarDecl",
+                "line": 5,
+                "column": 9,
+                "var_type": "poora",
+                "name": "c",
+                "array_size": null,
+                "init": {
+                  "node_type": "BinaryExpr",
+                  "line": 5,
+                  "column": 43,
+                  "left": {
+                    "node_type": "BinaryExpr",
+                    "line": 5,
+                    "column": 35,
+                    "left": {
+                      "node_type": "BinaryExpr",
+                      "line": 5,
+                      "column": 27,
+                      "left": {
+                        "node_type": "Identifier",
+                        "line": 5,
+                        "column": 25,
+                        "name": "a"
+                      },
+                      "op": "+",
+                      "right": {
+                        "node_type": "BinaryExpr",
+                        "line": 5,
+                        "column": 31,
+                        "left": {
+                          "node_type": "Identifier",
+                          "line": 5,
+                          "column": 29,
+                          "name": "b"
+                        },
+                        "op": "*",
+                        "right": {
+                          "node_type": "IntLiteral",
+                          "line": 5,
+                          "column": 33,
+                          "value": 2
+                        }
+                      }
+                    },
+                    "op": "-",
+                    "right": {
+                      "node_type": "BinaryExpr",
+                      "line": 5,
+                      "column": 39,
+                      "left": {
+                        "node_type": "IntLiteral",
+                        "line": 5,
+                        "column": 37,
+                        "value": 4
+                      },
+                      "op": "/",
+                      "right": {
+                        "node_type": "IntLiteral",
+                        "line": 5,
+                        "column": 41,
+                        "value": 2
+                      }
+                    }
+                  },
+                  "op": "+",
+                  "right": {
+                    "node_type": "BinaryExpr",
+                    "line": 5,
+                    "column": 48,
+                    "left": {
+                      "node_type": "Identifier",
+                      "line": 5,
+                      "column": 46,
+                      "name": "a"
+                    },
+                    "op": "%",
+                    "right": {
+                      "node_type": "Identifier",
+                      "line": 5,
+                      "column": 50,
+                      "name": "b"
+                    }
+                  }
+                }
+              },
+              {
+                "node_type": "VarDecl",
+                "line": 6,
+                "column": 9,
+                "var_type": "asharia",
+                "name": "pi",
+                "array_size": null,
+                "init": {
+                  "node_type": "FloatLiteral",
+                  "line": 6,
+                  "column": 28,
+                  "value": 3.14159
+                }
+              },
+              {
+                "node_type": "VarDecl",
+                "line": 7,
+                "column": 9,
+                "var_type": "asharia",
+                "name": "widened",
+                "array_size": null,
+                "init": {
+                  "node_type": "Identifier",
+                  "line": 7,
+                  "column": 33,
+                  "name": "a"
+                }
+              },
+              {
+                "node_type": "VarDecl",
+                "line": 8,
+                "column": 9,
+                "var_type": "poora",
+                "name": "truncated",
+                "array_size": null,
+                "init": {
+                  "node_type": "CastExpr",
+                  "line": 8,
+                  "column": 33,
+                  "target_type": "poora",
+                  "expr": {
+                    "node_type": "Identifier",
+                    "line": 8,
+                    "column": 39,
+                    "name": "pi"
+                  }
+                }
+              },
+              {
+                "node_type": "PrintStmt",
+                "line": 9,
+                "column": 9,
+                "args": [
+                  {
+                    "node_type": "StringLiteral",
+                    "line": 9,
+                    "column": 15,
+                    "value": "c = "
+                  },
+                  {
+                    "node_type": "Identifier",
+                    "line": 9,
+                    "column": 23,
+                    "name": "c"
+                  }
+                ]
+              },
+              {
+                "node_type": "PrintStmt",
+                "line": 10,
+                "column": 9,
+                "args": [
+                  {
+                    "node_type": "StringLiteral",
+                    "line": 10,
+                    "column": 15,
+                    "value": "widened = "
+                  },
+                  {
+                    "node_type": "Identifier",
+                    "line": 10,
+                    "column": 29,
+                    "name": "widened"
+                  }
+                ]
+              },
+              {
+                "node_type": "PrintStmt",
+                "line": 11,
+                "column": 9,
+                "args": [
+                  {
+                    "node_type": "StringLiteral",
+                    "line": 11,
+                    "column": 15,
+                    "value": "truncated = "
+                  },
+                  {
+                    "node_type": "Identifier",
+                    "line": 11,
+                    "column": 31,
+                    "name": "truncated"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pretty_str": "Program (name='ArithmeticAndCasts')\n  FunctionDecl (name='shuru', params=[], return_type='khali')\n    Block\n      VarDecl (var_type='poora', name='a', array_size=None)\n        IntLiteral (value=10)\n      VarDecl (var_type='poora', name='b', array_size=None)\n        IntLiteral (value=3)\n      VarDecl (var_type='poora', name='c', array_size=None)\n        BinaryExpr (op='+')\n          BinaryExpr (op='-')\n            BinaryExpr (op='+')\n              Identifier (name='a')\n              BinaryExpr (op='*')\n                Identifier (name='b')\n                IntLiteral (value=2)\n            BinaryExpr (op='/')\n              IntLiteral (value=4)\n              IntLiteral (value=2)\n          BinaryExpr (op='%')\n            Identifier (name='a')\n            Identifier (name='b')\n      VarDecl (var_type='asharia', name='pi', array_size=None)\n        FloatLiteral (value=3.14159)\n      VarDecl (var_type='asharia', name='widened', array_size=None)\n        Identifier (name='a')\n      VarDecl (var_type='poora', name='truncated', array_size=None)\n        CastExpr (target_type='poora')\n          Identifier (name='pi')\n      PrintStmt\n        StringLiteral (value='c = ')\n        Identifier (name='c')\n      PrintStmt\n        StringLiteral (value='widened = ')\n        Identifier (name='widened')\n      PrintStmt\n        StringLiteral (value='truncated = ')\n        Identifier (name='truncated')"
+  },
+  "symbol_table": {
+    "table_text": "+-------------------+-------+------------+----------+------------------+----------+\n| Scope             | Level | Identifier | Kind     | Type / Signature | Line:Col |\n+-------------------+-------+------------+----------+------------------+----------+\n| global            | 0     | shuru      | FUNCTION | () -> khali      | 2:5      |\n| global.func_shuru | 1     | a          | VARIABLE | poora            | 3:9      |\n| global.func_shuru | 1     | b          | VARIABLE | poora            | 4:9      |\n| global.func_shuru | 1     | c          | VARIABLE | poora            | 5:9      |\n| global.func_shuru | 1     | pi         | VARIABLE | asharia          | 6:9      |\n| global.func_shuru | 1     | widened    | VARIABLE | asharia          | 7:9      |\n| global.func_shuru | 1     | truncated  | VARIABLE | poora            | 8:9      |\n+-------------------+-------+------------+----------+------------------+----------+",
+    "scopes": [
+      {
+        "name": "global",
+        "level": 0,
+        "symbols": [
+          {
+            "scope_name": "global",
+            "scope_level": 0,
+            "name": "shuru",
+            "kind": "FUNCTION",
+            "type": "khali",
+            "signature": "() -> khali",
+            "line": 2,
+            "column": 5,
+            "details": ""
+          }
+        ]
+      },
+      {
+        "name": "global.func_shuru",
+        "level": 1,
+        "symbols": [
+          {
+            "scope_name": "global.func_shuru",
+            "scope_level": 1,
+            "name": "a",
+            "kind": "VARIABLE",
+            "type": "poora",
+            "signature": "poora",
+            "line": 3,
+            "column": 9,
+            "details": ""
+          },
+          {
+            "scope_name": "global.func_shuru",
+            "scope_level": 1,
+            "name": "b",
+            "kind": "VARIABLE",
+            "type": "poora",
+            "signature": "poora",
+            "line": 4,
+            "column": 9,
+            "details": ""
+          },
+          {
+            "scope_name": "global.func_shuru",
+            "scope_level": 1,
+            "name": "c",
+            "kind": "VARIABLE",
+            "type": "poora",
+            "signature": "poora",
+            "line": 5,
+            "column": 9,
+            "details": ""
+          },
+          {
+            "scope_name": "global.func_shuru",
+            "scope_level": 1,
+            "name": "pi",
+            "kind": "VARIABLE",
+            "type": "asharia",
+            "signature": "asharia",
+            "line": 6,
+            "column": 9,
+            "details": ""
+          },
+          {
+            "scope_name": "global.func_shuru",
+            "scope_level": 1,
+            "name": "widened",
+            "kind": "VARIABLE",
+            "type": "asharia",
+            "signature": "asharia",
+            "line": 7,
+            "column": 9,
+            "details": ""
+          },
+          {
+            "scope_name": "global.func_shuru",
+            "scope_level": 1,
+            "name": "truncated",
+            "kind": "VARIABLE",
+            "type": "poora",
+            "signature": "poora",
+            "line": 8,
+            "column": 9,
+            "details": ""
+          }
+        ]
+      }
+    ],
+    "all_symbols": [
+      {
+        "scope_name": "global",
+        "scope_level": 0,
+        "name": "shuru",
+        "kind": "FUNCTION",
+        "type": "khali",
+        "signature": "() -> khali",
+        "line": 2,
+        "column": 5,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_shuru",
+        "scope_level": 1,
+        "name": "a",
+        "kind": "VARIABLE",
+        "type": "poora",
+        "signature": "poora",
+        "line": 3,
+        "column": 9,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_shuru",
+        "scope_level": 1,
+        "name": "b",
+        "kind": "VARIABLE",
+        "type": "poora",
+        "signature": "poora",
+        "line": 4,
+        "column": 9,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_shuru",
+        "scope_level": 1,
+        "name": "c",
+        "kind": "VARIABLE",
+        "type": "poora",
+        "signature": "poora",
+        "line": 5,
+        "column": 9,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_shuru",
+        "scope_level": 1,
+        "name": "pi",
+        "kind": "VARIABLE",
+        "type": "asharia",
+        "signature": "asharia",
+        "line": 6,
+        "column": 9,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_shuru",
+        "scope_level": 1,
+        "name": "widened",
+        "kind": "VARIABLE",
+        "type": "asharia",
+        "signature": "asharia",
+        "line": 7,
+        "column": 9,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_shuru",
+        "scope_level": 1,
+        "name": "truncated",
+        "kind": "VARIABLE",
+        "type": "poora",
+        "signature": "poora",
+        "line": 8,
+        "column": 9,
+        "details": ""
+      }
+    ]
+  },
+  "tac": {
+    "instruction_count": 22,
+    "text": "(000) func begin shuru\n(001)     a = 10\n(002)     b = 3\n(003)     t0 = b * 2\n(004)     t1 = a + t0\n(005)     t2 = 4 / 2\n(006)     t3 = t1 - t2\n(007)     t4 = a % b\n(008)     t5 = t3 + t4\n(009)     c = t5\n(010)     pi = 3.14159\n(011)     widened = a\n(012)     t6 = (poora)pi\n(013)     truncated = t6\n(014)     print 'c = '\n(015)     print c\n(016)     print 'widened = '\n(017)     print widened\n(018)     print 'truncated = '\n(019)     print truncated\n(020)     return\n(021) func end shuru",
+    "triples": "+-------+------------+----------------+------------+\n| Index | Operator   | Argument 1     | Argument 2 |\n+-------+------------+----------------+------------+\n| (0)   | FUNC_BEGIN | shuru          | -          |\n| (1)   | ASSIGN     | 10             | -          |\n| (2)   | ASSIGN     | 3              | -          |\n| (3)   | MUL        | b              | 2          |\n| (4)   | ADD        | a              | (3)        |\n| (5)   | DIV        | 4              | 2          |\n| (6)   | SUB        | (4)            | (5)        |\n| (7)   | MOD        | a              | b          |\n| (8)   | ADD        | (6)            | (7)        |\n| (9)   | ASSIGN     | (8)            | -          |\n| (10)  | ASSIGN     | 3.14159        | -          |\n| (11)  | ASSIGN     | a              | -          |\n| (12)  | CAST       | pi             | poora      |\n| (13)  | ASSIGN     | (12)           | -          |\n| (14)  | PRINT      | 'c = '         | more       |\n| (15)  | PRINT      | c              | last       |\n| (16)  | PRINT      | 'widened = '   | more       |\n| (17)  | PRINT      | widened        | last       |\n| (18)  | PRINT      | 'truncated = ' | more       |\n| (19)  | PRINT      | (13)           | last       |\n| (20)  | RETURN     | -              | -          |\n| (21)  | FUNC_END   | shuru          | -          |\n+-------+------------+----------------+------------+",
+    "indirect_triples": "=== Indirect Triples Representation ===\nPointer Table:\n+---------+---------------+\n| Pointer | Triple Target |\n+---------+---------------+\n| [0]     | (0)           |\n| [1]     | (1)           |\n| [2]     | (2)           |\n| [3]     | (3)           |\n| [4]     | (4)           |\n| [5]     | (5)           |\n| [6]     | (6)           |\n| [7]     | (7)           |\n| [8]     | (8)           |\n| [9]     | (9)           |\n| ... (12 more pointers) ... |\n+---------+---------------+\n\nTriple Array (Identical to Triples):\n+-------+------------+----------------+------------+\n| Index | Operator   | Argument 1     | Argument 2 |\n+-------+------------+----------------+------------+\n| (0)   | FUNC_BEGIN | shuru          | -          |\n| (1)   | ASSIGN     | 10             | -          |\n| (2)   | ASSIGN     | 3              | -          |\n| (3)   | MUL        | b              | 2          |\n| (4)   | ADD        | a              | (3)        |\n| (5)   | DIV        | 4              | 2          |\n| (6)   | SUB        | (4)            | (5)        |\n| (7)   | MOD        | a              | b          |\n| (8)   | ADD        | (6)            | (7)        |\n| (9)   | ASSIGN     | (8)            | -          |\n| (10)  | ASSIGN     | 3.14159        | -          |\n| (11)  | ASSIGN     | a              | -          |\n| (12)  | CAST       | pi             | poora      |\n| (13)  | ASSIGN     | (12)           | -          |\n| (14)  | PRINT      | 'c = '         | more       |\n| (15)  | PRINT      | c              | last       |\n| (16)  | PRINT      | 'widened = '   | more       |\n| (17)  | PRINT      | widened        | last       |\n| (18)  | PRINT      | 'truncated = ' | more       |\n| (19)  | PRINT      | (13)           | last       |\n| (20)  | RETURN     | -              | -          |\n| (21)  | FUNC_END   | shuru          | -          |\n+-------+------------+----------------+------------+",
+    "instructions": [
+      {
+        "index": 0,
+        "op": "FUNC_BEGIN",
+        "arg1": "shuru",
+        "arg2": null,
+        "result": null,
+        "text": "func begin shuru"
+      },
+      {
+        "index": 1,
+        "op": "ASSIGN",
+        "arg1": "10",
+        "arg2": null,
+        "result": "a",
+        "text": "a = 10"
+      },
+      {
+        "index": 2,
+        "op": "ASSIGN",
+        "arg1": "3",
+        "arg2": null,
+        "result": "b",
+        "text": "b = 3"
+      },
+      {
+        "index": 3,
+        "op": "MUL",
+        "arg1": "b",
+        "arg2": "2",
+        "result": "t0",
+        "text": "t0 = b * 2"
+      },
+      {
+        "index": 4,
+        "op": "ADD",
+        "arg1": "a",
+        "arg2": "t0",
+        "result": "t1",
+        "text": "t1 = a + t0"
+      },
+      {
+        "index": 5,
+        "op": "DIV",
+        "arg1": "4",
+        "arg2": "2",
+        "result": "t2",
+        "text": "t2 = 4 / 2"
+      },
+      {
+        "index": 6,
+        "op": "SUB",
+        "arg1": "t1",
+        "arg2": "t2",
+        "result": "t3",
+        "text": "t3 = t1 - t2"
+      },
+      {
+        "index": 7,
+        "op": "MOD",
+        "arg1": "a",
+        "arg2": "b",
+        "result": "t4",
+        "text": "t4 = a % b"
+      },
+      {
+        "index": 8,
+        "op": "ADD",
+        "arg1": "t3",
+        "arg2": "t4",
+        "result": "t5",
+        "text": "t5 = t3 + t4"
+      },
+      {
+        "index": 9,
+        "op": "ASSIGN",
+        "arg1": "t5",
+        "arg2": null,
+        "result": "c",
+        "text": "c = t5"
+      },
+      {
+        "index": 10,
+        "op": "ASSIGN",
+        "arg1": "3.14159",
+        "arg2": null,
+        "result": "pi",
+        "text": "pi = 3.14159"
+      },
+      {
+        "index": 11,
+        "op": "ASSIGN",
+        "arg1": "a",
+        "arg2": null,
+        "result": "widened",
+        "text": "widened = a"
+      },
+      {
+        "index": 12,
+        "op": "CAST",
+        "arg1": "pi",
+        "arg2": "poora",
+        "result": "t6",
+        "text": "t6 = (poora)pi"
+      },
+      {
+        "index": 13,
+        "op": "ASSIGN",
+        "arg1": "t6",
+        "arg2": null,
+        "result": "truncated",
+        "text": "truncated = t6"
+      },
+      {
+        "index": 14,
+        "op": "PRINT",
+        "arg1": "'c = '",
+        "arg2": "more",
+        "result": null,
+        "text": "print 'c = '"
+      },
+      {
+        "index": 15,
+        "op": "PRINT",
+        "arg1": "c",
+        "arg2": "last",
+        "result": null,
+        "text": "print c"
+      },
+      {
+        "index": 16,
+        "op": "PRINT",
+        "arg1": "'widened = '",
+        "arg2": "more",
+        "result": null,
+        "text": "print 'widened = '"
+      },
+      {
+        "index": 17,
+        "op": "PRINT",
+        "arg1": "widened",
+        "arg2": "last",
+        "result": null,
+        "text": "print widened"
+      },
+      {
+        "index": 18,
+        "op": "PRINT",
+        "arg1": "'truncated = '",
+        "arg2": "more",
+        "result": null,
+        "text": "print 'truncated = '"
+      },
+      {
+        "index": 19,
+        "op": "PRINT",
+        "arg1": "truncated",
+        "arg2": "last",
+        "result": null,
+        "text": "print truncated"
+      },
+      {
+        "index": 20,
+        "op": "RETURN",
+        "arg1": null,
+        "arg2": null,
+        "result": null,
+        "text": "return"
+      },
+      {
+        "index": 21,
+        "op": "FUNC_END",
+        "arg1": "shuru",
+        "arg2": null,
+        "result": null,
+        "text": "func end shuru"
+      }
+    ],
+    "cfg": {
+      "shuru": {
+        "function_name": "shuru",
+        "mermaid": "flowchart TD\n    B0[\"<b>B0</b><br/>func begin shuru<br/>a = 10<br/>b = 3<br/>t0 = b * 2<br/>... (+17 more)\"]\n    B1[\"<b>B1</b><br/>func end shuru\"]",
+        "dot": "digraph CFG_shuru {\n    node [shape=box, fontname=\"Courier\"];\n    B0 [label=\"B0:\\nfunc begin shuru\\na = 10\\nb = 3\\nt0 = b * 2\\nt1 = a + t0\\nt2 = 4 / 2\\nt3 = t1 - t2\\nt4 = a % b\\nt5 = t3 + t4\\nc = t5\\npi = 3.14159\\nwidened = a\\nt6 = (poora)pi\\ntruncated = t6\\nprint 'c = '\\nprint c\\nprint 'widened = '\\nprint widened\\nprint 'truncated = '\\nprint truncated\\nreturn\"];\n    B1 [label=\"B1:\\nfunc end shuru\"];\n}",
+        "blocks": [
+          {
+            "id": 0,
+            "name": "B0",
+            "instructions": [
+              "func begin shuru",
+              "a = 10",
+              "b = 3",
+              "t0 = b * 2",
+              "t1 = a + t0",
+              "t2 = 4 / 2",
+              "t3 = t1 - t2",
+              "t4 = a % b",
+              "t5 = t3 + t4",
+              "c = t5",
+              "pi = 3.14159",
+              "widened = a",
+              "t6 = (poora)pi",
+              "truncated = t6",
+              "print 'c = '",
+              "print c",
+              "print 'widened = '",
+              "print widened",
+              "print 'truncated = '",
+              "print truncated",
+              "return"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              0
+            ],
+            "idom": null
+          },
+          {
+            "id": 1,
+            "name": "B1",
+            "instructions": [
+              "func end shuru"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              1
+            ],
+            "idom": null
+          }
+        ],
+        "loops": []
+      }
+    }
+  },
+  "optimizations": {
+    "initial_count": 22,
+    "final_count": 9,
+    "instructions_removed": 13,
+    "reduction_percentage": 59.09,
+    "iterations": 6,
+    "summary_table": "\n=== Optimization Pipeline Summary ===\nInitial Instructions: 22\nFinal Instructions:   9\nTotal Reduction:      13 (59.1%)\nIterations to Convergence: 6\n+-----------+-----------------------+--------+-------+---------+\n| Iteration | Pass Name             | Before | After | Removed |\n+-----------+-----------------------+--------+-------+---------+\n| 1         | Constant Propagation  | 22     | 22    | 0       |\n| 1         | Constant Folding      | 22     | 22    | 0       |\n| 1         | Copy Propagation      | 22     | 22    | 0       |\n| 1         | Dead Code Elimination | 22     | 16    | 6       |\n| 2         | Constant Propagation  | 16     | 16    | 0       |\n| 2         | Constant Folding      | 16     | 16    | 0       |\n| 2         | Dead Code Elimination | 16     | 12    | 4       |\n| 3         | Constant Propagation  | 12     | 12    | 0       |\n| 3         | Constant Folding      | 12     | 12    | 0       |\n| 3         | Dead Code Elimination | 12     | 11    | 1       |\n| 4         | Constant Propagation  | 11     | 11    | 0       |\n| 4         | Constant Folding      | 11     | 11    | 0       |\n| 4         | Dead Code Elimination | 11     | 10    | 1       |\n| 5         | Constant Propagation  | 10     | 10    | 0       |\n| 5         | Dead Code Elimination | 10     | 9     | 1       |\n+-----------+-----------------------+--------+-------+---------+",
+    "diffs_text": "\n=======================================================\n          OPTIMIZATION PASS-BY-PASS DIFFS             \n=======================================================\n\n[Iteration 1] Constant Propagation\nInstructions: 22 -> 22 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,21 +1,21 @@\n (000) func begin shuru\n (001)     a = 10\n (002)     b = 3\n-(003)     t0 = b * 2\n-(004)     t1 = a + t0\n+(003)     t0 = 3 * 2\n+(004)     t1 = 10 + t0\n (005)     t2 = 4 / 2\n (006)     t3 = t1 - t2\n-(007)     t4 = a % b\n+(007)     t4 = 10 % 3\n (008)     t5 = t3 + t4\n (009)     c = t5\n (010)     pi = 3.14159\n-(011)     widened = a\n-(012)     t6 = (poora)pi\n+(011)     widened = 10\n+(012)     t6 = (poora)3.14159\n (013)     truncated = t6\n (014)     print 'c = '\n (015)     print c\n (016)     print 'widened = '\n-(017)     print widened\n+(017)     print 10\n (018)     print 'truncated = '\n (019)     print truncated\n (020)     return\n\n[Iteration 1] Constant Folding\nInstructions: 22 -> 22 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_folding\n+++ after_constant_folding\n@@ -1,16 +1,16 @@\n (000) func begin shuru\n (001)     a = 10\n (002)     b = 3\n-(003)     t0 = 3 * 2\n+(003)     t0 = 6\n (004)     t1 = 10 + t0\n-(005)     t2 = 4 / 2\n+(005)     t2 = 2\n (006)     t3 = t1 - t2\n-(007)     t4 = 10 % 3\n+(007)     t4 = 1\n (008)     t5 = t3 + t4\n (009)     c = t5\n (010)     pi = 3.14159\n (011)     widened = 10\n-(012)     t6 = (poora)3.14159\n+(012)     t6 = 3\n (013)     truncated = t6\n (014)     print 'c = '\n (015)     print c\n\n[Iteration 1] Copy Propagation\nInstructions: 22 -> 22 (Delta: +0)\n-------------------------------------------------------\n--- before_copy_propagation\n+++ after_copy_propagation\n@@ -13,10 +13,10 @@\n (012)     t6 = 3\n (013)     truncated = t6\n (014)     print 'c = '\n-(015)     print c\n+(015)     print t5\n (016)     print 'widened = '\n (017)     print 10\n (018)     print 'truncated = '\n-(019)     print truncated\n+(019)     print t6\n (020)     return\n (021) func end shuru\n\n[Iteration 1] Dead Code Elimination\nInstructions: 22 -> 16 (Delta: +6)\n-------------------------------------------------------\n--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -1,22 +1,16 @@\n (000) func begin shuru\n-(001)     a = 10\n-(002)     b = 3\n-(003)     t0 = 6\n-(004)     t1 = 10 + t0\n-(005)     t2 = 2\n-(006)     t3 = t1 - t2\n-(007)     t4 = 1\n-(008)     t5 = t3 + t4\n-(009)     c = t5\n-(010)     pi = 3.14159\n-(011)     widened = 10\n-(012)     t6 = 3\n-(013)     truncated = t6\n-(014)     print 'c = '\n-(015)     print t5\n-(016)     print 'widened = '\n-(017)     print 10\n-(018)     print 'truncated = '\n-(019)     print t6\n-(020)     return\n-(021) func end shuru+(001)     t0 = 6\n+(002)     t1 = 10 + t0\n+(003)     t2 = 2\n+(004)     t3 = t1 - t2\n+(005)     t4 = 1\n+(006)     t5 = t3 + t4\n+(007)     t6 = 3\n+(008)     print 'c = '\n+(009)     print t5\n+(010)     print 'widened = '\n+(011)     print 10\n+(012)     print 'truncated = '\n+(013)     print t6\n+(014)     return\n+(015) func end shuru\n\n[Iteration 2] Constant Propagation\nInstructions: 16 -> 16 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,16 +1,16 @@\n (000) func begin shuru\n (001)     t0 = 6\n-(002)     t1 = 10 + t0\n+(002)     t1 = 10 + 6\n (003)     t2 = 2\n-(004)     t3 = t1 - t2\n+(004)     t3 = t1 - 2\n (005)     t4 = 1\n-(006)     t5 = t3 + t4\n+(006)     t5 = t3 + 1\n (007)     t6 = 3\n (008)     print 'c = '\n (009)     print t5\n (010)     print 'widened = '\n (011)     print 10\n (012)     print 'truncated = '\n-(013)     print t6\n+(013)     print 3\n (014)     return\n (015) func end shuru\n\n[Iteration 2] Constant Folding\nInstructions: 16 -> 16 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_folding\n+++ after_constant_folding\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     t0 = 6\n-(002)     t1 = 10 + 6\n+(002)     t1 = 16\n (003)     t2 = 2\n (004)     t3 = t1 - 2\n (005)     t4 = 1\n\n[Iteration 2] Dead Code Elimination\nInstructions: 16 -> 12 (Delta: +4)\n-------------------------------------------------------\n--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -1,16 +1,12 @@\n (000) func begin shuru\n-(001)     t0 = 6\n-(002)     t1 = 16\n-(003)     t2 = 2\n-(004)     t3 = t1 - 2\n-(005)     t4 = 1\n-(006)     t5 = t3 + 1\n-(007)     t6 = 3\n-(008)     print 'c = '\n-(009)     print t5\n-(010)     print 'widened = '\n-(011)     print 10\n-(012)     print 'truncated = '\n-(013)     print 3\n-(014)     return\n-(015) func end shuru+(001)     t1 = 16\n+(002)     t3 = t1 - 2\n+(003)     t5 = t3 + 1\n+(004)     print 'c = '\n+(005)     print t5\n+(006)     print 'widened = '\n+(007)     print 10\n+(008)     print 'truncated = '\n+(009)     print 3\n+(010)     return\n+(011) func end shuru\n\n[Iteration 3] Constant Propagation\nInstructions: 12 -> 12 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     t1 = 16\n-(002)     t3 = t1 - 2\n+(002)     t3 = 16 - 2\n (003)     t5 = t3 + 1\n (004)     print 'c = '\n (005)     print t5\n\n[Iteration 3] Constant Folding\nInstructions: 12 -> 12 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_folding\n+++ after_constant_folding\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     t1 = 16\n-(002)     t3 = 16 - 2\n+(002)     t3 = 14\n (003)     t5 = t3 + 1\n (004)     print 'c = '\n (005)     print t5\n\n[Iteration 3] Dead Code Elimination\nInstructions: 12 -> 11 (Delta: +1)\n-------------------------------------------------------\n--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -1,12 +1,11 @@\n (000) func begin shuru\n-(001)     t1 = 16\n-(002)     t3 = 14\n-(003)     t5 = t3 + 1\n-(004)     print 'c = '\n-(005)     print t5\n-(006)     print 'widened = '\n-(007)     print 10\n-(008)     print 'truncated = '\n-(009)     print 3\n-(010)     return\n-(011) func end shuru+(001)     t3 = 14\n+(002)     t5 = t3 + 1\n+(003)     print 'c = '\n+(004)     print t5\n+(005)     print 'widened = '\n+(006)     print 10\n+(007)     print 'truncated = '\n+(008)     print 3\n+(009)     return\n+(010) func end shuru\n\n[Iteration 4] Constant Propagation\nInstructions: 11 -> 11 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     t3 = 14\n-(002)     t5 = t3 + 1\n+(002)     t5 = 14 + 1\n (003)     print 'c = '\n (004)     print t5\n (005)     print 'widened = '\n\n[Iteration 4] Constant Folding\nInstructions: 11 -> 11 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_folding\n+++ after_constant_folding\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     t3 = 14\n-(002)     t5 = 14 + 1\n+(002)     t5 = 15\n (003)     print 'c = '\n (004)     print t5\n (005)     print 'widened = '\n\n[Iteration 4] Dead Code Elimination\nInstructions: 11 -> 10 (Delta: +1)\n-------------------------------------------------------\n--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -1,11 +1,10 @@\n (000) func begin shuru\n-(001)     t3 = 14\n-(002)     t5 = 15\n-(003)     print 'c = '\n-(004)     print t5\n-(005)     print 'widened = '\n-(006)     print 10\n-(007)     print 'truncated = '\n-(008)     print 3\n-(009)     return\n-(010) func end shuru+(001)     t5 = 15\n+(002)     print 'c = '\n+(003)     print t5\n+(004)     print 'widened = '\n+(005)     print 10\n+(006)     print 'truncated = '\n+(007)     print 3\n+(008)     return\n+(009) func end shuru\n\n[Iteration 5] Constant Propagation\nInstructions: 10 -> 10 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,7 +1,7 @@\n (000) func begin shuru\n (001)     t5 = 15\n (002)     print 'c = '\n-(003)     print t5\n+(003)     print 15\n (004)     print 'widened = '\n (005)     print 10\n (006)     print 'truncated = '\n\n[Iteration 5] Dead Code Elimination\nInstructions: 10 -> 9 (Delta: +1)\n-------------------------------------------------------\n--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -1,10 +1,9 @@\n (000) func begin shuru\n-(001)     t5 = 15\n-(002)     print 'c = '\n-(003)     print 15\n-(004)     print 'widened = '\n-(005)     print 10\n-(006)     print 'truncated = '\n-(007)     print 3\n-(008)     return\n-(009) func end shuru+(001)     print 'c = '\n+(002)     print 15\n+(003)     print 'widened = '\n+(004)     print 10\n+(005)     print 'truncated = '\n+(006)     print 3\n+(007)     return\n+(008) func end shuru",
+    "reports": [
+      {
+        "pass_name": "Constant Propagation",
+        "iteration": 1,
+        "before_count": 22,
+        "after_count": 22,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,21 +1,21 @@\n (000) func begin shuru\n (001)     a = 10\n (002)     b = 3\n-(003)     t0 = b * 2\n-(004)     t1 = a + t0\n+(003)     t0 = 3 * 2\n+(004)     t1 = 10 + t0\n (005)     t2 = 4 / 2\n (006)     t3 = t1 - t2\n-(007)     t4 = a % b\n+(007)     t4 = 10 % 3\n (008)     t5 = t3 + t4\n (009)     c = t5\n (010)     pi = 3.14159\n-(011)     widened = a\n-(012)     t6 = (poora)pi\n+(011)     widened = 10\n+(012)     t6 = (poora)3.14159\n (013)     truncated = t6\n (014)     print 'c = '\n (015)     print c\n (016)     print 'widened = '\n-(017)     print widened\n+(017)     print 10\n (018)     print 'truncated = '\n (019)     print truncated\n (020)     return"
+      },
+      {
+        "pass_name": "Constant Folding",
+        "iteration": 1,
+        "before_count": 22,
+        "after_count": 22,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_folding\n+++ after_constant_folding\n@@ -1,16 +1,16 @@\n (000) func begin shuru\n (001)     a = 10\n (002)     b = 3\n-(003)     t0 = 3 * 2\n+(003)     t0 = 6\n (004)     t1 = 10 + t0\n-(005)     t2 = 4 / 2\n+(005)     t2 = 2\n (006)     t3 = t1 - t2\n-(007)     t4 = 10 % 3\n+(007)     t4 = 1\n (008)     t5 = t3 + t4\n (009)     c = t5\n (010)     pi = 3.14159\n (011)     widened = 10\n-(012)     t6 = (poora)3.14159\n+(012)     t6 = 3\n (013)     truncated = t6\n (014)     print 'c = '\n (015)     print c"
+      },
+      {
+        "pass_name": "Copy Propagation",
+        "iteration": 1,
+        "before_count": 22,
+        "after_count": 22,
+        "instructions_removed": 0,
+        "diff": "--- before_copy_propagation\n+++ after_copy_propagation\n@@ -13,10 +13,10 @@\n (012)     t6 = 3\n (013)     truncated = t6\n (014)     print 'c = '\n-(015)     print c\n+(015)     print t5\n (016)     print 'widened = '\n (017)     print 10\n (018)     print 'truncated = '\n-(019)     print truncated\n+(019)     print t6\n (020)     return\n (021) func end shuru"
+      },
+      {
+        "pass_name": "Dead Code Elimination",
+        "iteration": 1,
+        "before_count": 22,
+        "after_count": 16,
+        "instructions_removed": 6,
+        "diff": "--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -1,22 +1,16 @@\n (000) func begin shuru\n-(001)     a = 10\n-(002)     b = 3\n-(003)     t0 = 6\n-(004)     t1 = 10 + t0\n-(005)     t2 = 2\n-(006)     t3 = t1 - t2\n-(007)     t4 = 1\n-(008)     t5 = t3 + t4\n-(009)     c = t5\n-(010)     pi = 3.14159\n-(011)     widened = 10\n-(012)     t6 = 3\n-(013)     truncated = t6\n-(014)     print 'c = '\n-(015)     print t5\n-(016)     print 'widened = '\n-(017)     print 10\n-(018)     print 'truncated = '\n-(019)     print t6\n-(020)     return\n-(021) func end shuru+(001)     t0 = 6\n+(002)     t1 = 10 + t0\n+(003)     t2 = 2\n+(004)     t3 = t1 - t2\n+(005)     t4 = 1\n+(006)     t5 = t3 + t4\n+(007)     t6 = 3\n+(008)     print 'c = '\n+(009)     print t5\n+(010)     print 'widened = '\n+(011)     print 10\n+(012)     print 'truncated = '\n+(013)     print t6\n+(014)     return\n+(015) func end shuru"
+      },
+      {
+        "pass_name": "Constant Propagation",
+        "iteration": 2,
+        "before_count": 16,
+        "after_count": 16,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,16 +1,16 @@\n (000) func begin shuru\n (001)     t0 = 6\n-(002)     t1 = 10 + t0\n+(002)     t1 = 10 + 6\n (003)     t2 = 2\n-(004)     t3 = t1 - t2\n+(004)     t3 = t1 - 2\n (005)     t4 = 1\n-(006)     t5 = t3 + t4\n+(006)     t5 = t3 + 1\n (007)     t6 = 3\n (008)     print 'c = '\n (009)     print t5\n (010)     print 'widened = '\n (011)     print 10\n (012)     print 'truncated = '\n-(013)     print t6\n+(013)     print 3\n (014)     return\n (015) func end shuru"
+      },
+      {
+        "pass_name": "Constant Folding",
+        "iteration": 2,
+        "before_count": 16,
+        "after_count": 16,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_folding\n+++ after_constant_folding\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     t0 = 6\n-(002)     t1 = 10 + 6\n+(002)     t1 = 16\n (003)     t2 = 2\n (004)     t3 = t1 - 2\n (005)     t4 = 1"
+      },
+      {
+        "pass_name": "Dead Code Elimination",
+        "iteration": 2,
+        "before_count": 16,
+        "after_count": 12,
+        "instructions_removed": 4,
+        "diff": "--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -1,16 +1,12 @@\n (000) func begin shuru\n-(001)     t0 = 6\n-(002)     t1 = 16\n-(003)     t2 = 2\n-(004)     t3 = t1 - 2\n-(005)     t4 = 1\n-(006)     t5 = t3 + 1\n-(007)     t6 = 3\n-(008)     print 'c = '\n-(009)     print t5\n-(010)     print 'widened = '\n-(011)     print 10\n-(012)     print 'truncated = '\n-(013)     print 3\n-(014)     return\n-(015) func end shuru+(001)     t1 = 16\n+(002)     t3 = t1 - 2\n+(003)     t5 = t3 + 1\n+(004)     print 'c = '\n+(005)     print t5\n+(006)     print 'widened = '\n+(007)     print 10\n+(008)     print 'truncated = '\n+(009)     print 3\n+(010)     return\n+(011) func end shuru"
+      },
+      {
+        "pass_name": "Constant Propagation",
+        "iteration": 3,
+        "before_count": 12,
+        "after_count": 12,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     t1 = 16\n-(002)     t3 = t1 - 2\n+(002)     t3 = 16 - 2\n (003)     t5 = t3 + 1\n (004)     print 'c = '\n (005)     print t5"
+      },
+      {
+        "pass_name": "Constant Folding",
+        "iteration": 3,
+        "before_count": 12,
+        "after_count": 12,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_folding\n+++ after_constant_folding\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     t1 = 16\n-(002)     t3 = 16 - 2\n+(002)     t3 = 14\n (003)     t5 = t3 + 1\n (004)     print 'c = '\n (005)     print t5"
+      },
+      {
+        "pass_name": "Dead Code Elimination",
+        "iteration": 3,
+        "before_count": 12,
+        "after_count": 11,
+        "instructions_removed": 1,
+        "diff": "--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -1,12 +1,11 @@\n (000) func begin shuru\n-(001)     t1 = 16\n-(002)     t3 = 14\n-(003)     t5 = t3 + 1\n-(004)     print 'c = '\n-(005)     print t5\n-(006)     print 'widened = '\n-(007)     print 10\n-(008)     print 'truncated = '\n-(009)     print 3\n-(010)     return\n-(011) func end shuru+(001)     t3 = 14\n+(002)     t5 = t3 + 1\n+(003)     print 'c = '\n+(004)     print t5\n+(005)     print 'widened = '\n+(006)     print 10\n+(007)     print 'truncated = '\n+(008)     print 3\n+(009)     return\n+(010) func end shuru"
+      },
+      {
+        "pass_name": "Constant Propagation",
+        "iteration": 4,
+        "before_count": 11,
+        "after_count": 11,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     t3 = 14\n-(002)     t5 = t3 + 1\n+(002)     t5 = 14 + 1\n (003)     print 'c = '\n (004)     print t5\n (005)     print 'widened = '"
+      },
+      {
+        "pass_name": "Constant Folding",
+        "iteration": 4,
+        "before_count": 11,
+        "after_count": 11,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_folding\n+++ after_constant_folding\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     t3 = 14\n-(002)     t5 = 14 + 1\n+(002)     t5 = 15\n (003)     print 'c = '\n (004)     print t5\n (005)     print 'widened = '"
+      },
+      {
+        "pass_name": "Dead Code Elimination",
+        "iteration": 4,
+        "before_count": 11,
+        "after_count": 10,
+        "instructions_removed": 1,
+        "diff": "--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -1,11 +1,10 @@\n (000) func begin shuru\n-(001)     t3 = 14\n-(002)     t5 = 15\n-(003)     print 'c = '\n-(004)     print t5\n-(005)     print 'widened = '\n-(006)     print 10\n-(007)     print 'truncated = '\n-(008)     print 3\n-(009)     return\n-(010) func end shuru+(001)     t5 = 15\n+(002)     print 'c = '\n+(003)     print t5\n+(004)     print 'widened = '\n+(005)     print 10\n+(006)     print 'truncated = '\n+(007)     print 3\n+(008)     return\n+(009) func end shuru"
+      },
+      {
+        "pass_name": "Constant Propagation",
+        "iteration": 5,
+        "before_count": 10,
+        "after_count": 10,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,7 +1,7 @@\n (000) func begin shuru\n (001)     t5 = 15\n (002)     print 'c = '\n-(003)     print t5\n+(003)     print 15\n (004)     print 'widened = '\n (005)     print 10\n (006)     print 'truncated = '"
+      },
+      {
+        "pass_name": "Dead Code Elimination",
+        "iteration": 5,
+        "before_count": 10,
+        "after_count": 9,
+        "instructions_removed": 1,
+        "diff": "--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -1,10 +1,9 @@\n (000) func begin shuru\n-(001)     t5 = 15\n-(002)     print 'c = '\n-(003)     print 15\n-(004)     print 'widened = '\n-(005)     print 10\n-(006)     print 'truncated = '\n-(007)     print 3\n-(008)     return\n-(009) func end shuru+(001)     print 'c = '\n+(002)     print 15\n+(003)     print 'widened = '\n+(004)     print 10\n+(005)     print 'truncated = '\n+(006)     print 3\n+(007)     return\n+(008) func end shuru"
+      }
+    ],
+    "optimized_tac": {
+      "instruction_count": 9,
+      "text": "(000) func begin shuru\n(001)     print 'c = '\n(002)     print 15\n(003)     print 'widened = '\n(004)     print 10\n(005)     print 'truncated = '\n(006)     print 3\n(007)     return\n(008) func end shuru",
+      "instructions": [
+        {
+          "index": 0,
+          "op": "FUNC_BEGIN",
+          "arg1": "shuru",
+          "arg2": null,
+          "result": null,
+          "text": "func begin shuru"
+        },
+        {
+          "index": 1,
+          "op": "PRINT",
+          "arg1": "'c = '",
+          "arg2": "more",
+          "result": null,
+          "text": "print 'c = '"
+        },
+        {
+          "index": 2,
+          "op": "PRINT",
+          "arg1": "15",
+          "arg2": "last",
+          "result": null,
+          "text": "print 15"
+        },
+        {
+          "index": 3,
+          "op": "PRINT",
+          "arg1": "'widened = '",
+          "arg2": "more",
+          "result": null,
+          "text": "print 'widened = '"
+        },
+        {
+          "index": 4,
+          "op": "PRINT",
+          "arg1": "10",
+          "arg2": "last",
+          "result": null,
+          "text": "print 10"
+        },
+        {
+          "index": 5,
+          "op": "PRINT",
+          "arg1": "'truncated = '",
+          "arg2": "more",
+          "result": null,
+          "text": "print 'truncated = '"
+        },
+        {
+          "index": 6,
+          "op": "PRINT",
+          "arg1": "3",
+          "arg2": "last",
+          "result": null,
+          "text": "print 3"
+        },
+        {
+          "index": 7,
+          "op": "RETURN",
+          "arg1": null,
+          "arg2": null,
+          "result": null,
+          "text": "return"
+        },
+        {
+          "index": 8,
+          "op": "FUNC_END",
+          "arg1": "shuru",
+          "arg2": null,
+          "result": null,
+          "text": "func end shuru"
+        }
+      ]
+    },
+    "optimized_cfg": {
+      "shuru": {
+        "function_name": "shuru",
+        "mermaid": "flowchart TD\n    B0[\"<b>B0</b><br/>func begin shuru<br/>print 'c = '<br/>print 15<br/>print 'widened = '<br/>... (+4 more)\"]\n    B1[\"<b>B1</b><br/>func end shuru\"]",
+        "dot": "digraph CFG_shuru {\n    node [shape=box, fontname=\"Courier\"];\n    B0 [label=\"B0:\\nfunc begin shuru\\nprint 'c = '\\nprint 15\\nprint 'widened = '\\nprint 10\\nprint 'truncated = '\\nprint 3\\nreturn\"];\n    B1 [label=\"B1:\\nfunc end shuru\"];\n}",
+        "blocks": [
+          {
+            "id": 0,
+            "name": "B0",
+            "instructions": [
+              "func begin shuru",
+              "print 'c = '",
+              "print 15",
+              "print 'widened = '",
+              "print 10",
+              "print 'truncated = '",
+              "print 3",
+              "return"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              0
+            ],
+            "idom": null
+          },
+          {
+            "id": 1,
+            "name": "B1",
+            "instructions": [
+              "func end shuru"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              1
+            ],
+            "idom": null
+          }
+        ],
+        "loops": []
+      }
+    }
+  },
+  "assembly": {
+    "instruction_count": 22,
+    "total_cycles": 31,
+    "text": "; ===========================================================\n;            ZUBAAN TARGET ASSEMBLY LISTING                  \n; Architecture: 8 General Registers (R0-R7), SP, FP, PC      \n; ===========================================================\n\n.text\n_start:                              ; Program initialization entry\n    MOV    SP, 0x10000               ; Initialize Stack Pointer (64KB)\n    MOV    FP, 0x10000               ; Initialize Frame Pointer\n    CALL   func_shuru                ; Call main entry function 'shuru'\n    HALT                             ; Halt execution after main returns\nfunc_shuru:                          ; Function entry: shuru\n    PUSH   FP                        ; Save caller frame pointer\n    MOV    FP, SP                    ; Establish callee frame pointer\n    OUT    'c = '                    ; print 'c = '\n    OUT    15                        ; print 15\n    OUT    '\\n'                      ; Newline\n    OUT    'widened = '              ; print 'widened = '\n    OUT    10                        ; print 10\n    OUT    '\\n'                      ; Newline\n    OUT    'truncated = '            ; print 'truncated = '\n    OUT    3                         ; print 3\n    OUT    '\\n'                      ; Newline\n    JMP    .L_shuru_epilogue         ; Jump to function epilogue\n.L_shuru_epilogue:                   ; Function epilogue: shuru\n    MOV    SP, FP                    ; Restore Stack Pointer\n    POP    FP                        ; Restore caller Frame Pointer\n    RET                              ; Return to caller",
+    "instructions": [
+      {
+        "pc": 0,
+        "op": "LABEL",
+        "operands": [
+          "_start"
+        ],
+        "cycles": 0,
+        "comment": "Program initialization entry",
+        "text": "_start:                              ; Program initialization entry"
+      },
+      {
+        "pc": 1,
+        "op": "MOV",
+        "operands": [
+          "SP",
+          "0x10000"
+        ],
+        "cycles": 1,
+        "comment": "Initialize Stack Pointer (64KB)",
+        "text": "    MOV    SP, 0x10000               ; Initialize Stack Pointer (64KB)"
+      },
+      {
+        "pc": 2,
+        "op": "MOV",
+        "operands": [
+          "FP",
+          "0x10000"
+        ],
+        "cycles": 1,
+        "comment": "Initialize Frame Pointer",
+        "text": "    MOV    FP, 0x10000               ; Initialize Frame Pointer"
+      },
+      {
+        "pc": 3,
+        "op": "CALL",
+        "operands": [
+          "func_shuru"
+        ],
+        "cycles": 3,
+        "comment": "Call main entry function 'shuru'",
+        "text": "    CALL   func_shuru                ; Call main entry function 'shuru'"
+      },
+      {
+        "pc": 4,
+        "op": "HALT",
+        "operands": [],
+        "cycles": 1,
+        "comment": "Halt execution after main returns",
+        "text": "    HALT                             ; Halt execution after main returns"
+      },
+      {
+        "pc": 5,
+        "op": "LABEL",
+        "operands": [
+          "func_shuru"
+        ],
+        "cycles": 0,
+        "comment": "Function entry: shuru",
+        "text": "func_shuru:                          ; Function entry: shuru"
+      },
+      {
+        "pc": 6,
+        "op": "PUSH",
+        "operands": [
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Save caller frame pointer",
+        "text": "    PUSH   FP                        ; Save caller frame pointer"
+      },
+      {
+        "pc": 7,
+        "op": "MOV",
+        "operands": [
+          "FP",
+          "SP"
+        ],
+        "cycles": 1,
+        "comment": "Establish callee frame pointer",
+        "text": "    MOV    FP, SP                    ; Establish callee frame pointer"
+      },
+      {
+        "pc": 8,
+        "op": "OUT",
+        "operands": [
+          "'c = '"
+        ],
+        "cycles": 2,
+        "comment": "print 'c = '",
+        "text": "    OUT    'c = '                    ; print 'c = '"
+      },
+      {
+        "pc": 9,
+        "op": "OUT",
+        "operands": [
+          "15"
+        ],
+        "cycles": 2,
+        "comment": "print 15",
+        "text": "    OUT    15                        ; print 15"
+      },
+      {
+        "pc": 10,
+        "op": "OUT",
+        "operands": [
+          "'\\n'"
+        ],
+        "cycles": 2,
+        "comment": "Newline",
+        "text": "    OUT    '\\n'                      ; Newline"
+      },
+      {
+        "pc": 11,
+        "op": "OUT",
+        "operands": [
+          "'widened = '"
+        ],
+        "cycles": 2,
+        "comment": "print 'widened = '",
+        "text": "    OUT    'widened = '              ; print 'widened = '"
+      },
+      {
+        "pc": 12,
+        "op": "OUT",
+        "operands": [
+          "10"
+        ],
+        "cycles": 2,
+        "comment": "print 10",
+        "text": "    OUT    10                        ; print 10"
+      },
+      {
+        "pc": 13,
+        "op": "OUT",
+        "operands": [
+          "'\\n'"
+        ],
+        "cycles": 2,
+        "comment": "Newline",
+        "text": "    OUT    '\\n'                      ; Newline"
+      },
+      {
+        "pc": 14,
+        "op": "OUT",
+        "operands": [
+          "'truncated = '"
+        ],
+        "cycles": 2,
+        "comment": "print 'truncated = '",
+        "text": "    OUT    'truncated = '            ; print 'truncated = '"
+      },
+      {
+        "pc": 15,
+        "op": "OUT",
+        "operands": [
+          "3"
+        ],
+        "cycles": 2,
+        "comment": "print 3",
+        "text": "    OUT    3                         ; print 3"
+      },
+      {
+        "pc": 16,
+        "op": "OUT",
+        "operands": [
+          "'\\n'"
+        ],
+        "cycles": 2,
+        "comment": "Newline",
+        "text": "    OUT    '\\n'                      ; Newline"
+      },
+      {
+        "pc": 17,
+        "op": "JMP",
+        "operands": [
+          ".L_shuru_epilogue"
+        ],
+        "cycles": 1,
+        "comment": "Jump to function epilogue",
+        "text": "    JMP    .L_shuru_epilogue         ; Jump to function epilogue"
+      },
+      {
+        "pc": 18,
+        "op": "LABEL",
+        "operands": [
+          ".L_shuru_epilogue"
+        ],
+        "cycles": 0,
+        "comment": "Function epilogue: shuru",
+        "text": ".L_shuru_epilogue:                   ; Function epilogue: shuru"
+      },
+      {
+        "pc": 19,
+        "op": "MOV",
+        "operands": [
+          "SP",
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Restore Stack Pointer",
+        "text": "    MOV    SP, FP                    ; Restore Stack Pointer"
+      },
+      {
+        "pc": 20,
+        "op": "POP",
+        "operands": [
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Restore caller Frame Pointer",
+        "text": "    POP    FP                        ; Restore caller Frame Pointer"
+      },
+      {
+        "pc": 21,
+        "op": "RET",
+        "operands": [],
+        "cycles": 2,
+        "comment": "Return to caller",
+        "text": "    RET                              ; Return to caller"
+      }
+    ],
+    "register_allocations": {
+      "shuru": {
+        "func_name": "shuru",
+        "frame_size": 0,
+        "spill_count": 0,
+        "table_text": "\n=== Register Allocation: Function 'shuru' ===\nAllocatable Registers: R1, R2, R3, R4, R5\nScratch Registers:     R6, R7\nSpilled Variables:     0\nStack Frame Space:     0 bytes\n+----------+------------+--------+--------------------+--------+\n| Variable | Live Range | Length | Allocated Location | Status |\n+----------+------------+--------+--------------------+--------+\n+----------+------------+--------+--------------------+--------+",
+        "var_locations": {},
+        "intervals": []
+      }
+    }
+  },
+  "vm_simulation": {
+    "sample_input": "1\n",
+    "total_steps": 22,
+    "total_cycles": 31,
+    "stdout": "c = 15\nwidened = 10\ntruncated = 3\n",
+    "final_registers": {
+      "R0": 0,
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "R4": 0,
+      "R5": 0,
+      "R6": 0,
+      "R7": 0
+    },
+    "final_sp": "0x10000",
+    "final_fp": "0x10000",
+    "halted": true,
+    "steps": [
+      {
+        "step": 1,
+        "pc": 0,
+        "next_pc": 1,
+        "instruction": "_start:                              ; Program initialization entry",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 0,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {},
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 2,
+        "pc": 1,
+        "next_pc": 2,
+        "instruction": "    MOV    SP, 0x10000               ; Initialize Stack Pointer (64KB)",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 1,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {},
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 3,
+        "pc": 2,
+        "next_pc": 3,
+        "instruction": "    MOV    FP, 0x10000               ; Initialize Frame Pointer",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 2,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {},
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 4,
+        "pc": 3,
+        "next_pc": 5,
+        "instruction": "    CALL   func_shuru                ; Call main entry function 'shuru'",
+        "op": "CALL",
+        "cycles": 3,
+        "total_cycles": 5,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFFC",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 5,
+        "pc": 5,
+        "next_pc": 6,
+        "instruction": "func_shuru:                          ; Function entry: shuru",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 5,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFFC",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 6,
+        "pc": 6,
+        "next_pc": 7,
+        "instruction": "    PUSH   FP                        ; Save caller frame pointer",
+        "op": "PUSH",
+        "cycles": 1,
+        "total_cycles": 6,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 7,
+        "pc": 7,
+        "next_pc": 8,
+        "instruction": "    MOV    FP, SP                    ; Establish callee frame pointer",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 7,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 8,
+        "pc": 8,
+        "next_pc": 9,
+        "instruction": "    OUT    'c = '                    ; print 'c = '",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 9,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = "
+      },
+      {
+        "step": 9,
+        "pc": 9,
+        "next_pc": 10,
+        "instruction": "    OUT    15                        ; print 15",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 11,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = 15"
+      },
+      {
+        "step": 10,
+        "pc": 10,
+        "next_pc": 11,
+        "instruction": "    OUT    '\\n'                      ; Newline",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 13,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = 15\n"
+      },
+      {
+        "step": 11,
+        "pc": 11,
+        "next_pc": 12,
+        "instruction": "    OUT    'widened = '              ; print 'widened = '",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 15,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = 15\nwidened = "
+      },
+      {
+        "step": 12,
+        "pc": 12,
+        "next_pc": 13,
+        "instruction": "    OUT    10                        ; print 10",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 17,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = 15\nwidened = 10"
+      },
+      {
+        "step": 13,
+        "pc": 13,
+        "next_pc": 14,
+        "instruction": "    OUT    '\\n'                      ; Newline",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 19,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = 15\nwidened = 10\n"
+      },
+      {
+        "step": 14,
+        "pc": 14,
+        "next_pc": 15,
+        "instruction": "    OUT    'truncated = '            ; print 'truncated = '",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 21,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = 15\nwidened = 10\ntruncated = "
+      },
+      {
+        "step": 15,
+        "pc": 15,
+        "next_pc": 16,
+        "instruction": "    OUT    3                         ; print 3",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 23,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = 15\nwidened = 10\ntruncated = 3"
+      },
+      {
+        "step": 16,
+        "pc": 16,
+        "next_pc": 17,
+        "instruction": "    OUT    '\\n'                      ; Newline",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 25,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = 15\nwidened = 10\ntruncated = 3\n"
+      },
+      {
+        "step": 17,
+        "pc": 17,
+        "next_pc": 18,
+        "instruction": "    JMP    .L_shuru_epilogue         ; Jump to function epilogue",
+        "op": "JMP",
+        "cycles": 1,
+        "total_cycles": 26,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = 15\nwidened = 10\ntruncated = 3\n"
+      },
+      {
+        "step": 18,
+        "pc": 18,
+        "next_pc": 19,
+        "instruction": ".L_shuru_epilogue:                   ; Function epilogue: shuru",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 26,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = 15\nwidened = 10\ntruncated = 3\n"
+      },
+      {
+        "step": 19,
+        "pc": 19,
+        "next_pc": 20,
+        "instruction": "    MOV    SP, FP                    ; Restore Stack Pointer",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 27,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = 15\nwidened = 10\ntruncated = 3\n"
+      },
+      {
+        "step": 20,
+        "pc": 20,
+        "next_pc": 21,
+        "instruction": "    POP    FP                        ; Restore caller Frame Pointer",
+        "op": "POP",
+        "cycles": 1,
+        "total_cycles": 28,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFFC",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = 15\nwidened = 10\ntruncated = 3\n"
+      },
+      {
+        "step": 21,
+        "pc": 21,
+        "next_pc": 4,
+        "instruction": "    RET                              ; Return to caller",
+        "op": "RET",
+        "cycles": 2,
+        "total_cycles": 30,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "c = 15\nwidened = 10\ntruncated = 3\n"
+      },
+      {
+        "step": 22,
+        "pc": 4,
+        "next_pc": 5,
+        "instruction": "    HALT                             ; Halt execution after main returns",
+        "op": "HALT",
+        "cycles": 1,
+        "total_cycles": 31,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": true,
+        "stdout_accum": "c = 15\nwidened = 10\ntruncated = 3\n"
+      }
+    ]
+  }
+}

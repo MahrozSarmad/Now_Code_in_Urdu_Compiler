@@ -1,0 +1,8 @@
+# Invalid: Array index must be poora (int) and within bounds
+zubaan BadArrayIndex {
+    kaam shuru() {
+        banao poora[5] arr = [1, 2, 3, 4, 5];
+        banao poora val1 = arr[2.5]; # Error: array index must be 'poora', got 'asharia'
+        banao poora val2 = arr[10];  # Error: index 10 out of bounds for array of size 5
+    }
+}

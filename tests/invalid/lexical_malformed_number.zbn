@@ -1,0 +1,7 @@
+# Invalid: Malformed floating-point literals
+zubaan MalformedNumbers {
+    kaam shuru() {
+        banao asharia a = 12.34.56;
+        banao asharia b = 99.;
+    }
+}

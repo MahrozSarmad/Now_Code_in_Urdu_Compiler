@@ -1,0 +1,10 @@
+# Optimization Demo: Unreachable Code Elimination
+zubaan DemoUnreachable {
+    kaam shuru() {
+        agar (5 > 2) {
+            likho("Always executed");
+        } warna {
+            likho("Never executed - dead branch");
+        }
+    }
+}

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zubaan Compiler Construction Workbench & Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Mermaid.js for CFG diagram rendering -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <script>
+    if (window.mermaid) {
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: 'dark',
+        flowchart: { curve: 'basis', htmlLabels: true }
+      });
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Top Navigation & Controls Bar -->
+  <header>
+    <div class="header-container">
+      <div class="brand">
+        <span class="brand-logo">ZUBAAN</span>
+        <span class="brand-badge">Phase 8 Visualizer</span>
+      </div>
+      <div class="controls-bar">
+        <div class="select-group">
+          <label for="sample-select">Sample Program:</label>
+          <select id="sample-select">
+            <option value="">Loading samples...</option>
+          </select>
+        </div>
+        <div class="file-group">
+          <label for="file-input">Load State JSON:</label>
+          <input type="file" id="file-input" accept=".json">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Compiler Metadata Strip -->
+  <div class="meta-bar">
+    <div class="meta-item">Source: <span class="meta-val" id="meta-filename">-</span></div>
+    <div class="meta-item">LOC: <span class="meta-val" id="meta-loc">0</span></div>
+    <div class="meta-item">Tokens: <span class="meta-val" id="meta-tokens">0</span></div>
+    <div class="meta-item">TAC Quads: <span class="meta-val" id="meta-tac">0</span></div>
+    <div class="meta-item">Optimized TAC: <span class="meta-val" id="meta-opt">0</span></div>
+    <div class="meta-item">Assembly: <span class="meta-val" id="meta-asm">0</span></div>
+    <div class="meta-item">Cycles: <span class="meta-val" id="meta-cycles">0</span></div>
+  </div>
+
+  <!-- Navigation Tabs -->
+  <nav class="tabs-nav">
+    <button class="tab-btn active" data-tab="tab-source">1. Source</button>
+    <button class="tab-btn" data-tab="tab-tokens">2. Lexer <span class="tab-badge">Tokens</span></button>
+    <button class="tab-btn" data-tab="tab-ast">3. AST <span class="tab-badge">Hierarchy</span></button>
+    <button class="tab-btn" data-tab="tab-sym">4. Symbol Table <span class="tab-badge">Scopes</span></button>
+    <button class="tab-btn" data-tab="tab-tac">5. TAC IR <span class="tab-badge">Quadruples</span></button>
+    <button class="tab-btn" data-tab="tab-cfg">6. CFG <span class="tab-badge">Graph</span></button>
+    <button class="tab-btn" data-tab="tab-opt">7. Optimizer <span class="tab-badge">Fixed-Point</span></button>
+    <button class="tab-btn" data-tab="tab-asm">8. Assembly <span class="tab-badge">ISA & RegAlloc</span></button>
+    <button class="tab-btn" data-tab="tab-vm">9. VM Stepper <span class="tab-badge">Debugger</span></button>
+  </nav>
+
+  <!-- Tab Content Panes -->
+  <main>
+
+    <!-- Tab 1: Source Code -->
+    <section id="tab-source" class="tab-pane active">
+      <div class="card">
+        <div class="card-title">
+          <span>Zubaan Source Code (.zbn)</span>
+          <span style="font-size: 12px; color: var(--text-muted);">Roman-Urdu Keywords with C-like Block Syntax</span>
+        </div>
+        <div class="code-container" id="source-code-view">
+          <!-- Populated by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 2: Lexer Tokens -->
+    <section id="tab-tokens" class="tab-pane">
+      <div class="card">
+        <div class="card-title">
+          <span>Lexical Token Stream (Phase 2)</span>
+          <span id="token-filter-count" class="badge badge-literal">0 / 0</span>
+        </div>
+        <div style="display: flex; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; align-items: center;">
+          <input type="text" id="token-search-input" placeholder="Search lexeme or token type..." style="flex: 1; min-width: 200px;">
+          <div style="display: flex; gap: 6px;">
+            <button class="token-cat-btn active" data-category="ALL">All</button>
+            <button class="token-cat-btn" data-category="Keyword">Keywords</button>
+            <button class="token-cat-btn" data-category="Identifier">Identifiers</button>
+            <button class="token-cat-btn" data-category="Literal">Literals</button>
+            <button class="token-cat-btn" data-category="Operator">Operators</button>
+            <button class="token-cat-btn" data-category="Delimiter">Delimiters</button>
+          </div>
+        </div>
+        <div class="table-wrapper" style="max-height: 500px;">
+          <table>
+            <thead>
+              <tr>
+                <th style="width: 60px;">#</th>
+                <th style="width: 120px;">Category</th>
+                <th style="width: 160px;">Token Type</th>
+                <th>Lexeme</th>
+                <th>Decoded Value</th>
+                <th style="width: 100px;">Line:Col</th>
+              </tr>
+            </thead>
+            <tbody id="tokens-table-body">
+              <!-- Populated by JavaScript -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 3: Abstract Syntax Tree (AST) -->
+    <section id="tab-ast" class="tab-pane">
+      <div class="card">
+        <div class="card-title">
+          <span>Abstract Syntax Tree (AST) (Phase 3a)</span>
+          <button id="btn-toggle-ast-view">View Indented Text</button>
+        </div>
+        <div id="ast-tree-container" class="code-container" style="max-height: 540px;">
+          <!-- Interactive Collapsible Tree -->
+        </div>
+        <pre id="ast-pretty-view" class="code-container" style="display: none; max-height: 540px;">
+          <!-- Indented Plaintext View -->
+        </pre>
+      </div>
+    </section>
+
+    <!-- Tab 4: Scoped Symbol Table -->
+    <section id="tab-sym" class="tab-pane">
+      <div class="card">
+        <div class="card-title">
+          <span>Scoped Symbol Table (Phase 4)</span>
+          <div class="select-group">
+            <label for="sym-scope-select">Filter Scope:</label>
+            <select id="sym-scope-select">
+              <option value="ALL">All Scopes</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrapper" style="max-height: 400px; margin-bottom: 20px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Scope Environment</th>
+                <th style="width: 70px;">Level</th>
+                <th>Identifier</th>
+                <th style="width: 120px;">Kind</th>
+                <th>Formal Type / Signature</th>
+                <th style="width: 100px;">Line:Col</th>
+              </tr>
+            </thead>
+            <tbody id="symbol-table-body">
+              <!-- Populated by JavaScript -->
+            </tbody>
+          </table>
+        </div>
+        <div class="card-title" style="font-size: 14px;">ASCII Aligned Table View</div>
+        <pre id="symbol-table-raw" class="diff-view" style="max-height: 200px;"></pre>
+      </div>
+    </section>
+
+    <!-- Tab 5: Three-Address Code (TAC) -->
+    <section id="tab-tac" class="tab-pane">
+      <div class="card">
+        <div class="card-title">
+          <span>Intermediate Representation (Three-Address Code) (Phase 5)</span>
+          <div style="display: flex; gap: 6px;">
+            <button class="tac-view-btn active" data-view="numbered">Quadruples (Numbered TAC)</button>
+            <button class="tac-view-btn" data-view="triples">Triples Format</button>
+            <button class="tac-view-btn" data-view="indirect">Indirect Triples</button>
+          </div>
+        </div>
+        <pre id="tac-numbered-view" class="code-container" style="max-height: 520px;"></pre>
+        <pre id="tac-triples-view" class="code-container" style="display: none; max-height: 520px;"></pre>
+        <pre id="tac-indirect-view" class="code-container" style="display: none; max-height: 520px;"></pre>
+      </div>
+    </section>
+
+    <!-- Tab 6: Control Flow Graph (CFG) -->
+    <section id="tab-cfg" class="tab-pane">
+      <div class="card">
+        <div class="card-title">
+          <span>Control Flow Graph & Dominator Tree (Phase 6)</span>
+          <div class="select-group">
+            <label for="cfg-func-select">Select Function:</label>
+            <select id="cfg-func-select">
+              <!-- Populated by JavaScript -->
+            </select>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div>
+            <div class="card-title" style="font-size: 14px;">Visual Graph (Mermaid Flowchart)</div>
+            <div id="cfg-diagram-container" style="background-color: #0b0e14; border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 16px; min-height: 380px; overflow: auto; text-align: center;">
+              <!-- Mermaid Diagram -->
+            </div>
+          </div>
+          <div>
+            <div class="card-title" style="font-size: 14px;">Natural Loops Detected</div>
+            <div id="cfg-loops-container" style="margin-bottom: 16px;"></div>
+            <div class="card-title" style="font-size: 14px;">Basic Blocks Inspection</div>
+            <div id="cfg-blocks-container" style="max-height: 340px; overflow-y: auto;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 7: Code Optimization Pipeline -->
+    <section id="tab-opt" class="tab-pane">
+      <div class="card">
+        <div class="card-title">
+          <span>Fixed-Point Optimization Pipeline (Phase 6)</span>
+        </div>
+        <!-- Summary KPI Cards -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 20px;">
+          <div class="reg-box">
+            <div class="reg-name">Initial TAC Count</div>
+            <div class="reg-val" id="opt-initial-count">0</div>
+          </div>
+          <div class="reg-box">
+            <div class="reg-name">Optimized Count</div>
+            <div class="reg-val" id="opt-final-count">0</div>
+          </div>
+          <div class="reg-box">
+            <div class="reg-name">Instructions Removed</div>
+            <div class="reg-val" id="opt-delta-count" style="color: var(--accent-green);">0</div>
+          </div>
+          <div class="reg-box">
+            <div class="reg-name">Reduction Percentage</div>
+            <div class="reg-val" id="opt-percent" style="color: var(--accent-green);">0%</div>
+          </div>
+          <div class="reg-box">
+            <div class="reg-name">Fixed-Point Iterations</div>
+            <div class="reg-val" id="opt-iterations">0</div>
+          </div>
+        </div>
+
+        <div class="card-title" style="font-size: 14px;">Optimization Summary Table</div>
+        <pre id="opt-summary-table" class="diff-view" style="margin-bottom: 20px;"></pre>
+
+        <div class="card-title" style="font-size: 14px;">Pass-by-Pass Audit & Diffs</div>
+        <div id="opt-passes-container" style="margin-bottom: 20px;"></div>
+
+        <div class="grid-2">
+          <div>
+            <div class="card-title" style="font-size: 13px;">Unoptimized TAC</div>
+            <pre id="opt-unopt-tac" class="code-container" style="max-height: 350px;"></pre>
+          </div>
+          <div>
+            <div class="card-title" style="font-size: 13px;">Optimized TAC</div>
+            <pre id="opt-optimized-tac" class="code-container" style="max-height: 350px;"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 8: Target Assembly & Codegen -->
+    <section id="tab-asm" class="tab-pane">
+      <div class="card">
+        <div class="card-title">
+          <span>Target Code Generation & Register Allocation (Phase 7)</span>
+        </div>
+        <div class="grid-2">
+          <div>
+            <div class="card-title" style="font-size: 14px;">Zubaan Target Assembly (ISA)</div>
+            <div class="table-wrapper" style="max-height: 480px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th style="width: 50px;">PC</th>
+                    <th style="width: 90px;">Opcode</th>
+                    <th>Operands</th>
+                    <th style="width: 60px;">Cycles</th>
+                    <th>Comment</th>
+                  </tr>
+                </thead>
+                <tbody id="asm-table-body">
+                  <!-- Populated by JavaScript -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div>
+            <div class="card-title" style="font-size: 14px;">Linear Scan Register Allocation (Poletto & Sarkar)</div>
+            <div id="reg-alloc-container">
+              <!-- Populated by JavaScript -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 9: VM Stepper & Debugger -->
+    <section id="tab-vm" class="tab-pane">
+      <div class="card">
+        <div class="card-title">
+          <span>Virtual Machine Execution Stepper (Phase 7)</span>
+          <span id="vm-step-counter" class="badge badge-identifier">Step 0 / 0</span>
+        </div>
+
+        <!-- Controls -->
+        <div class="stepper-controls">
+          <button id="vm-btn-play" class="btn-primary">Play ▶</button>
+          <button id="vm-btn-step-fwd">Step Forward ⏭</button>
+          <button id="vm-btn-step-back">Step Back ⏮</button>
+          <button id="vm-btn-reset">Reset ↺</button>
+          <div class="select-group" style="margin-left: auto;">
+            <label for="vm-speed-select">Speed:</label>
+            <select id="vm-speed-select">
+              <option value="600">Slow (600ms)</option>
+              <option value="300" selected>Normal (300ms)</option>
+              <option value="100">Fast (100ms)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Architectural Registers Display -->
+        <div class="registers-grid">
+          <div class="reg-box"><div class="reg-name">R0 (Ret/Acc)</div><div class="reg-val" id="reg-R0">0</div></div>
+          <div class="reg-box"><div class="reg-name">R1</div><div class="reg-val" id="reg-R1">0</div></div>
+          <div class="reg-box"><div class="reg-name">R2</div><div class="reg-val" id="reg-R2">0</div></div>
+          <div class="reg-box"><div class="reg-name">R3</div><div class="reg-val" id="reg-R3">0</div></div>
+          <div class="reg-box"><div class="reg-name">R4</div><div class="reg-val" id="reg-R4">0</div></div>
+          <div class="reg-box"><div class="reg-name">R5</div><div class="reg-val" id="reg-R5">0</div></div>
+          <div class="reg-box"><div class="reg-name">R6 (Scratch)</div><div class="reg-val" id="reg-R6">0</div></div>
+          <div class="reg-box"><div class="reg-name">R7 (Scratch)</div><div class="reg-val" id="reg-R7">0</div></div>
+          <div class="reg-box"><div class="reg-name">SP (Stack)</div><div class="reg-val" id="reg-SP" style="color: var(--accent-purple);">0x10000</div></div>
+          <div class="reg-box"><div class="reg-name">FP (Frame)</div><div class="reg-val" id="reg-FP" style="color: var(--accent-purple);">0x10000</div></div>
+          <div class="reg-box"><div class="reg-name">CMP (Flag)</div><div class="reg-val" id="reg-CMP" style="color: var(--accent-orange);">0</div></div>
+        </div>
+
+        <div class="grid-2">
+          <div>
+            <div class="card-title" style="font-size: 14px;">Simulated Console Output (likho)</div>
+            <pre class="console-output" id="vm-console-output"></pre>
+          </div>
+          <div>
+            <div class="card-title" style="font-size: 14px;">Stack Memory Sample ([FP] / [SP])</div>
+            <div class="code-container" id="vm-stack-sample" style="max-height: 150px; font-size: 12px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Zubaan Compiler Construction University Project &bull; Hand-crafted Python Compiler Pipeline &bull; Phases 1 through 8
+  </footer>
+
+  <!-- Bundled Pre-Compiled Samples for zero-config offline execution -->
+  <script src="samples.js"></script>
+  <!-- Main Visualizer Application Logic -->
+  <script src="app.js"></script>
+</body>
+</html>

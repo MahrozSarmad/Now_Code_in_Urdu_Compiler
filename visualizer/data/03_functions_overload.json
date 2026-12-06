@@ -1,0 +1,4190 @@
+{
+  "metadata": {
+    "compiler": "Zubaan Compiler v1.0",
+    "source_filename": "03_functions_overload.zbn",
+    "source_path": "/home/mahroz-sarmad/Desktop/cc_project/tests/valid/03_functions_overload.zbn",
+    "lines_of_code": 19,
+    "exported_at": "2026-11-14T06:42:58.986723+00:00"
+  },
+  "source": {
+    "content": "zubaan OverloadingDemo {\n    # Function overloading by parameter types\n    kaam hisab(poora x) -> poora {\n        wapis x * 2;\n    }\n\n    kaam hisab(asharia x) -> asharia {\n        wapis x * 2.5;\n    }\n\n    kaam shuru() {\n        banao poora i_val = 5;\n        banao asharia f_val = 4.0;\n        banao poora r1 = hisab(i_val);\n        banao asharia r2 = hisab(f_val);\n        likho(\"r1 = \", r1);\n        likho(\"r2 = \", r2);\n    }\n}\n",
+    "lines": [
+      "zubaan OverloadingDemo {",
+      "    # Function overloading by parameter types",
+      "    kaam hisab(poora x) -> poora {",
+      "        wapis x * 2;",
+      "    }",
+      "",
+      "    kaam hisab(asharia x) -> asharia {",
+      "        wapis x * 2.5;",
+      "    }",
+      "",
+      "    kaam shuru() {",
+      "        banao poora i_val = 5;",
+      "        banao asharia f_val = 4.0;",
+      "        banao poora r1 = hisab(i_val);",
+      "        banao asharia r2 = hisab(f_val);",
+      "        likho(\"r1 = \", r1);",
+      "        likho(\"r2 = \", r2);",
+      "    }",
+      "}"
+    ]
+  },
+  "tokens": {
+    "count": 85,
+    "token_list": [
+      {
+        "index": 0,
+        "type": "ZUBAAN",
+        "lexeme": "zubaan",
+        "literal": null,
+        "line": 1,
+        "column": 1,
+        "length": 6,
+        "category": "Keyword"
+      },
+      {
+        "index": 1,
+        "type": "IDENTIFIER",
+        "lexeme": "OverloadingDemo",
+        "literal": null,
+        "line": 1,
+        "column": 8,
+        "length": 15,
+        "category": "Identifier"
+      },
+      {
+        "index": 2,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 1,
+        "column": 24,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 3,
+        "type": "KAAM",
+        "lexeme": "kaam",
+        "literal": null,
+        "line": 3,
+        "column": 5,
+        "length": 4,
+        "category": "Keyword"
+      },
+      {
+        "index": 4,
+        "type": "IDENTIFIER",
+        "lexeme": "hisab",
+        "literal": null,
+        "line": 3,
+        "column": 10,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 5,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 3,
+        "column": 15,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 6,
+        "type": "POORA",
+        "lexeme": "poora",
+        "literal": null,
+        "line": 3,
+        "column": 16,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 7,
+        "type": "IDENTIFIER",
+        "lexeme": "x",
+        "literal": null,
+        "line": 3,
+        "column": 22,
+        "length": 1,
+        "category": "Identifier"
+      },
+      {
+        "index": 8,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 3,
+        "column": 23,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 9,
+        "type": "ARROW",
+        "lexeme": "->",
+        "literal": null,
+        "line": 3,
+        "column": 25,
+        "length": 2,
+        "category": "Delimiter"
+      },
+      {
+        "index": 10,
+        "type": "POORA",
+        "lexeme": "poora",
+        "literal": null,
+        "line": 3,
+        "column": 28,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 11,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 3,
+        "column": 34,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 12,
+        "type": "WAPIS",
+        "lexeme": "wapis",
+        "literal": null,
+        "line": 4,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 13,
+        "type": "IDENTIFIER",
+        "lexeme": "x",
+        "literal": null,
+        "line": 4,
+        "column": 15,
+        "length": 1,
+        "category": "Identifier"
+      },
+      {
+        "index": 14,
+        "type": "STAR",
+        "lexeme": "*",
+        "literal": null,
+        "line": 4,
+        "column": 17,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 15,
+        "type": "INT_LITERAL",
+        "lexeme": "2",
+        "literal": 2,
+        "line": 4,
+        "column": 19,
+        "length": 1,
+        "category": "Literal"
+      },
+      {
+        "index": 16,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 4,
+        "column": 20,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 17,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 5,
+        "column": 5,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 18,
+        "type": "KAAM",
+        "lexeme": "kaam",
+        "literal": null,
+        "line": 7,
+        "column": 5,
+        "length": 4,
+        "category": "Keyword"
+      },
+      {
+        "index": 19,
+        "type": "IDENTIFIER",
+        "lexeme": "hisab",
+        "literal": null,
+        "line": 7,
+        "column": 10,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 20,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 7,
+        "column": 15,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 21,
+        "type": "ASHARIA",
+        "lexeme": "asharia",
+        "literal": null,
+        "line": 7,
+        "column": 16,
+        "length": 7,
+        "category": "Keyword"
+      },
+      {
+        "index": 22,
+        "type": "IDENTIFIER",
+        "lexeme": "x",
+        "literal": null,
+        "line": 7,
+        "column": 24,
+        "length": 1,
+        "category": "Identifier"
+      },
+      {
+        "index": 23,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 7,
+        "column": 25,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 24,
+        "type": "ARROW",
+        "lexeme": "->",
+        "literal": null,
+        "line": 7,
+        "column": 27,
+        "length": 2,
+        "category": "Delimiter"
+      },
+      {
+        "index": 25,
+        "type": "ASHARIA",
+        "lexeme": "asharia",
+        "literal": null,
+        "line": 7,
+        "column": 30,
+        "length": 7,
+        "category": "Keyword"
+      },
+      {
+        "index": 26,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 7,
+        "column": 38,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 27,
+        "type": "WAPIS",
+        "lexeme": "wapis",
+        "literal": null,
+        "line": 8,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 28,
+        "type": "IDENTIFIER",
+        "lexeme": "x",
+        "literal": null,
+        "line": 8,
+        "column": 15,
+        "length": 1,
+        "category": "Identifier"
+      },
+      {
+        "index": 29,
+        "type": "STAR",
+        "lexeme": "*",
+        "literal": null,
+        "line": 8,
+        "column": 17,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 30,
+        "type": "FLOAT_LITERAL",
+        "lexeme": "2.5",
+        "literal": 2.5,
+        "line": 8,
+        "column": 19,
+        "length": 3,
+        "category": "Literal"
+      },
+      {
+        "index": 31,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 8,
+        "column": 22,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 32,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 9,
+        "column": 5,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 33,
+        "type": "KAAM",
+        "lexeme": "kaam",
+        "literal": null,
+        "line": 11,
+        "column": 5,
+        "length": 4,
+        "category": "Keyword"
+      },
+      {
+        "index": 34,
+        "type": "IDENTIFIER",
+        "lexeme": "shuru",
+        "literal": null,
+        "line": 11,
+        "column": 10,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 35,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 11,
+        "column": 15,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 36,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 11,
+        "column": 16,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 37,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 11,
+        "column": 18,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 38,
+        "type": "BANAO",
+        "lexeme": "banao",
+        "literal": null,
+        "line": 12,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 39,
+        "type": "POORA",
+        "lexeme": "poora",
+        "literal": null,
+        "line": 12,
+        "column": 15,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 40,
+        "type": "IDENTIFIER",
+        "lexeme": "i_val",
+        "literal": null,
+        "line": 12,
+        "column": 21,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 41,
+        "type": "ASSIGN",
+        "lexeme": "=",
+        "literal": null,
+        "line": 12,
+        "column": 27,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 42,
+        "type": "INT_LITERAL",
+        "lexeme": "5",
+        "literal": 5,
+        "line": 12,
+        "column": 29,
+        "length": 1,
+        "category": "Literal"
+      },
+      {
+        "index": 43,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 12,
+        "column": 30,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 44,
+        "type": "BANAO",
+        "lexeme": "banao",
+        "literal": null,
+        "line": 13,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 45,
+        "type": "ASHARIA",
+        "lexeme": "asharia",
+        "literal": null,
+        "line": 13,
+        "column": 15,
+        "length": 7,
+        "category": "Keyword"
+      },
+      {
+        "index": 46,
+        "type": "IDENTIFIER",
+        "lexeme": "f_val",
+        "literal": null,
+        "line": 13,
+        "column": 23,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 47,
+        "type": "ASSIGN",
+        "lexeme": "=",
+        "literal": null,
+        "line": 13,
+        "column": 29,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 48,
+        "type": "FLOAT_LITERAL",
+        "lexeme": "4.0",
+        "literal": 4.0,
+        "line": 13,
+        "column": 31,
+        "length": 3,
+        "category": "Literal"
+      },
+      {
+        "index": 49,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 13,
+        "column": 34,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 50,
+        "type": "BANAO",
+        "lexeme": "banao",
+        "literal": null,
+        "line": 14,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 51,
+        "type": "POORA",
+        "lexeme": "poora",
+        "literal": null,
+        "line": 14,
+        "column": 15,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 52,
+        "type": "IDENTIFIER",
+        "lexeme": "r1",
+        "literal": null,
+        "line": 14,
+        "column": 21,
+        "length": 2,
+        "category": "Identifier"
+      },
+      {
+        "index": 53,
+        "type": "ASSIGN",
+        "lexeme": "=",
+        "literal": null,
+        "line": 14,
+        "column": 24,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 54,
+        "type": "IDENTIFIER",
+        "lexeme": "hisab",
+        "literal": null,
+        "line": 14,
+        "column": 26,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 55,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 14,
+        "column": 31,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 56,
+        "type": "IDENTIFIER",
+        "lexeme": "i_val",
+        "literal": null,
+        "line": 14,
+        "column": 32,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 57,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 14,
+        "column": 37,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 58,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 14,
+        "column": 38,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 59,
+        "type": "BANAO",
+        "lexeme": "banao",
+        "literal": null,
+        "line": 15,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 60,
+        "type": "ASHARIA",
+        "lexeme": "asharia",
+        "literal": null,
+        "line": 15,
+        "column": 15,
+        "length": 7,
+        "category": "Keyword"
+      },
+      {
+        "index": 61,
+        "type": "IDENTIFIER",
+        "lexeme": "r2",
+        "literal": null,
+        "line": 15,
+        "column": 23,
+        "length": 2,
+        "category": "Identifier"
+      },
+      {
+        "index": 62,
+        "type": "ASSIGN",
+        "lexeme": "=",
+        "literal": null,
+        "line": 15,
+        "column": 26,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 63,
+        "type": "IDENTIFIER",
+        "lexeme": "hisab",
+        "literal": null,
+        "line": 15,
+        "column": 28,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 64,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 15,
+        "column": 33,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 65,
+        "type": "IDENTIFIER",
+        "lexeme": "f_val",
+        "literal": null,
+        "line": 15,
+        "column": 34,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 66,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 15,
+        "column": 39,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 67,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 15,
+        "column": 40,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 68,
+        "type": "LIKHO",
+        "lexeme": "likho",
+        "literal": null,
+        "line": 16,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 69,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 16,
+        "column": 14,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 70,
+        "type": "STRING_LITERAL",
+        "lexeme": "\"r1 = \"",
+        "literal": "r1 = ",
+        "line": 16,
+        "column": 15,
+        "length": 7,
+        "category": "Literal"
+      },
+      {
+        "index": 71,
+        "type": "COMMA",
+        "lexeme": ",",
+        "literal": null,
+        "line": 16,
+        "column": 22,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 72,
+        "type": "IDENTIFIER",
+        "lexeme": "r1",
+        "literal": null,
+        "line": 16,
+        "column": 24,
+        "length": 2,
+        "category": "Identifier"
+      },
+      {
+        "index": 73,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 16,
+        "column": 26,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 74,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 16,
+        "column": 27,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 75,
+        "type": "LIKHO",
+        "lexeme": "likho",
+        "literal": null,
+        "line": 17,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 76,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 17,
+        "column": 14,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 77,
+        "type": "STRING_LITERAL",
+        "lexeme": "\"r2 = \"",
+        "literal": "r2 = ",
+        "line": 17,
+        "column": 15,
+        "length": 7,
+        "category": "Literal"
+      },
+      {
+        "index": 78,
+        "type": "COMMA",
+        "lexeme": ",",
+        "literal": null,
+        "line": 17,
+        "column": 22,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 79,
+        "type": "IDENTIFIER",
+        "lexeme": "r2",
+        "literal": null,
+        "line": 17,
+        "column": 24,
+        "length": 2,
+        "category": "Identifier"
+      },
+      {
+        "index": 80,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 17,
+        "column": 26,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 81,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 17,
+        "column": 27,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 82,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 18,
+        "column": 5,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 83,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 19,
+        "column": 1,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 84,
+        "type": "EOF",
+        "lexeme": "",
+        "literal": null,
+        "line": 20,
+        "column": 1,
+        "length": 0,
+        "category": "Delimiter"
+      }
+    ]
+  },
+  "ast": {
+    "root": {
+      "node_type": "Program",
+      "line": 1,
+      "column": 1,
+      "name": "OverloadingDemo",
+      "declarations": [
+        {
+          "node_type": "FunctionDecl",
+          "line": 3,
+          "column": 5,
+          "name": "hisab",
+          "params": [
+            {
+              "node_type": "Param",
+              "line": 3,
+              "column": 16,
+              "param_type": "poora",
+              "name": "x",
+              "is_array": false
+            }
+          ],
+          "return_type": "poora",
+          "body": {
+            "node_type": "Block",
+            "line": 3,
+            "column": 34,
+            "statements": [
+              {
+                "node_type": "ReturnStmt",
+                "line": 4,
+                "column": 9,
+                "expr": {
+                  "node_type": "BinaryExpr",
+                  "line": 4,
+                  "column": 17,
+                  "left": {
+                    "node_type": "Identifier",
+                    "line": 4,
+                    "column": 15,
+                    "name": "x"
+                  },
+                  "op": "*",
+                  "right": {
+                    "node_type": "IntLiteral",
+                    "line": 4,
+                    "column": 19,
+                    "value": 2
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node_type": "FunctionDecl",
+          "line": 7,
+          "column": 5,
+          "name": "hisab",
+          "params": [
+            {
+              "node_type": "Param",
+              "line": 7,
+              "column": 16,
+              "param_type": "asharia",
+              "name": "x",
+              "is_array": false
+            }
+          ],
+          "return_type": "asharia",
+          "body": {
+            "node_type": "Block",
+            "line": 7,
+            "column": 38,
+            "statements": [
+              {
+                "node_type": "ReturnStmt",
+                "line": 8,
+                "column": 9,
+                "expr": {
+                  "node_type": "BinaryExpr",
+                  "line": 8,
+                  "column": 17,
+                  "left": {
+                    "node_type": "Identifier",
+                    "line": 8,
+                    "column": 15,
+                    "name": "x"
+                  },
+                  "op": "*",
+                  "right": {
+                    "node_type": "FloatLiteral",
+                    "line": 8,
+                    "column": 19,
+                    "value": 2.5
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "node_type": "FunctionDecl",
+          "line": 11,
+          "column": 5,
+          "name": "shuru",
+          "params": [],
+          "return_type": "khali",
+          "body": {
+            "node_type": "Block",
+            "line": 11,
+            "column": 18,
+            "statements": [
+              {
+                "node_type": "VarDecl",
+                "line": 12,
+                "column": 9,
+                "var_type": "poora",
+                "name": "i_val",
+                "array_size": null,
+                "init": {
+                  "node_type": "IntLiteral",
+                  "line": 12,
+                  "column": 29,
+                  "value": 5
+                }
+              },
+              {
+                "node_type": "VarDecl",
+                "line": 13,
+                "column": 9,
+                "var_type": "asharia",
+                "name": "f_val",
+                "array_size": null,
+                "init": {
+                  "node_type": "FloatLiteral",
+                  "line": 13,
+                  "column": 31,
+                  "value": 4.0
+                }
+              },
+              {
+                "node_type": "VarDecl",
+                "line": 14,
+                "column": 9,
+                "var_type": "poora",
+                "name": "r1",
+                "array_size": null,
+                "init": {
+                  "node_type": "CallExpr",
+                  "line": 14,
+                  "column": 31,
+                  "callee": "hisab",
+                  "args": [
+                    {
+                      "node_type": "Identifier",
+                      "line": 14,
+                      "column": 32,
+                      "name": "i_val"
+                    }
+                  ],
+                  "resolved_params": [
+                    "poora"
+                  ]
+                }
+              },
+              {
+                "node_type": "VarDecl",
+                "line": 15,
+                "column": 9,
+                "var_type": "asharia",
+                "name": "r2",
+                "array_size": null,
+                "init": {
+                  "node_type": "CallExpr",
+                  "line": 15,
+                  "column": 33,
+                  "callee": "hisab",
+                  "args": [
+                    {
+                      "node_type": "Identifier",
+                      "line": 15,
+                      "column": 34,
+                      "name": "f_val"
+                    }
+                  ],
+                  "resolved_params": [
+                    "asharia"
+                  ]
+                }
+              },
+              {
+                "node_type": "PrintStmt",
+                "line": 16,
+                "column": 9,
+                "args": [
+                  {
+                    "node_type": "StringLiteral",
+                    "line": 16,
+                    "column": 15,
+                    "value": "r1 = "
+                  },
+                  {
+                    "node_type": "Identifier",
+                    "line": 16,
+                    "column": 24,
+                    "name": "r1"
+                  }
+                ]
+              },
+              {
+                "node_type": "PrintStmt",
+                "line": 17,
+                "column": 9,
+                "args": [
+                  {
+                    "node_type": "StringLiteral",
+                    "line": 17,
+                    "column": 15,
+                    "value": "r2 = "
+                  },
+                  {
+                    "node_type": "Identifier",
+                    "line": 17,
+                    "column": 24,
+                    "name": "r2"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pretty_str": "Program (name='OverloadingDemo')\n  FunctionDecl (name='hisab', return_type='poora')\n    Param (param_type='poora', name='x', is_array=False)\n    Block\n      ReturnStmt\n        BinaryExpr (op='*')\n          Identifier (name='x')\n          IntLiteral (value=2)\n  FunctionDecl (name='hisab', return_type='asharia')\n    Param (param_type='asharia', name='x', is_array=False)\n    Block\n      ReturnStmt\n        BinaryExpr (op='*')\n          Identifier (name='x')\n          FloatLiteral (value=2.5)\n  FunctionDecl (name='shuru', params=[], return_type='khali')\n    Block\n      VarDecl (var_type='poora', name='i_val', array_size=None)\n        IntLiteral (value=5)\n      VarDecl (var_type='asharia', name='f_val', array_size=None)\n        FloatLiteral (value=4.0)\n      VarDecl (var_type='poora', name='r1', array_size=None)\n        CallExpr (callee='hisab', resolved_params=['poora'])\n          Identifier (name='i_val')\n      VarDecl (var_type='asharia', name='r2', array_size=None)\n        CallExpr (callee='hisab', resolved_params=['asharia'])\n          Identifier (name='f_val')\n      PrintStmt\n        StringLiteral (value='r1 = ')\n        Identifier (name='r1')\n      PrintStmt\n        StringLiteral (value='r2 = ')\n        Identifier (name='r2')"
+  },
+  "symbol_table": {
+    "table_text": "+-------------------+-------+------------+-----------+------------------------+----------+\n| Scope             | Level | Identifier | Kind      | Type / Signature       | Line:Col |\n+-------------------+-------+------------+-----------+------------------------+----------+\n| global            | 0     | hisab      | FUNCTION  | (poora x) -> poora     | 3:5      |\n| global            | 0     | hisab      | FUNCTION  | (asharia x) -> asharia | 7:5      |\n| global            | 0     | shuru      | FUNCTION  | () -> khali            | 11:5     |\n| global.func_hisab | 1     | x          | PARAMETER | poora                  | 3:16     |\n| global.func_hisab | 1     | x          | PARAMETER | asharia                | 7:16     |\n| global.func_shuru | 1     | i_val      | VARIABLE  | poora                  | 12:9     |\n| global.func_shuru | 1     | f_val      | VARIABLE  | asharia                | 13:9     |\n| global.func_shuru | 1     | r1         | VARIABLE  | poora                  | 14:9     |\n| global.func_shuru | 1     | r2         | VARIABLE  | asharia                | 15:9     |\n+-------------------+-------+------------+-----------+------------------------+----------+",
+    "scopes": [
+      {
+        "name": "global",
+        "level": 0,
+        "symbols": [
+          {
+            "scope_name": "global",
+            "scope_level": 0,
+            "name": "hisab",
+            "kind": "FUNCTION",
+            "type": "poora",
+            "signature": "(poora x) -> poora",
+            "line": 3,
+            "column": 5,
+            "details": ""
+          },
+          {
+            "scope_name": "global",
+            "scope_level": 0,
+            "name": "hisab",
+            "kind": "FUNCTION",
+            "type": "asharia",
+            "signature": "(asharia x) -> asharia",
+            "line": 7,
+            "column": 5,
+            "details": ""
+          },
+          {
+            "scope_name": "global",
+            "scope_level": 0,
+            "name": "shuru",
+            "kind": "FUNCTION",
+            "type": "khali",
+            "signature": "() -> khali",
+            "line": 11,
+            "column": 5,
+            "details": ""
+          }
+        ]
+      },
+      {
+        "name": "global.func_hisab",
+        "level": 1,
+        "symbols": [
+          {
+            "scope_name": "global.func_hisab",
+            "scope_level": 1,
+            "name": "x",
+            "kind": "PARAMETER",
+            "type": "poora",
+            "signature": "poora",
+            "line": 3,
+            "column": 16,
+            "details": ""
+          }
+        ]
+      },
+      {
+        "name": "global.func_hisab",
+        "level": 1,
+        "symbols": [
+          {
+            "scope_name": "global.func_hisab",
+            "scope_level": 1,
+            "name": "x",
+            "kind": "PARAMETER",
+            "type": "asharia",
+            "signature": "asharia",
+            "line": 7,
+            "column": 16,
+            "details": ""
+          }
+        ]
+      },
+      {
+        "name": "global.func_shuru",
+        "level": 1,
+        "symbols": [
+          {
+            "scope_name": "global.func_shuru",
+            "scope_level": 1,
+            "name": "i_val",
+            "kind": "VARIABLE",
+            "type": "poora",
+            "signature": "poora",
+            "line": 12,
+            "column": 9,
+            "details": ""
+          },
+          {
+            "scope_name": "global.func_shuru",
+            "scope_level": 1,
+            "name": "f_val",
+            "kind": "VARIABLE",
+            "type": "asharia",
+            "signature": "asharia",
+            "line": 13,
+            "column": 9,
+            "details": ""
+          },
+          {
+            "scope_name": "global.func_shuru",
+            "scope_level": 1,
+            "name": "r1",
+            "kind": "VARIABLE",
+            "type": "poora",
+            "signature": "poora",
+            "line": 14,
+            "column": 9,
+            "details": ""
+          },
+          {
+            "scope_name": "global.func_shuru",
+            "scope_level": 1,
+            "name": "r2",
+            "kind": "VARIABLE",
+            "type": "asharia",
+            "signature": "asharia",
+            "line": 15,
+            "column": 9,
+            "details": ""
+          }
+        ]
+      }
+    ],
+    "all_symbols": [
+      {
+        "scope_name": "global",
+        "scope_level": 0,
+        "name": "hisab",
+        "kind": "FUNCTION",
+        "type": "poora",
+        "signature": "(poora x) -> poora",
+        "line": 3,
+        "column": 5,
+        "details": ""
+      },
+      {
+        "scope_name": "global",
+        "scope_level": 0,
+        "name": "hisab",
+        "kind": "FUNCTION",
+        "type": "asharia",
+        "signature": "(asharia x) -> asharia",
+        "line": 7,
+        "column": 5,
+        "details": ""
+      },
+      {
+        "scope_name": "global",
+        "scope_level": 0,
+        "name": "shuru",
+        "kind": "FUNCTION",
+        "type": "khali",
+        "signature": "() -> khali",
+        "line": 11,
+        "column": 5,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_hisab",
+        "scope_level": 1,
+        "name": "x",
+        "kind": "PARAMETER",
+        "type": "poora",
+        "signature": "poora",
+        "line": 3,
+        "column": 16,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_hisab",
+        "scope_level": 1,
+        "name": "x",
+        "kind": "PARAMETER",
+        "type": "asharia",
+        "signature": "asharia",
+        "line": 7,
+        "column": 16,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_shuru",
+        "scope_level": 1,
+        "name": "i_val",
+        "kind": "VARIABLE",
+        "type": "poora",
+        "signature": "poora",
+        "line": 12,
+        "column": 9,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_shuru",
+        "scope_level": 1,
+        "name": "f_val",
+        "kind": "VARIABLE",
+        "type": "asharia",
+        "signature": "asharia",
+        "line": 13,
+        "column": 9,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_shuru",
+        "scope_level": 1,
+        "name": "r1",
+        "kind": "VARIABLE",
+        "type": "poora",
+        "signature": "poora",
+        "line": 14,
+        "column": 9,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_shuru",
+        "scope_level": 1,
+        "name": "r2",
+        "kind": "VARIABLE",
+        "type": "asharia",
+        "signature": "asharia",
+        "line": 15,
+        "column": 9,
+        "details": ""
+      }
+    ]
+  },
+  "tac": {
+    "instruction_count": 23,
+    "text": "(000) func begin hisab__poora\n(001)     t0 = x * 2\n(002)     return t0\n(003) func end hisab__poora\n(004) func begin hisab__asharia\n(005)     t1 = x * 2.5\n(006)     return t1\n(007) func end hisab__asharia\n(008) func begin shuru\n(009)     i_val = 5\n(010)     f_val = 4.0\n(011)     param i_val\n(012)     t2 = call hisab__poora, 1\n(013)     r1 = t2\n(014)     param f_val\n(015)     t3 = call hisab__asharia, 1\n(016)     r2 = t3\n(017)     print 'r1 = '\n(018)     print r1\n(019)     print 'r2 = '\n(020)     print r2\n(021)     return\n(022) func end shuru",
+    "triples": "+-------+------------+----------------+------------+\n| Index | Operator   | Argument 1     | Argument 2 |\n+-------+------------+----------------+------------+\n| (0)   | FUNC_BEGIN | hisab__poora   | x          |\n| (1)   | MUL        | x              | 2          |\n| (2)   | RETURN     | (1)            | -          |\n| (3)   | FUNC_END   | hisab__poora   | -          |\n| (4)   | FUNC_BEGIN | hisab__asharia | x          |\n| (5)   | MUL        | x              | 2.5        |\n| (6)   | RETURN     | (5)            | -          |\n| (7)   | FUNC_END   | hisab__asharia | -          |\n| (8)   | FUNC_BEGIN | shuru          | -          |\n| (9)   | ASSIGN     | 5              | -          |\n| (10)  | ASSIGN     | 4.0            | -          |\n| (11)  | PARAM      | i_val          | -          |\n| (12)  | CALL       | hisab__poora   | 1          |\n| (13)  | ASSIGN     | (12)           | -          |\n| (14)  | PARAM      | f_val          | -          |\n| (15)  | CALL       | hisab__asharia | 1          |\n| (16)  | ASSIGN     | (15)           | -          |\n| (17)  | PRINT      | 'r1 = '        | more       |\n| (18)  | PRINT      | r1             | last       |\n| (19)  | PRINT      | 'r2 = '        | more       |\n| (20)  | PRINT      | r2             | last       |\n| (21)  | RETURN     | -              | -          |\n| (22)  | FUNC_END   | shuru          | -          |\n+-------+------------+----------------+------------+",
+    "indirect_triples": "=== Indirect Triples Representation ===\nPointer Table:\n+---------+---------------+\n| Pointer | Triple Target |\n+---------+---------------+\n| [0]     | (0)           |\n| [1]     | (1)           |\n| [2]     | (2)           |\n| [3]     | (3)           |\n| [4]     | (4)           |\n| [5]     | (5)           |\n| [6]     | (6)           |\n| [7]     | (7)           |\n| [8]     | (8)           |\n| [9]     | (9)           |\n| ... (13 more pointers) ... |\n+---------+---------------+\n\nTriple Array (Identical to Triples):\n+-------+------------+----------------+------------+\n| Index | Operator   | Argument 1     | Argument 2 |\n+-------+------------+----------------+------------+\n| (0)   | FUNC_BEGIN | hisab__poora   | x          |\n| (1)   | MUL        | x              | 2          |\n| (2)   | RETURN     | (1)            | -          |\n| (3)   | FUNC_END   | hisab__poora   | -          |\n| (4)   | FUNC_BEGIN | hisab__asharia | x          |\n| (5)   | MUL        | x              | 2.5        |\n| (6)   | RETURN     | (5)            | -          |\n| (7)   | FUNC_END   | hisab__asharia | -          |\n| (8)   | FUNC_BEGIN | shuru          | -          |\n| (9)   | ASSIGN     | 5              | -          |\n| (10)  | ASSIGN     | 4.0            | -          |\n| (11)  | PARAM      | i_val          | -          |\n| (12)  | CALL       | hisab__poora   | 1          |\n| (13)  | ASSIGN     | (12)           | -          |\n| (14)  | PARAM      | f_val          | -          |\n| (15)  | CALL       | hisab__asharia | 1          |\n| (16)  | ASSIGN     | (15)           | -          |\n| (17)  | PRINT      | 'r1 = '        | more       |\n| (18)  | PRINT      | r1             | last       |\n| (19)  | PRINT      | 'r2 = '        | more       |\n| (20)  | PRINT      | r2             | last       |\n| (21)  | RETURN     | -              | -          |\n| (22)  | FUNC_END   | shuru          | -          |\n+-------+------------+----------------+------------+",
+    "instructions": [
+      {
+        "index": 0,
+        "op": "FUNC_BEGIN",
+        "arg1": "hisab__poora",
+        "arg2": "x",
+        "result": null,
+        "text": "func begin hisab__poora"
+      },
+      {
+        "index": 1,
+        "op": "MUL",
+        "arg1": "x",
+        "arg2": "2",
+        "result": "t0",
+        "text": "t0 = x * 2"
+      },
+      {
+        "index": 2,
+        "op": "RETURN",
+        "arg1": "t0",
+        "arg2": null,
+        "result": null,
+        "text": "return t0"
+      },
+      {
+        "index": 3,
+        "op": "FUNC_END",
+        "arg1": "hisab__poora",
+        "arg2": null,
+        "result": null,
+        "text": "func end hisab__poora"
+      },
+      {
+        "index": 4,
+        "op": "FUNC_BEGIN",
+        "arg1": "hisab__asharia",
+        "arg2": "x",
+        "result": null,
+        "text": "func begin hisab__asharia"
+      },
+      {
+        "index": 5,
+        "op": "MUL",
+        "arg1": "x",
+        "arg2": "2.5",
+        "result": "t1",
+        "text": "t1 = x * 2.5"
+      },
+      {
+        "index": 6,
+        "op": "RETURN",
+        "arg1": "t1",
+        "arg2": null,
+        "result": null,
+        "text": "return t1"
+      },
+      {
+        "index": 7,
+        "op": "FUNC_END",
+        "arg1": "hisab__asharia",
+        "arg2": null,
+        "result": null,
+        "text": "func end hisab__asharia"
+      },
+      {
+        "index": 8,
+        "op": "FUNC_BEGIN",
+        "arg1": "shuru",
+        "arg2": null,
+        "result": null,
+        "text": "func begin shuru"
+      },
+      {
+        "index": 9,
+        "op": "ASSIGN",
+        "arg1": "5",
+        "arg2": null,
+        "result": "i_val",
+        "text": "i_val = 5"
+      },
+      {
+        "index": 10,
+        "op": "ASSIGN",
+        "arg1": "4.0",
+        "arg2": null,
+        "result": "f_val",
+        "text": "f_val = 4.0"
+      },
+      {
+        "index": 11,
+        "op": "PARAM",
+        "arg1": "i_val",
+        "arg2": null,
+        "result": null,
+        "text": "param i_val"
+      },
+      {
+        "index": 12,
+        "op": "CALL",
+        "arg1": "hisab__poora",
+        "arg2": "1",
+        "result": "t2",
+        "text": "t2 = call hisab__poora, 1"
+      },
+      {
+        "index": 13,
+        "op": "ASSIGN",
+        "arg1": "t2",
+        "arg2": null,
+        "result": "r1",
+        "text": "r1 = t2"
+      },
+      {
+        "index": 14,
+        "op": "PARAM",
+        "arg1": "f_val",
+        "arg2": null,
+        "result": null,
+        "text": "param f_val"
+      },
+      {
+        "index": 15,
+        "op": "CALL",
+        "arg1": "hisab__asharia",
+        "arg2": "1",
+        "result": "t3",
+        "text": "t3 = call hisab__asharia, 1"
+      },
+      {
+        "index": 16,
+        "op": "ASSIGN",
+        "arg1": "t3",
+        "arg2": null,
+        "result": "r2",
+        "text": "r2 = t3"
+      },
+      {
+        "index": 17,
+        "op": "PRINT",
+        "arg1": "'r1 = '",
+        "arg2": "more",
+        "result": null,
+        "text": "print 'r1 = '"
+      },
+      {
+        "index": 18,
+        "op": "PRINT",
+        "arg1": "r1",
+        "arg2": "last",
+        "result": null,
+        "text": "print r1"
+      },
+      {
+        "index": 19,
+        "op": "PRINT",
+        "arg1": "'r2 = '",
+        "arg2": "more",
+        "result": null,
+        "text": "print 'r2 = '"
+      },
+      {
+        "index": 20,
+        "op": "PRINT",
+        "arg1": "r2",
+        "arg2": "last",
+        "result": null,
+        "text": "print r2"
+      },
+      {
+        "index": 21,
+        "op": "RETURN",
+        "arg1": null,
+        "arg2": null,
+        "result": null,
+        "text": "return"
+      },
+      {
+        "index": 22,
+        "op": "FUNC_END",
+        "arg1": "shuru",
+        "arg2": null,
+        "result": null,
+        "text": "func end shuru"
+      }
+    ],
+    "cfg": {
+      "hisab__poora": {
+        "function_name": "hisab__poora",
+        "mermaid": "flowchart TD\n    B0[\"<b>B0</b><br/>func begin hisab__poora<br/>t0 = x * 2<br/>return t0\"]\n    B1[\"<b>B1</b><br/>func end hisab__poora\"]",
+        "dot": "digraph CFG_hisab__poora {\n    node [shape=box, fontname=\"Courier\"];\n    B0 [label=\"B0:\\nfunc begin hisab__poora\\nt0 = x * 2\\nreturn t0\"];\n    B1 [label=\"B1:\\nfunc end hisab__poora\"];\n}",
+        "blocks": [
+          {
+            "id": 0,
+            "name": "B0",
+            "instructions": [
+              "func begin hisab__poora",
+              "t0 = x * 2",
+              "return t0"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              0
+            ],
+            "idom": null
+          },
+          {
+            "id": 1,
+            "name": "B1",
+            "instructions": [
+              "func end hisab__poora"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              1
+            ],
+            "idom": null
+          }
+        ],
+        "loops": []
+      },
+      "hisab__asharia": {
+        "function_name": "hisab__asharia",
+        "mermaid": "flowchart TD\n    B2[\"<b>B2</b><br/>func begin hisab__asharia<br/>t1 = x * 2.5<br/>return t1\"]\n    B3[\"<b>B3</b><br/>func end hisab__asharia\"]",
+        "dot": "digraph CFG_hisab__asharia {\n    node [shape=box, fontname=\"Courier\"];\n    B2 [label=\"B2:\\nfunc begin hisab__asharia\\nt1 = x * 2.5\\nreturn t1\"];\n    B3 [label=\"B3:\\nfunc end hisab__asharia\"];\n}",
+        "blocks": [
+          {
+            "id": 2,
+            "name": "B2",
+            "instructions": [
+              "func begin hisab__asharia",
+              "t1 = x * 2.5",
+              "return t1"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              2
+            ],
+            "idom": null
+          },
+          {
+            "id": 3,
+            "name": "B3",
+            "instructions": [
+              "func end hisab__asharia"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              3
+            ],
+            "idom": null
+          }
+        ],
+        "loops": []
+      },
+      "shuru": {
+        "function_name": "shuru",
+        "mermaid": "flowchart TD\n    B4[\"<b>B4</b><br/>func begin shuru<br/>i_val = 5<br/>f_val = 4.0<br/>param i_val<br/>... (+10 more)\"]\n    B5[\"<b>B5</b><br/>func end shuru\"]",
+        "dot": "digraph CFG_shuru {\n    node [shape=box, fontname=\"Courier\"];\n    B4 [label=\"B4:\\nfunc begin shuru\\ni_val = 5\\nf_val = 4.0\\nparam i_val\\nt2 = call hisab__poora, 1\\nr1 = t2\\nparam f_val\\nt3 = call hisab__asharia, 1\\nr2 = t3\\nprint 'r1 = '\\nprint r1\\nprint 'r2 = '\\nprint r2\\nreturn\"];\n    B5 [label=\"B5:\\nfunc end shuru\"];\n}",
+        "blocks": [
+          {
+            "id": 4,
+            "name": "B4",
+            "instructions": [
+              "func begin shuru",
+              "i_val = 5",
+              "f_val = 4.0",
+              "param i_val",
+              "t2 = call hisab__poora, 1",
+              "r1 = t2",
+              "param f_val",
+              "t3 = call hisab__asharia, 1",
+              "r2 = t3",
+              "print 'r1 = '",
+              "print r1",
+              "print 'r2 = '",
+              "print r2",
+              "return"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              4
+            ],
+            "idom": null
+          },
+          {
+            "id": 5,
+            "name": "B5",
+            "instructions": [
+              "func end shuru"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              5
+            ],
+            "idom": null
+          }
+        ],
+        "loops": []
+      }
+    }
+  },
+  "optimizations": {
+    "initial_count": 23,
+    "final_count": 19,
+    "instructions_removed": 4,
+    "reduction_percentage": 17.39,
+    "iterations": 2,
+    "summary_table": "\n=== Optimization Pipeline Summary ===\nInitial Instructions: 23\nFinal Instructions:   19\nTotal Reduction:      4 (17.4%)\nIterations to Convergence: 2\n+-----------+--------------------------+--------+-------+---------+\n| Iteration | Pass Name                | Before | After | Removed |\n+-----------+--------------------------+--------+-------+---------+\n| 1         | Constant Propagation     | 23     | 23    | 0       |\n| 1         | Algebraic Simplification | 23     | 23    | 0       |\n| 1         | Copy Propagation         | 23     | 23    | 0       |\n| 1         | Dead Code Elimination    | 23     | 19    | 4       |\n+-----------+--------------------------+--------+-------+---------+",
+    "diffs_text": "\n=======================================================\n          OPTIMIZATION PASS-BY-PASS DIFFS             \n=======================================================\n\n[Iteration 1] Constant Propagation\nInstructions: 23 -> 23 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_propagation\n+++ after_constant_propagation\n@@ -9,10 +9,10 @@\n (008) func begin shuru\n (009)     i_val = 5\n (010)     f_val = 4.0\n-(011)     param i_val\n+(011)     param 5\n (012)     t2 = call hisab__poora, 1\n (013)     r1 = t2\n-(014)     param f_val\n+(014)     param 4.0\n (015)     t3 = call hisab__asharia, 1\n (016)     r2 = t3\n (017)     print 'r1 = '\n\n[Iteration 1] Algebraic Simplification\nInstructions: 23 -> 23 (Delta: +0)\n-------------------------------------------------------\n--- before_algebraic_simplification\n+++ after_algebraic_simplification\n@@ -1,5 +1,5 @@\n (000) func begin hisab__poora\n-(001)     t0 = x * 2\n+(001)     t0 = x + x\n (002)     return t0\n (003) func end hisab__poora\n (004) func begin hisab__asharia\n\n[Iteration 1] Copy Propagation\nInstructions: 23 -> 23 (Delta: +0)\n-------------------------------------------------------\n--- before_copy_propagation\n+++ after_copy_propagation\n@@ -16,8 +16,8 @@\n (015)     t3 = call hisab__asharia, 1\n (016)     r2 = t3\n (017)     print 'r1 = '\n-(018)     print r1\n+(018)     print t2\n (019)     print 'r2 = '\n-(020)     print r2\n+(020)     print t3\n (021)     return\n (022) func end shuru\n\n[Iteration 1] Dead Code Elimination\nInstructions: 23 -> 19 (Delta: +4)\n-------------------------------------------------------\n--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -7,17 +7,13 @@\n (006)     return t1\n (007) func end hisab__asharia\n (008) func begin shuru\n-(009)     i_val = 5\n-(010)     f_val = 4.0\n-(011)     param 5\n-(012)     t2 = call hisab__poora, 1\n-(013)     r1 = t2\n-(014)     param 4.0\n-(015)     t3 = call hisab__asharia, 1\n-(016)     r2 = t3\n-(017)     print 'r1 = '\n-(018)     print t2\n-(019)     print 'r2 = '\n-(020)     print t3\n-(021)     return\n-(022) func end shuru+(009)     param 5\n+(010)     t2 = call hisab__poora, 1\n+(011)     param 4.0\n+(012)     t3 = call hisab__asharia, 1\n+(013)     print 'r1 = '\n+(014)     print t2\n+(015)     print 'r2 = '\n+(016)     print t3\n+(017)     return\n+(018) func end shuru",
+    "reports": [
+      {
+        "pass_name": "Constant Propagation",
+        "iteration": 1,
+        "before_count": 23,
+        "after_count": 23,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_propagation\n+++ after_constant_propagation\n@@ -9,10 +9,10 @@\n (008) func begin shuru\n (009)     i_val = 5\n (010)     f_val = 4.0\n-(011)     param i_val\n+(011)     param 5\n (012)     t2 = call hisab__poora, 1\n (013)     r1 = t2\n-(014)     param f_val\n+(014)     param 4.0\n (015)     t3 = call hisab__asharia, 1\n (016)     r2 = t3\n (017)     print 'r1 = '"
+      },
+      {
+        "pass_name": "Algebraic Simplification",
+        "iteration": 1,
+        "before_count": 23,
+        "after_count": 23,
+        "instructions_removed": 0,
+        "diff": "--- before_algebraic_simplification\n+++ after_algebraic_simplification\n@@ -1,5 +1,5 @@\n (000) func begin hisab__poora\n-(001)     t0 = x * 2\n+(001)     t0 = x + x\n (002)     return t0\n (003) func end hisab__poora\n (004) func begin hisab__asharia"
+      },
+      {
+        "pass_name": "Copy Propagation",
+        "iteration": 1,
+        "before_count": 23,
+        "after_count": 23,
+        "instructions_removed": 0,
+        "diff": "--- before_copy_propagation\n+++ after_copy_propagation\n@@ -16,8 +16,8 @@\n (015)     t3 = call hisab__asharia, 1\n (016)     r2 = t3\n (017)     print 'r1 = '\n-(018)     print r1\n+(018)     print t2\n (019)     print 'r2 = '\n-(020)     print r2\n+(020)     print t3\n (021)     return\n (022) func end shuru"
+      },
+      {
+        "pass_name": "Dead Code Elimination",
+        "iteration": 1,
+        "before_count": 23,
+        "after_count": 19,
+        "instructions_removed": 4,
+        "diff": "--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -7,17 +7,13 @@\n (006)     return t1\n (007) func end hisab__asharia\n (008) func begin shuru\n-(009)     i_val = 5\n-(010)     f_val = 4.0\n-(011)     param 5\n-(012)     t2 = call hisab__poora, 1\n-(013)     r1 = t2\n-(014)     param 4.0\n-(015)     t3 = call hisab__asharia, 1\n-(016)     r2 = t3\n-(017)     print 'r1 = '\n-(018)     print t2\n-(019)     print 'r2 = '\n-(020)     print t3\n-(021)     return\n-(022) func end shuru+(009)     param 5\n+(010)     t2 = call hisab__poora, 1\n+(011)     param 4.0\n+(012)     t3 = call hisab__asharia, 1\n+(013)     print 'r1 = '\n+(014)     print t2\n+(015)     print 'r2 = '\n+(016)     print t3\n+(017)     return\n+(018) func end shuru"
+      }
+    ],
+    "optimized_tac": {
+      "instruction_count": 19,
+      "text": "(000) func begin hisab__poora\n(001)     t0 = x + x\n(002)     return t0\n(003) func end hisab__poora\n(004) func begin hisab__asharia\n(005)     t1 = x * 2.5\n(006)     return t1\n(007) func end hisab__asharia\n(008) func begin shuru\n(009)     param 5\n(010)     t2 = call hisab__poora, 1\n(011)     param 4.0\n(012)     t3 = call hisab__asharia, 1\n(013)     print 'r1 = '\n(014)     print t2\n(015)     print 'r2 = '\n(016)     print t3\n(017)     return\n(018) func end shuru",
+      "instructions": [
+        {
+          "index": 0,
+          "op": "FUNC_BEGIN",
+          "arg1": "hisab__poora",
+          "arg2": "x",
+          "result": null,
+          "text": "func begin hisab__poora"
+        },
+        {
+          "index": 1,
+          "op": "ADD",
+          "arg1": "x",
+          "arg2": "x",
+          "result": "t0",
+          "text": "t0 = x + x"
+        },
+        {
+          "index": 2,
+          "op": "RETURN",
+          "arg1": "t0",
+          "arg2": null,
+          "result": null,
+          "text": "return t0"
+        },
+        {
+          "index": 3,
+          "op": "FUNC_END",
+          "arg1": "hisab__poora",
+          "arg2": null,
+          "result": null,
+          "text": "func end hisab__poora"
+        },
+        {
+          "index": 4,
+          "op": "FUNC_BEGIN",
+          "arg1": "hisab__asharia",
+          "arg2": "x",
+          "result": null,
+          "text": "func begin hisab__asharia"
+        },
+        {
+          "index": 5,
+          "op": "MUL",
+          "arg1": "x",
+          "arg2": "2.5",
+          "result": "t1",
+          "text": "t1 = x * 2.5"
+        },
+        {
+          "index": 6,
+          "op": "RETURN",
+          "arg1": "t1",
+          "arg2": null,
+          "result": null,
+          "text": "return t1"
+        },
+        {
+          "index": 7,
+          "op": "FUNC_END",
+          "arg1": "hisab__asharia",
+          "arg2": null,
+          "result": null,
+          "text": "func end hisab__asharia"
+        },
+        {
+          "index": 8,
+          "op": "FUNC_BEGIN",
+          "arg1": "shuru",
+          "arg2": null,
+          "result": null,
+          "text": "func begin shuru"
+        },
+        {
+          "index": 9,
+          "op": "PARAM",
+          "arg1": "5",
+          "arg2": null,
+          "result": null,
+          "text": "param 5"
+        },
+        {
+          "index": 10,
+          "op": "CALL",
+          "arg1": "hisab__poora",
+          "arg2": "1",
+          "result": "t2",
+          "text": "t2 = call hisab__poora, 1"
+        },
+        {
+          "index": 11,
+          "op": "PARAM",
+          "arg1": "4.0",
+          "arg2": null,
+          "result": null,
+          "text": "param 4.0"
+        },
+        {
+          "index": 12,
+          "op": "CALL",
+          "arg1": "hisab__asharia",
+          "arg2": "1",
+          "result": "t3",
+          "text": "t3 = call hisab__asharia, 1"
+        },
+        {
+          "index": 13,
+          "op": "PRINT",
+          "arg1": "'r1 = '",
+          "arg2": "more",
+          "result": null,
+          "text": "print 'r1 = '"
+        },
+        {
+          "index": 14,
+          "op": "PRINT",
+          "arg1": "t2",
+          "arg2": "last",
+          "result": null,
+          "text": "print t2"
+        },
+        {
+          "index": 15,
+          "op": "PRINT",
+          "arg1": "'r2 = '",
+          "arg2": "more",
+          "result": null,
+          "text": "print 'r2 = '"
+        },
+        {
+          "index": 16,
+          "op": "PRINT",
+          "arg1": "t3",
+          "arg2": "last",
+          "result": null,
+          "text": "print t3"
+        },
+        {
+          "index": 17,
+          "op": "RETURN",
+          "arg1": null,
+          "arg2": null,
+          "result": null,
+          "text": "return"
+        },
+        {
+          "index": 18,
+          "op": "FUNC_END",
+          "arg1": "shuru",
+          "arg2": null,
+          "result": null,
+          "text": "func end shuru"
+        }
+      ]
+    },
+    "optimized_cfg": {
+      "hisab__poora": {
+        "function_name": "hisab__poora",
+        "mermaid": "flowchart TD\n    B0[\"<b>B0</b><br/>func begin hisab__poora<br/>t0 = x + x<br/>return t0\"]\n    B1[\"<b>B1</b><br/>func end hisab__poora\"]",
+        "dot": "digraph CFG_hisab__poora {\n    node [shape=box, fontname=\"Courier\"];\n    B0 [label=\"B0:\\nfunc begin hisab__poora\\nt0 = x + x\\nreturn t0\"];\n    B1 [label=\"B1:\\nfunc end hisab__poora\"];\n}",
+        "blocks": [
+          {
+            "id": 0,
+            "name": "B0",
+            "instructions": [
+              "func begin hisab__poora",
+              "t0 = x + x",
+              "return t0"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              0
+            ],
+            "idom": null
+          },
+          {
+            "id": 1,
+            "name": "B1",
+            "instructions": [
+              "func end hisab__poora"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              1
+            ],
+            "idom": null
+          }
+        ],
+        "loops": []
+      },
+      "hisab__asharia": {
+        "function_name": "hisab__asharia",
+        "mermaid": "flowchart TD\n    B2[\"<b>B2</b><br/>func begin hisab__asharia<br/>t1 = x * 2.5<br/>return t1\"]\n    B3[\"<b>B3</b><br/>func end hisab__asharia\"]",
+        "dot": "digraph CFG_hisab__asharia {\n    node [shape=box, fontname=\"Courier\"];\n    B2 [label=\"B2:\\nfunc begin hisab__asharia\\nt1 = x * 2.5\\nreturn t1\"];\n    B3 [label=\"B3:\\nfunc end hisab__asharia\"];\n}",
+        "blocks": [
+          {
+            "id": 2,
+            "name": "B2",
+            "instructions": [
+              "func begin hisab__asharia",
+              "t1 = x * 2.5",
+              "return t1"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              2
+            ],
+            "idom": null
+          },
+          {
+            "id": 3,
+            "name": "B3",
+            "instructions": [
+              "func end hisab__asharia"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              3
+            ],
+            "idom": null
+          }
+        ],
+        "loops": []
+      },
+      "shuru": {
+        "function_name": "shuru",
+        "mermaid": "flowchart TD\n    B4[\"<b>B4</b><br/>func begin shuru<br/>param 5<br/>t2 = call hisab__poora, 1<br/>param 4.0<br/>... (+6 more)\"]\n    B5[\"<b>B5</b><br/>func end shuru\"]",
+        "dot": "digraph CFG_shuru {\n    node [shape=box, fontname=\"Courier\"];\n    B4 [label=\"B4:\\nfunc begin shuru\\nparam 5\\nt2 = call hisab__poora, 1\\nparam 4.0\\nt3 = call hisab__asharia, 1\\nprint 'r1 = '\\nprint t2\\nprint 'r2 = '\\nprint t3\\nreturn\"];\n    B5 [label=\"B5:\\nfunc end shuru\"];\n}",
+        "blocks": [
+          {
+            "id": 4,
+            "name": "B4",
+            "instructions": [
+              "func begin shuru",
+              "param 5",
+              "t2 = call hisab__poora, 1",
+              "param 4.0",
+              "t3 = call hisab__asharia, 1",
+              "print 'r1 = '",
+              "print t2",
+              "print 'r2 = '",
+              "print t3",
+              "return"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              4
+            ],
+            "idom": null
+          },
+          {
+            "id": 5,
+            "name": "B5",
+            "instructions": [
+              "func end shuru"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              5
+            ],
+            "idom": null
+          }
+        ],
+        "loops": []
+      }
+    }
+  },
+  "assembly": {
+    "instruction_count": 51,
+    "total_cycles": 65,
+    "text": "; ===========================================================\n;            ZUBAAN TARGET ASSEMBLY LISTING                  \n; Architecture: 8 General Registers (R0-R7), SP, FP, PC      \n; ===========================================================\n\n.text\n_start:                              ; Program initialization entry\n    MOV    SP, 0x10000               ; Initialize Stack Pointer (64KB)\n    MOV    FP, 0x10000               ; Initialize Frame Pointer\n    CALL   func_shuru                ; Call main entry function 'shuru'\n    HALT                             ; Halt execution after main returns\nfunc_hisab__poora:                   ; Function entry: hisab__poora\n    PUSH   FP                        ; Save caller frame pointer\n    MOV    FP, SP                    ; Establish callee frame pointer\n    LOAD   R2, [FP + 8]              ; load formal param 'x'\n    ADD    R1, R2, R2                ; t0 = x + x\n    MOV    R0, R1                    ; Set function return value in R0\n    JMP    .L_hisab__poora_epilogue  ; Jump to function epilogue\n.L_hisab__poora_epilogue:            ; Function epilogue: hisab__poora\n    MOV    SP, FP                    ; Restore Stack Pointer\n    POP    FP                        ; Restore caller Frame Pointer\n    RET                              ; Return to caller\nfunc_hisab__asharia:                 ; Function entry: hisab__asharia\n    PUSH   FP                        ; Save caller frame pointer\n    MOV    FP, SP                    ; Establish callee frame pointer\n    LOAD   R2, [FP + 8]              ; load formal param 'x'\n    MUL    R1, R2, 2.5               ; t1 = x * 2.5\n    MOV    R0, R1                    ; Set function return value in R0\n    JMP    .L_hisab__asharia_epilogue ; Jump to function epilogue\n.L_hisab__asharia_epilogue:          ; Function epilogue: hisab__asharia\n    MOV    SP, FP                    ; Restore Stack Pointer\n    POP    FP                        ; Restore caller Frame Pointer\n    RET                              ; Return to caller\nfunc_shuru:                          ; Function entry: shuru\n    PUSH   FP                        ; Save caller frame pointer\n    MOV    FP, SP                    ; Establish callee frame pointer\n    SUB    SP, SP, 4                 ; Allocate stack frame for 1 spills\n    PUSH   5                         ; push arg '5'\n    CALL   func_hisab__poora         ; t2 = call hisab__poora, 1\n    ADD    SP, SP, 4                 ; pop 1 arguments\n    STORE  [FP - 4], R0              ; spill store 't2'\n    PUSH   4.0                       ; push arg '4.0'\n    CALL   func_hisab__asharia       ; t3 = call hisab__asharia, 1\n    ADD    SP, SP, 4                 ; pop 1 arguments\n    MOV    R1, R0\n    OUT    'r1 = '                   ; print 'r1 = '\n    LOAD   R6, [FP - 4]              ; reload spilled 't2'\n    OUT    R6                        ; print t2\n    OUT    '\\n'                      ; Newline\n    OUT    'r2 = '                   ; print 'r2 = '\n    OUT    R1                        ; print t3\n    OUT    '\\n'                      ; Newline\n    JMP    .L_shuru_epilogue         ; Jump to function epilogue\n.L_shuru_epilogue:                   ; Function epilogue: shuru\n    MOV    SP, FP                    ; Restore Stack Pointer\n    POP    FP                        ; Restore caller Frame Pointer\n    RET                              ; Return to caller",
+    "instructions": [
+      {
+        "pc": 0,
+        "op": "LABEL",
+        "operands": [
+          "_start"
+        ],
+        "cycles": 0,
+        "comment": "Program initialization entry",
+        "text": "_start:                              ; Program initialization entry"
+      },
+      {
+        "pc": 1,
+        "op": "MOV",
+        "operands": [
+          "SP",
+          "0x10000"
+        ],
+        "cycles": 1,
+        "comment": "Initialize Stack Pointer (64KB)",
+        "text": "    MOV    SP, 0x10000               ; Initialize Stack Pointer (64KB)"
+      },
+      {
+        "pc": 2,
+        "op": "MOV",
+        "operands": [
+          "FP",
+          "0x10000"
+        ],
+        "cycles": 1,
+        "comment": "Initialize Frame Pointer",
+        "text": "    MOV    FP, 0x10000               ; Initialize Frame Pointer"
+      },
+      {
+        "pc": 3,
+        "op": "CALL",
+        "operands": [
+          "func_shuru"
+        ],
+        "cycles": 3,
+        "comment": "Call main entry function 'shuru'",
+        "text": "    CALL   func_shuru                ; Call main entry function 'shuru'"
+      },
+      {
+        "pc": 4,
+        "op": "HALT",
+        "operands": [],
+        "cycles": 1,
+        "comment": "Halt execution after main returns",
+        "text": "    HALT                             ; Halt execution after main returns"
+      },
+      {
+        "pc": 5,
+        "op": "LABEL",
+        "operands": [
+          "func_hisab__poora"
+        ],
+        "cycles": 0,
+        "comment": "Function entry: hisab__poora",
+        "text": "func_hisab__poora:                   ; Function entry: hisab__poora"
+      },
+      {
+        "pc": 6,
+        "op": "PUSH",
+        "operands": [
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Save caller frame pointer",
+        "text": "    PUSH   FP                        ; Save caller frame pointer"
+      },
+      {
+        "pc": 7,
+        "op": "MOV",
+        "operands": [
+          "FP",
+          "SP"
+        ],
+        "cycles": 1,
+        "comment": "Establish callee frame pointer",
+        "text": "    MOV    FP, SP                    ; Establish callee frame pointer"
+      },
+      {
+        "pc": 8,
+        "op": "LOAD",
+        "operands": [
+          "R2",
+          "[FP + 8]"
+        ],
+        "cycles": 2,
+        "comment": "load formal param 'x'",
+        "text": "    LOAD   R2, [FP + 8]              ; load formal param 'x'"
+      },
+      {
+        "pc": 9,
+        "op": "ADD",
+        "operands": [
+          "R1",
+          "R2",
+          "R2"
+        ],
+        "cycles": 1,
+        "comment": "t0 = x + x",
+        "text": "    ADD    R1, R2, R2                ; t0 = x + x"
+      },
+      {
+        "pc": 10,
+        "op": "MOV",
+        "operands": [
+          "R0",
+          "R1"
+        ],
+        "cycles": 1,
+        "comment": "Set function return value in R0",
+        "text": "    MOV    R0, R1                    ; Set function return value in R0"
+      },
+      {
+        "pc": 11,
+        "op": "JMP",
+        "operands": [
+          ".L_hisab__poora_epilogue"
+        ],
+        "cycles": 1,
+        "comment": "Jump to function epilogue",
+        "text": "    JMP    .L_hisab__poora_epilogue  ; Jump to function epilogue"
+      },
+      {
+        "pc": 12,
+        "op": "LABEL",
+        "operands": [
+          ".L_hisab__poora_epilogue"
+        ],
+        "cycles": 0,
+        "comment": "Function epilogue: hisab__poora",
+        "text": ".L_hisab__poora_epilogue:            ; Function epilogue: hisab__poora"
+      },
+      {
+        "pc": 13,
+        "op": "MOV",
+        "operands": [
+          "SP",
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Restore Stack Pointer",
+        "text": "    MOV    SP, FP                    ; Restore Stack Pointer"
+      },
+      {
+        "pc": 14,
+        "op": "POP",
+        "operands": [
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Restore caller Frame Pointer",
+        "text": "    POP    FP                        ; Restore caller Frame Pointer"
+      },
+      {
+        "pc": 15,
+        "op": "RET",
+        "operands": [],
+        "cycles": 2,
+        "comment": "Return to caller",
+        "text": "    RET                              ; Return to caller"
+      },
+      {
+        "pc": 16,
+        "op": "LABEL",
+        "operands": [
+          "func_hisab__asharia"
+        ],
+        "cycles": 0,
+        "comment": "Function entry: hisab__asharia",
+        "text": "func_hisab__asharia:                 ; Function entry: hisab__asharia"
+      },
+      {
+        "pc": 17,
+        "op": "PUSH",
+        "operands": [
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Save caller frame pointer",
+        "text": "    PUSH   FP                        ; Save caller frame pointer"
+      },
+      {
+        "pc": 18,
+        "op": "MOV",
+        "operands": [
+          "FP",
+          "SP"
+        ],
+        "cycles": 1,
+        "comment": "Establish callee frame pointer",
+        "text": "    MOV    FP, SP                    ; Establish callee frame pointer"
+      },
+      {
+        "pc": 19,
+        "op": "LOAD",
+        "operands": [
+          "R2",
+          "[FP + 8]"
+        ],
+        "cycles": 2,
+        "comment": "load formal param 'x'",
+        "text": "    LOAD   R2, [FP + 8]              ; load formal param 'x'"
+      },
+      {
+        "pc": 20,
+        "op": "MUL",
+        "operands": [
+          "R1",
+          "R2",
+          "2.5"
+        ],
+        "cycles": 3,
+        "comment": "t1 = x * 2.5",
+        "text": "    MUL    R1, R2, 2.5               ; t1 = x * 2.5"
+      },
+      {
+        "pc": 21,
+        "op": "MOV",
+        "operands": [
+          "R0",
+          "R1"
+        ],
+        "cycles": 1,
+        "comment": "Set function return value in R0",
+        "text": "    MOV    R0, R1                    ; Set function return value in R0"
+      },
+      {
+        "pc": 22,
+        "op": "JMP",
+        "operands": [
+          ".L_hisab__asharia_epilogue"
+        ],
+        "cycles": 1,
+        "comment": "Jump to function epilogue",
+        "text": "    JMP    .L_hisab__asharia_epilogue ; Jump to function epilogue"
+      },
+      {
+        "pc": 23,
+        "op": "LABEL",
+        "operands": [
+          ".L_hisab__asharia_epilogue"
+        ],
+        "cycles": 0,
+        "comment": "Function epilogue: hisab__asharia",
+        "text": ".L_hisab__asharia_epilogue:          ; Function epilogue: hisab__asharia"
+      },
+      {
+        "pc": 24,
+        "op": "MOV",
+        "operands": [
+          "SP",
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Restore Stack Pointer",
+        "text": "    MOV    SP, FP                    ; Restore Stack Pointer"
+      },
+      {
+        "pc": 25,
+        "op": "POP",
+        "operands": [
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Restore caller Frame Pointer",
+        "text": "    POP    FP                        ; Restore caller Frame Pointer"
+      },
+      {
+        "pc": 26,
+        "op": "RET",
+        "operands": [],
+        "cycles": 2,
+        "comment": "Return to caller",
+        "text": "    RET                              ; Return to caller"
+      },
+      {
+        "pc": 27,
+        "op": "LABEL",
+        "operands": [
+          "func_shuru"
+        ],
+        "cycles": 0,
+        "comment": "Function entry: shuru",
+        "text": "func_shuru:                          ; Function entry: shuru"
+      },
+      {
+        "pc": 28,
+        "op": "PUSH",
+        "operands": [
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Save caller frame pointer",
+        "text": "    PUSH   FP                        ; Save caller frame pointer"
+      },
+      {
+        "pc": 29,
+        "op": "MOV",
+        "operands": [
+          "FP",
+          "SP"
+        ],
+        "cycles": 1,
+        "comment": "Establish callee frame pointer",
+        "text": "    MOV    FP, SP                    ; Establish callee frame pointer"
+      },
+      {
+        "pc": 30,
+        "op": "SUB",
+        "operands": [
+          "SP",
+          "SP",
+          "4"
+        ],
+        "cycles": 1,
+        "comment": "Allocate stack frame for 1 spills",
+        "text": "    SUB    SP, SP, 4                 ; Allocate stack frame for 1 spills"
+      },
+      {
+        "pc": 31,
+        "op": "PUSH",
+        "operands": [
+          "5"
+        ],
+        "cycles": 1,
+        "comment": "push arg '5'",
+        "text": "    PUSH   5                         ; push arg '5'"
+      },
+      {
+        "pc": 32,
+        "op": "CALL",
+        "operands": [
+          "func_hisab__poora"
+        ],
+        "cycles": 3,
+        "comment": "t2 = call hisab__poora, 1",
+        "text": "    CALL   func_hisab__poora         ; t2 = call hisab__poora, 1"
+      },
+      {
+        "pc": 33,
+        "op": "ADD",
+        "operands": [
+          "SP",
+          "SP",
+          "4"
+        ],
+        "cycles": 1,
+        "comment": "pop 1 arguments",
+        "text": "    ADD    SP, SP, 4                 ; pop 1 arguments"
+      },
+      {
+        "pc": 34,
+        "op": "STORE",
+        "operands": [
+          "[FP - 4]",
+          "R0"
+        ],
+        "cycles": 2,
+        "comment": "spill store 't2'",
+        "text": "    STORE  [FP - 4], R0              ; spill store 't2'"
+      },
+      {
+        "pc": 35,
+        "op": "PUSH",
+        "operands": [
+          "4.0"
+        ],
+        "cycles": 1,
+        "comment": "push arg '4.0'",
+        "text": "    PUSH   4.0                       ; push arg '4.0'"
+      },
+      {
+        "pc": 36,
+        "op": "CALL",
+        "operands": [
+          "func_hisab__asharia"
+        ],
+        "cycles": 3,
+        "comment": "t3 = call hisab__asharia, 1",
+        "text": "    CALL   func_hisab__asharia       ; t3 = call hisab__asharia, 1"
+      },
+      {
+        "pc": 37,
+        "op": "ADD",
+        "operands": [
+          "SP",
+          "SP",
+          "4"
+        ],
+        "cycles": 1,
+        "comment": "pop 1 arguments",
+        "text": "    ADD    SP, SP, 4                 ; pop 1 arguments"
+      },
+      {
+        "pc": 38,
+        "op": "MOV",
+        "operands": [
+          "R1",
+          "R0"
+        ],
+        "cycles": 1,
+        "comment": null,
+        "text": "    MOV    R1, R0"
+      },
+      {
+        "pc": 39,
+        "op": "OUT",
+        "operands": [
+          "'r1 = '"
+        ],
+        "cycles": 2,
+        "comment": "print 'r1 = '",
+        "text": "    OUT    'r1 = '                   ; print 'r1 = '"
+      },
+      {
+        "pc": 40,
+        "op": "LOAD",
+        "operands": [
+          "R6",
+          "[FP - 4]"
+        ],
+        "cycles": 2,
+        "comment": "reload spilled 't2'",
+        "text": "    LOAD   R6, [FP - 4]              ; reload spilled 't2'"
+      },
+      {
+        "pc": 41,
+        "op": "OUT",
+        "operands": [
+          "R6"
+        ],
+        "cycles": 2,
+        "comment": "print t2",
+        "text": "    OUT    R6                        ; print t2"
+      },
+      {
+        "pc": 42,
+        "op": "OUT",
+        "operands": [
+          "'\\n'"
+        ],
+        "cycles": 2,
+        "comment": "Newline",
+        "text": "    OUT    '\\n'                      ; Newline"
+      },
+      {
+        "pc": 43,
+        "op": "OUT",
+        "operands": [
+          "'r2 = '"
+        ],
+        "cycles": 2,
+        "comment": "print 'r2 = '",
+        "text": "    OUT    'r2 = '                   ; print 'r2 = '"
+      },
+      {
+        "pc": 44,
+        "op": "OUT",
+        "operands": [
+          "R1"
+        ],
+        "cycles": 2,
+        "comment": "print t3",
+        "text": "    OUT    R1                        ; print t3"
+      },
+      {
+        "pc": 45,
+        "op": "OUT",
+        "operands": [
+          "'\\n'"
+        ],
+        "cycles": 2,
+        "comment": "Newline",
+        "text": "    OUT    '\\n'                      ; Newline"
+      },
+      {
+        "pc": 46,
+        "op": "JMP",
+        "operands": [
+          ".L_shuru_epilogue"
+        ],
+        "cycles": 1,
+        "comment": "Jump to function epilogue",
+        "text": "    JMP    .L_shuru_epilogue         ; Jump to function epilogue"
+      },
+      {
+        "pc": 47,
+        "op": "LABEL",
+        "operands": [
+          ".L_shuru_epilogue"
+        ],
+        "cycles": 0,
+        "comment": "Function epilogue: shuru",
+        "text": ".L_shuru_epilogue:                   ; Function epilogue: shuru"
+      },
+      {
+        "pc": 48,
+        "op": "MOV",
+        "operands": [
+          "SP",
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Restore Stack Pointer",
+        "text": "    MOV    SP, FP                    ; Restore Stack Pointer"
+      },
+      {
+        "pc": 49,
+        "op": "POP",
+        "operands": [
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Restore caller Frame Pointer",
+        "text": "    POP    FP                        ; Restore caller Frame Pointer"
+      },
+      {
+        "pc": 50,
+        "op": "RET",
+        "operands": [],
+        "cycles": 2,
+        "comment": "Return to caller",
+        "text": "    RET                              ; Return to caller"
+      }
+    ],
+    "register_allocations": {
+      "hisab__poora": {
+        "func_name": "hisab__poora",
+        "frame_size": 0,
+        "spill_count": 0,
+        "table_text": "\n=== Register Allocation: Function 'hisab__poora' ===\nAllocatable Registers: R1, R2, R3, R4, R5\nScratch Registers:     R6, R7\nSpilled Variables:     0\nStack Frame Space:     0 bytes\n+----------+------------+--------+--------------------+----------+\n| Variable | Live Range | Length | Allocated Location | Status   |\n+----------+------------+--------+--------------------+----------+\n| t0       | [01, 02]   | 2      | R1                 | Register |\n| x        | [01, 01]   | 1      | R2                 | Register |\n+----------+------------+--------+--------------------+----------+",
+        "var_locations": {
+          "t0": "R1",
+          "x": "R2"
+        },
+        "intervals": [
+          {
+            "var": "t0",
+            "start": 1,
+            "end": 2,
+            "length": 2,
+            "location": "R1",
+            "is_spilled": false
+          },
+          {
+            "var": "x",
+            "start": 1,
+            "end": 1,
+            "length": 1,
+            "location": "R2",
+            "is_spilled": false
+          }
+        ]
+      },
+      "hisab__asharia": {
+        "func_name": "hisab__asharia",
+        "frame_size": 0,
+        "spill_count": 0,
+        "table_text": "\n=== Register Allocation: Function 'hisab__asharia' ===\nAllocatable Registers: R1, R2, R3, R4, R5\nScratch Registers:     R6, R7\nSpilled Variables:     0\nStack Frame Space:     0 bytes\n+----------+------------+--------+--------------------+----------+\n| Variable | Live Range | Length | Allocated Location | Status   |\n+----------+------------+--------+--------------------+----------+\n| t1       | [01, 02]   | 2      | R1                 | Register |\n| x        | [01, 01]   | 1      | R2                 | Register |\n+----------+------------+--------+--------------------+----------+",
+        "var_locations": {
+          "t1": "R1",
+          "x": "R2"
+        },
+        "intervals": [
+          {
+            "var": "t1",
+            "start": 1,
+            "end": 2,
+            "length": 2,
+            "location": "R1",
+            "is_spilled": false
+          },
+          {
+            "var": "x",
+            "start": 1,
+            "end": 1,
+            "length": 1,
+            "location": "R2",
+            "is_spilled": false
+          }
+        ]
+      },
+      "shuru": {
+        "func_name": "shuru",
+        "frame_size": 4,
+        "spill_count": 1,
+        "table_text": "\n=== Register Allocation: Function 'shuru' ===\nAllocatable Registers: R1, R2, R3, R4, R5\nScratch Registers:     R6, R7\nSpilled Variables:     1\nStack Frame Space:     4 bytes\n+----------+------------+--------+--------------------+----------+\n| Variable | Live Range | Length | Allocated Location | Status   |\n+----------+------------+--------+--------------------+----------+\n| t2       | [02, 06]   | 5      | [FP - 4]           | Spilled  |\n| t3       | [04, 08]   | 5      | R1                 | Register |\n+----------+------------+--------+--------------------+----------+",
+        "var_locations": {
+          "t2": "[FP - 4]",
+          "t3": "R1"
+        },
+        "intervals": [
+          {
+            "var": "t2",
+            "start": 2,
+            "end": 6,
+            "length": 5,
+            "location": "[FP - 4]",
+            "is_spilled": true
+          },
+          {
+            "var": "t3",
+            "start": 4,
+            "end": 8,
+            "length": 5,
+            "location": "R1",
+            "is_spilled": false
+          }
+        ]
+      }
+    }
+  },
+  "vm_simulation": {
+    "sample_input": "1\n",
+    "total_steps": 51,
+    "total_cycles": 65,
+    "stdout": "r1 = 10\nr2 = 10.0\n",
+    "final_registers": {
+      "R0": 10.0,
+      "R1": 10.0,
+      "R2": 4.0,
+      "R3": 0,
+      "R4": 0,
+      "R5": 0,
+      "R6": 10,
+      "R7": 0
+    },
+    "final_sp": "0x10000",
+    "final_fp": "0x10000",
+    "halted": true,
+    "steps": [
+      {
+        "step": 1,
+        "pc": 0,
+        "next_pc": 1,
+        "instruction": "_start:                              ; Program initialization entry",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 0,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {},
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 2,
+        "pc": 1,
+        "next_pc": 2,
+        "instruction": "    MOV    SP, 0x10000               ; Initialize Stack Pointer (64KB)",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 1,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {},
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 3,
+        "pc": 2,
+        "next_pc": 3,
+        "instruction": "    MOV    FP, 0x10000               ; Initialize Frame Pointer",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 2,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {},
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 4,
+        "pc": 3,
+        "next_pc": 27,
+        "instruction": "    CALL   func_shuru                ; Call main entry function 'shuru'",
+        "op": "CALL",
+        "cycles": 3,
+        "total_cycles": 5,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFFC",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 5,
+        "pc": 27,
+        "next_pc": 28,
+        "instruction": "func_shuru:                          ; Function entry: shuru",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 5,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFFC",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 6,
+        "pc": 28,
+        "next_pc": 29,
+        "instruction": "    PUSH   FP                        ; Save caller frame pointer",
+        "op": "PUSH",
+        "cycles": 1,
+        "total_cycles": 6,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 7,
+        "pc": 29,
+        "next_pc": 30,
+        "instruction": "    MOV    FP, SP                    ; Establish callee frame pointer",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 7,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 8,
+        "pc": 30,
+        "next_pc": 31,
+        "instruction": "    SUB    SP, SP, 4                 ; Allocate stack frame for 1 spills",
+        "op": "SUB",
+        "cycles": 1,
+        "total_cycles": 8,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 9,
+        "pc": 31,
+        "next_pc": 32,
+        "instruction": "    PUSH   5                         ; push arg '5'",
+        "op": "PUSH",
+        "cycles": 1,
+        "total_cycles": 9,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF0",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 10,
+        "pc": 32,
+        "next_pc": 5,
+        "instruction": "    CALL   func_hisab__poora         ; t2 = call hisab__poora, 1",
+        "op": "CALL",
+        "cycles": 3,
+        "total_cycles": 12,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFEC",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 11,
+        "pc": 5,
+        "next_pc": 6,
+        "instruction": "func_hisab__poora:                   ; Function entry: hisab__poora",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 12,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFEC",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 12,
+        "pc": 6,
+        "next_pc": 7,
+        "instruction": "    PUSH   FP                        ; Save caller frame pointer",
+        "op": "PUSH",
+        "cycles": 1,
+        "total_cycles": 13,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 13,
+        "pc": 7,
+        "next_pc": 8,
+        "instruction": "    MOV    FP, SP                    ; Establish callee frame pointer",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 14,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 14,
+        "pc": 8,
+        "next_pc": 9,
+        "instruction": "    LOAD   R2, [FP + 8]              ; load formal param 'x'",
+        "op": "LOAD",
+        "cycles": 2,
+        "total_cycles": 16,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 15,
+        "pc": 9,
+        "next_pc": 10,
+        "instruction": "    ADD    R1, R2, R2                ; t0 = x + x",
+        "op": "ADD",
+        "cycles": 1,
+        "total_cycles": 17,
+        "registers": {
+          "R0": 0,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 16,
+        "pc": 10,
+        "next_pc": 11,
+        "instruction": "    MOV    R0, R1                    ; Set function return value in R0",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 18,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 17,
+        "pc": 11,
+        "next_pc": 12,
+        "instruction": "    JMP    .L_hisab__poora_epilogue  ; Jump to function epilogue",
+        "op": "JMP",
+        "cycles": 1,
+        "total_cycles": 19,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 18,
+        "pc": 12,
+        "next_pc": 13,
+        "instruction": ".L_hisab__poora_epilogue:            ; Function epilogue: hisab__poora",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 19,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 19,
+        "pc": 13,
+        "next_pc": 14,
+        "instruction": "    MOV    SP, FP                    ; Restore Stack Pointer",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 20,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 20,
+        "pc": 14,
+        "next_pc": 15,
+        "instruction": "    POP    FP                        ; Restore caller Frame Pointer",
+        "op": "POP",
+        "cycles": 1,
+        "total_cycles": 21,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFEC",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 21,
+        "pc": 15,
+        "next_pc": 33,
+        "instruction": "    RET                              ; Return to caller",
+        "op": "RET",
+        "cycles": 2,
+        "total_cycles": 23,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF0",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 22,
+        "pc": 33,
+        "next_pc": 34,
+        "instruction": "    ADD    SP, SP, 4                 ; pop 1 arguments",
+        "op": "ADD",
+        "cycles": 1,
+        "total_cycles": 24,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 23,
+        "pc": 34,
+        "next_pc": 35,
+        "instruction": "    STORE  [FP - 4], R0              ; spill store 't2'",
+        "op": "STORE",
+        "cycles": 2,
+        "total_cycles": 26,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 33,
+          "0xFFF0": 5,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 24,
+        "pc": 35,
+        "next_pc": 36,
+        "instruction": "    PUSH   4.0                       ; push arg '4.0'",
+        "op": "PUSH",
+        "cycles": 1,
+        "total_cycles": 27,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF0",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 33,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 25,
+        "pc": 36,
+        "next_pc": 16,
+        "instruction": "    CALL   func_hisab__asharia       ; t3 = call hisab__asharia, 1",
+        "op": "CALL",
+        "cycles": 3,
+        "total_cycles": 30,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFEC",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 26,
+        "pc": 16,
+        "next_pc": 17,
+        "instruction": "func_hisab__asharia:                 ; Function entry: hisab__asharia",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 30,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFEC",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 27,
+        "pc": 17,
+        "next_pc": 18,
+        "instruction": "    PUSH   FP                        ; Save caller frame pointer",
+        "op": "PUSH",
+        "cycles": 1,
+        "total_cycles": 31,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 28,
+        "pc": 18,
+        "next_pc": 19,
+        "instruction": "    MOV    FP, SP                    ; Establish callee frame pointer",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 32,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 5,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 29,
+        "pc": 19,
+        "next_pc": 20,
+        "instruction": "    LOAD   R2, [FP + 8]              ; load formal param 'x'",
+        "op": "LOAD",
+        "cycles": 2,
+        "total_cycles": 34,
+        "registers": {
+          "R0": 10,
+          "R1": 10,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 30,
+        "pc": 20,
+        "next_pc": 21,
+        "instruction": "    MUL    R1, R2, 2.5               ; t1 = x * 2.5",
+        "op": "MUL",
+        "cycles": 3,
+        "total_cycles": 37,
+        "registers": {
+          "R0": 10,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 31,
+        "pc": 21,
+        "next_pc": 22,
+        "instruction": "    MOV    R0, R1                    ; Set function return value in R0",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 38,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 32,
+        "pc": 22,
+        "next_pc": 23,
+        "instruction": "    JMP    .L_hisab__asharia_epilogue ; Jump to function epilogue",
+        "op": "JMP",
+        "cycles": 1,
+        "total_cycles": 39,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 33,
+        "pc": 23,
+        "next_pc": 24,
+        "instruction": ".L_hisab__asharia_epilogue:          ; Function epilogue: hisab__asharia",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 39,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 34,
+        "pc": 24,
+        "next_pc": 25,
+        "instruction": "    MOV    SP, FP                    ; Restore Stack Pointer",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 40,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFE8",
+        "fp": "0xFFE8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 35,
+        "pc": 25,
+        "next_pc": 26,
+        "instruction": "    POP    FP                        ; Restore caller Frame Pointer",
+        "op": "POP",
+        "cycles": 1,
+        "total_cycles": 41,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFEC",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 36,
+        "pc": 26,
+        "next_pc": 37,
+        "instruction": "    RET                              ; Return to caller",
+        "op": "RET",
+        "cycles": 2,
+        "total_cycles": 43,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF0",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 37,
+        "pc": 37,
+        "next_pc": 38,
+        "instruction": "    ADD    SP, SP, 4                 ; pop 1 arguments",
+        "op": "ADD",
+        "cycles": 1,
+        "total_cycles": 44,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 38,
+        "pc": 38,
+        "next_pc": 39,
+        "instruction": "    MOV    R1, R0",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 45,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 39,
+        "pc": 39,
+        "next_pc": 40,
+        "instruction": "    OUT    'r1 = '                   ; print 'r1 = '",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 47,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "r1 = "
+      },
+      {
+        "step": 40,
+        "pc": 40,
+        "next_pc": 41,
+        "instruction": "    LOAD   R6, [FP - 4]              ; reload spilled 't2'",
+        "op": "LOAD",
+        "cycles": 2,
+        "total_cycles": 49,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 10,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "r1 = "
+      },
+      {
+        "step": 41,
+        "pc": 41,
+        "next_pc": 42,
+        "instruction": "    OUT    R6                        ; print t2",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 51,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 10,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "r1 = 10"
+      },
+      {
+        "step": 42,
+        "pc": 42,
+        "next_pc": 43,
+        "instruction": "    OUT    '\\n'                      ; Newline",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 53,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 10,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "r1 = 10\n"
+      },
+      {
+        "step": 43,
+        "pc": 43,
+        "next_pc": 44,
+        "instruction": "    OUT    'r2 = '                   ; print 'r2 = '",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 55,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 10,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "r1 = 10\nr2 = "
+      },
+      {
+        "step": 44,
+        "pc": 44,
+        "next_pc": 45,
+        "instruction": "    OUT    R1                        ; print t3",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 57,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 10,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "r1 = 10\nr2 = 10.0"
+      },
+      {
+        "step": 45,
+        "pc": 45,
+        "next_pc": 46,
+        "instruction": "    OUT    '\\n'                      ; Newline",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 59,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 10,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "r1 = 10\nr2 = 10.0\n"
+      },
+      {
+        "step": 46,
+        "pc": 46,
+        "next_pc": 47,
+        "instruction": "    JMP    .L_shuru_epilogue         ; Jump to function epilogue",
+        "op": "JMP",
+        "cycles": 1,
+        "total_cycles": 60,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 10,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "r1 = 10\nr2 = 10.0\n"
+      },
+      {
+        "step": 47,
+        "pc": 47,
+        "next_pc": 48,
+        "instruction": ".L_shuru_epilogue:                   ; Function epilogue: shuru",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 60,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 10,
+          "R7": 0
+        },
+        "sp": "0xFFF4",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "r1 = 10\nr2 = 10.0\n"
+      },
+      {
+        "step": 48,
+        "pc": 48,
+        "next_pc": 49,
+        "instruction": "    MOV    SP, FP                    ; Restore Stack Pointer",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 61,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 10,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFE8": 65528,
+          "0xFFEC": 37,
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "r1 = 10\nr2 = 10.0\n"
+      },
+      {
+        "step": 49,
+        "pc": 49,
+        "next_pc": 50,
+        "instruction": "    POP    FP                        ; Restore caller Frame Pointer",
+        "op": "POP",
+        "cycles": 1,
+        "total_cycles": 62,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 10,
+          "R7": 0
+        },
+        "sp": "0xFFFC",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "r1 = 10\nr2 = 10.0\n"
+      },
+      {
+        "step": 50,
+        "pc": 50,
+        "next_pc": 4,
+        "instruction": "    RET                              ; Return to caller",
+        "op": "RET",
+        "cycles": 2,
+        "total_cycles": 64,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 10,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "r1 = 10\nr2 = 10.0\n"
+      },
+      {
+        "step": 51,
+        "pc": 4,
+        "next_pc": 5,
+        "instruction": "    HALT                             ; Halt execution after main returns",
+        "op": "HALT",
+        "cycles": 1,
+        "total_cycles": 65,
+        "registers": {
+          "R0": 10.0,
+          "R1": 10.0,
+          "R2": 4.0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 10,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF0": 4.0,
+          "0xFFF4": 10,
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": true,
+        "stdout_accum": "r1 = 10\nr2 = 10.0\n"
+      }
+    ]
+  }
+}

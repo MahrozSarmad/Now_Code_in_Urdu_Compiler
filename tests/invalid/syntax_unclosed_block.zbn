@@ -1,0 +1,6 @@
+# Invalid: Missing closing brace on class wrapper
+zubaan UnclosedBlock {
+    kaam shuru() {
+        likho("Missing closing brace");
+    }
+# Missing closing '}' for zubaan UnclosedBlock

@@ -1,0 +1,9 @@
+# Optimization Demo: Dead Code Elimination
+zubaan DemoDeadCode {
+    kaam shuru() {
+        banao poora dead_val1 = 50 * 10;
+        banao poora dead_val2 = dead_val1 + 20;
+        banao poora active = 99;
+        likho("Active: ", active);
+    }
+}

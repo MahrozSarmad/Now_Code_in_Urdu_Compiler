@@ -1,0 +1,14 @@
+zubaan ArraysAndIO {
+    kaam shuru() {
+        banao poora[3] arr = [10, 20, 30];
+        arr[0] += 5;
+        arr[1] = arr[0] + arr[2];
+        likho("arr[0] = ", arr[0]);
+        likho("arr[1] = ", arr[1]);
+
+        banao harf ch = 'Z';
+        banao lafz msg = "Khush Amdeed Zubaan";
+        banao sach active = sahi;
+        likho(msg, ch, active);
+    }
+}

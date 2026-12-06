@@ -1,0 +1,9 @@
+# Optimization Demo: Copy Propagation
+zubaan DemoCopyPropagation {
+    kaam shuru() {
+        banao poora original = 42;
+        banao poora duplicate = original;
+        banao poora result = duplicate + 8;
+        likho("Result: ", result);
+    }
+}

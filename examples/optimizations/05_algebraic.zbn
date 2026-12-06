@@ -1,0 +1,12 @@
+# Optimization Demo: Algebraic Simplification & Strength Reduction
+zubaan DemoAlgebraic {
+    kaam shuru() {
+        banao poora n;
+        pucho(n);
+        banao poora double_n = n * 2;  # Strength reduction: n * 2 => n + n
+        banao poora same_n = n * 1;    # Identity: n * 1 => n
+        banao poora zero_n = n * 0;    # Zero property: n * 0 => 0
+        banao poora diff = n - n;      # Self-subtraction: n - n => 0
+        likho(double_n, same_n, zero_n, diff);
+    }
+}

@@ -1,0 +1,12 @@
+# Optimization Demo: Common Subexpression Elimination (CSE via DAG)
+zubaan DemoCSE {
+    kaam shuru() {
+        banao poora x;
+        banao poora y;
+        pucho(x);
+        pucho(y);
+        banao poora a = (x * y) + 10;
+        banao poora b = (x * y) + 20;
+        likho(a, b);
+    }
+}

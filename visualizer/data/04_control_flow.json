@@ -1,0 +1,4823 @@
+{
+  "metadata": {
+    "compiler": "Zubaan Compiler v1.0",
+    "source_filename": "04_control_flow.zbn",
+    "source_path": "/home/mahroz-sarmad/Desktop/cc_project/tests/valid/04_control_flow.zbn",
+    "lines_of_code": 32,
+    "exported_at": "2026-11-14T06:42:59.165133+00:00"
+  },
+  "source": {
+    "content": "zubaan ControlFlow {\n    kaam shuru() {\n        banao poora score = 85;\n        agar (score >= 90) {\n            likho(\"Grade A\");\n        } warna agar (score >= 80) {\n            likho(\"Grade B\");\n        } warna agar (score >= 70) {\n            likho(\"Grade C\");\n        } warna {\n            likho(\"Grade F\");\n        }\n\n        banao poora count = 3;\n        jabtak (count > 0) {\n            likho(\"Countdown: \", count);\n            count -= 1;\n        }\n\n        banao poora key = 2;\n        chuno (key) {\n            surat 1:\n                likho(\"First\");\n                roko;\n            surat 2:\n                likho(\"Second\");\n                roko;\n            baaqi:\n                likho(\"Default\");\n        }\n    }\n}\n",
+    "lines": [
+      "zubaan ControlFlow {",
+      "    kaam shuru() {",
+      "        banao poora score = 85;",
+      "        agar (score >= 90) {",
+      "            likho(\"Grade A\");",
+      "        } warna agar (score >= 80) {",
+      "            likho(\"Grade B\");",
+      "        } warna agar (score >= 70) {",
+      "            likho(\"Grade C\");",
+      "        } warna {",
+      "            likho(\"Grade F\");",
+      "        }",
+      "",
+      "        banao poora count = 3;",
+      "        jabtak (count > 0) {",
+      "            likho(\"Countdown: \", count);",
+      "            count -= 1;",
+      "        }",
+      "",
+      "        banao poora key = 2;",
+      "        chuno (key) {",
+      "            surat 1:",
+      "                likho(\"First\");",
+      "                roko;",
+      "            surat 2:",
+      "                likho(\"Second\");",
+      "                roko;",
+      "            baaqi:",
+      "                likho(\"Default\");",
+      "        }",
+      "    }",
+      "}"
+    ]
+  },
+  "tokens": {
+    "count": 130,
+    "token_list": [
+      {
+        "index": 0,
+        "type": "ZUBAAN",
+        "lexeme": "zubaan",
+        "literal": null,
+        "line": 1,
+        "column": 1,
+        "length": 6,
+        "category": "Keyword"
+      },
+      {
+        "index": 1,
+        "type": "IDENTIFIER",
+        "lexeme": "ControlFlow",
+        "literal": null,
+        "line": 1,
+        "column": 8,
+        "length": 11,
+        "category": "Identifier"
+      },
+      {
+        "index": 2,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 1,
+        "column": 20,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 3,
+        "type": "KAAM",
+        "lexeme": "kaam",
+        "literal": null,
+        "line": 2,
+        "column": 5,
+        "length": 4,
+        "category": "Keyword"
+      },
+      {
+        "index": 4,
+        "type": "IDENTIFIER",
+        "lexeme": "shuru",
+        "literal": null,
+        "line": 2,
+        "column": 10,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 5,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 2,
+        "column": 15,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 6,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 2,
+        "column": 16,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 7,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 2,
+        "column": 18,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 8,
+        "type": "BANAO",
+        "lexeme": "banao",
+        "literal": null,
+        "line": 3,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 9,
+        "type": "POORA",
+        "lexeme": "poora",
+        "literal": null,
+        "line": 3,
+        "column": 15,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 10,
+        "type": "IDENTIFIER",
+        "lexeme": "score",
+        "literal": null,
+        "line": 3,
+        "column": 21,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 11,
+        "type": "ASSIGN",
+        "lexeme": "=",
+        "literal": null,
+        "line": 3,
+        "column": 27,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 12,
+        "type": "INT_LITERAL",
+        "lexeme": "85",
+        "literal": 85,
+        "line": 3,
+        "column": 29,
+        "length": 2,
+        "category": "Literal"
+      },
+      {
+        "index": 13,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 3,
+        "column": 31,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 14,
+        "type": "AGAR",
+        "lexeme": "agar",
+        "literal": null,
+        "line": 4,
+        "column": 9,
+        "length": 4,
+        "category": "Keyword"
+      },
+      {
+        "index": 15,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 4,
+        "column": 14,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 16,
+        "type": "IDENTIFIER",
+        "lexeme": "score",
+        "literal": null,
+        "line": 4,
+        "column": 15,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 17,
+        "type": "GREATER_EQ",
+        "lexeme": ">=",
+        "literal": null,
+        "line": 4,
+        "column": 21,
+        "length": 2,
+        "category": "Delimiter"
+      },
+      {
+        "index": 18,
+        "type": "INT_LITERAL",
+        "lexeme": "90",
+        "literal": 90,
+        "line": 4,
+        "column": 24,
+        "length": 2,
+        "category": "Literal"
+      },
+      {
+        "index": 19,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 4,
+        "column": 26,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 20,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 4,
+        "column": 28,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 21,
+        "type": "LIKHO",
+        "lexeme": "likho",
+        "literal": null,
+        "line": 5,
+        "column": 13,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 22,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 5,
+        "column": 18,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 23,
+        "type": "STRING_LITERAL",
+        "lexeme": "\"Grade A\"",
+        "literal": "Grade A",
+        "line": 5,
+        "column": 19,
+        "length": 9,
+        "category": "Literal"
+      },
+      {
+        "index": 24,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 5,
+        "column": 28,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 25,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 5,
+        "column": 29,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 26,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 6,
+        "column": 9,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 27,
+        "type": "WARNA",
+        "lexeme": "warna",
+        "literal": null,
+        "line": 6,
+        "column": 11,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 28,
+        "type": "AGAR",
+        "lexeme": "agar",
+        "literal": null,
+        "line": 6,
+        "column": 17,
+        "length": 4,
+        "category": "Keyword"
+      },
+      {
+        "index": 29,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 6,
+        "column": 22,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 30,
+        "type": "IDENTIFIER",
+        "lexeme": "score",
+        "literal": null,
+        "line": 6,
+        "column": 23,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 31,
+        "type": "GREATER_EQ",
+        "lexeme": ">=",
+        "literal": null,
+        "line": 6,
+        "column": 29,
+        "length": 2,
+        "category": "Delimiter"
+      },
+      {
+        "index": 32,
+        "type": "INT_LITERAL",
+        "lexeme": "80",
+        "literal": 80,
+        "line": 6,
+        "column": 32,
+        "length": 2,
+        "category": "Literal"
+      },
+      {
+        "index": 33,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 6,
+        "column": 34,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 34,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 6,
+        "column": 36,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 35,
+        "type": "LIKHO",
+        "lexeme": "likho",
+        "literal": null,
+        "line": 7,
+        "column": 13,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 36,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 7,
+        "column": 18,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 37,
+        "type": "STRING_LITERAL",
+        "lexeme": "\"Grade B\"",
+        "literal": "Grade B",
+        "line": 7,
+        "column": 19,
+        "length": 9,
+        "category": "Literal"
+      },
+      {
+        "index": 38,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 7,
+        "column": 28,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 39,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 7,
+        "column": 29,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 40,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 8,
+        "column": 9,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 41,
+        "type": "WARNA",
+        "lexeme": "warna",
+        "literal": null,
+        "line": 8,
+        "column": 11,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 42,
+        "type": "AGAR",
+        "lexeme": "agar",
+        "literal": null,
+        "line": 8,
+        "column": 17,
+        "length": 4,
+        "category": "Keyword"
+      },
+      {
+        "index": 43,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 8,
+        "column": 22,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 44,
+        "type": "IDENTIFIER",
+        "lexeme": "score",
+        "literal": null,
+        "line": 8,
+        "column": 23,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 45,
+        "type": "GREATER_EQ",
+        "lexeme": ">=",
+        "literal": null,
+        "line": 8,
+        "column": 29,
+        "length": 2,
+        "category": "Delimiter"
+      },
+      {
+        "index": 46,
+        "type": "INT_LITERAL",
+        "lexeme": "70",
+        "literal": 70,
+        "line": 8,
+        "column": 32,
+        "length": 2,
+        "category": "Literal"
+      },
+      {
+        "index": 47,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 8,
+        "column": 34,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 48,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 8,
+        "column": 36,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 49,
+        "type": "LIKHO",
+        "lexeme": "likho",
+        "literal": null,
+        "line": 9,
+        "column": 13,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 50,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 9,
+        "column": 18,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 51,
+        "type": "STRING_LITERAL",
+        "lexeme": "\"Grade C\"",
+        "literal": "Grade C",
+        "line": 9,
+        "column": 19,
+        "length": 9,
+        "category": "Literal"
+      },
+      {
+        "index": 52,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 9,
+        "column": 28,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 53,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 9,
+        "column": 29,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 54,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 10,
+        "column": 9,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 55,
+        "type": "WARNA",
+        "lexeme": "warna",
+        "literal": null,
+        "line": 10,
+        "column": 11,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 56,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 10,
+        "column": 17,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 57,
+        "type": "LIKHO",
+        "lexeme": "likho",
+        "literal": null,
+        "line": 11,
+        "column": 13,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 58,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 11,
+        "column": 18,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 59,
+        "type": "STRING_LITERAL",
+        "lexeme": "\"Grade F\"",
+        "literal": "Grade F",
+        "line": 11,
+        "column": 19,
+        "length": 9,
+        "category": "Literal"
+      },
+      {
+        "index": 60,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 11,
+        "column": 28,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 61,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 11,
+        "column": 29,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 62,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 12,
+        "column": 9,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 63,
+        "type": "BANAO",
+        "lexeme": "banao",
+        "literal": null,
+        "line": 14,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 64,
+        "type": "POORA",
+        "lexeme": "poora",
+        "literal": null,
+        "line": 14,
+        "column": 15,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 65,
+        "type": "IDENTIFIER",
+        "lexeme": "count",
+        "literal": null,
+        "line": 14,
+        "column": 21,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 66,
+        "type": "ASSIGN",
+        "lexeme": "=",
+        "literal": null,
+        "line": 14,
+        "column": 27,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 67,
+        "type": "INT_LITERAL",
+        "lexeme": "3",
+        "literal": 3,
+        "line": 14,
+        "column": 29,
+        "length": 1,
+        "category": "Literal"
+      },
+      {
+        "index": 68,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 14,
+        "column": 30,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 69,
+        "type": "JABTAK",
+        "lexeme": "jabtak",
+        "literal": null,
+        "line": 15,
+        "column": 9,
+        "length": 6,
+        "category": "Keyword"
+      },
+      {
+        "index": 70,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 15,
+        "column": 16,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 71,
+        "type": "IDENTIFIER",
+        "lexeme": "count",
+        "literal": null,
+        "line": 15,
+        "column": 17,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 72,
+        "type": "GREATER",
+        "lexeme": ">",
+        "literal": null,
+        "line": 15,
+        "column": 23,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 73,
+        "type": "INT_LITERAL",
+        "lexeme": "0",
+        "literal": 0,
+        "line": 15,
+        "column": 25,
+        "length": 1,
+        "category": "Literal"
+      },
+      {
+        "index": 74,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 15,
+        "column": 26,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 75,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 15,
+        "column": 28,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 76,
+        "type": "LIKHO",
+        "lexeme": "likho",
+        "literal": null,
+        "line": 16,
+        "column": 13,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 77,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 16,
+        "column": 18,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 78,
+        "type": "STRING_LITERAL",
+        "lexeme": "\"Countdown: \"",
+        "literal": "Countdown: ",
+        "line": 16,
+        "column": 19,
+        "length": 13,
+        "category": "Literal"
+      },
+      {
+        "index": 79,
+        "type": "COMMA",
+        "lexeme": ",",
+        "literal": null,
+        "line": 16,
+        "column": 32,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 80,
+        "type": "IDENTIFIER",
+        "lexeme": "count",
+        "literal": null,
+        "line": 16,
+        "column": 34,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 81,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 16,
+        "column": 39,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 82,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 16,
+        "column": 40,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 83,
+        "type": "IDENTIFIER",
+        "lexeme": "count",
+        "literal": null,
+        "line": 17,
+        "column": 13,
+        "length": 5,
+        "category": "Identifier"
+      },
+      {
+        "index": 84,
+        "type": "MINUS_ASSIGN",
+        "lexeme": "-=",
+        "literal": null,
+        "line": 17,
+        "column": 19,
+        "length": 2,
+        "category": "Operator"
+      },
+      {
+        "index": 85,
+        "type": "INT_LITERAL",
+        "lexeme": "1",
+        "literal": 1,
+        "line": 17,
+        "column": 22,
+        "length": 1,
+        "category": "Literal"
+      },
+      {
+        "index": 86,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 17,
+        "column": 23,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 87,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 18,
+        "column": 9,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 88,
+        "type": "BANAO",
+        "lexeme": "banao",
+        "literal": null,
+        "line": 20,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 89,
+        "type": "POORA",
+        "lexeme": "poora",
+        "literal": null,
+        "line": 20,
+        "column": 15,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 90,
+        "type": "IDENTIFIER",
+        "lexeme": "key",
+        "literal": null,
+        "line": 20,
+        "column": 21,
+        "length": 3,
+        "category": "Identifier"
+      },
+      {
+        "index": 91,
+        "type": "ASSIGN",
+        "lexeme": "=",
+        "literal": null,
+        "line": 20,
+        "column": 25,
+        "length": 1,
+        "category": "Operator"
+      },
+      {
+        "index": 92,
+        "type": "INT_LITERAL",
+        "lexeme": "2",
+        "literal": 2,
+        "line": 20,
+        "column": 27,
+        "length": 1,
+        "category": "Literal"
+      },
+      {
+        "index": 93,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 20,
+        "column": 28,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 94,
+        "type": "CHUNO",
+        "lexeme": "chuno",
+        "literal": null,
+        "line": 21,
+        "column": 9,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 95,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 21,
+        "column": 15,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 96,
+        "type": "IDENTIFIER",
+        "lexeme": "key",
+        "literal": null,
+        "line": 21,
+        "column": 16,
+        "length": 3,
+        "category": "Identifier"
+      },
+      {
+        "index": 97,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 21,
+        "column": 19,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 98,
+        "type": "LBRACE",
+        "lexeme": "{",
+        "literal": null,
+        "line": 21,
+        "column": 21,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 99,
+        "type": "SURAT",
+        "lexeme": "surat",
+        "literal": null,
+        "line": 22,
+        "column": 13,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 100,
+        "type": "INT_LITERAL",
+        "lexeme": "1",
+        "literal": 1,
+        "line": 22,
+        "column": 19,
+        "length": 1,
+        "category": "Literal"
+      },
+      {
+        "index": 101,
+        "type": "COLON",
+        "lexeme": ":",
+        "literal": null,
+        "line": 22,
+        "column": 20,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 102,
+        "type": "LIKHO",
+        "lexeme": "likho",
+        "literal": null,
+        "line": 23,
+        "column": 17,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 103,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 23,
+        "column": 22,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 104,
+        "type": "STRING_LITERAL",
+        "lexeme": "\"First\"",
+        "literal": "First",
+        "line": 23,
+        "column": 23,
+        "length": 7,
+        "category": "Literal"
+      },
+      {
+        "index": 105,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 23,
+        "column": 30,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 106,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 23,
+        "column": 31,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 107,
+        "type": "ROKO",
+        "lexeme": "roko",
+        "literal": null,
+        "line": 24,
+        "column": 17,
+        "length": 4,
+        "category": "Keyword"
+      },
+      {
+        "index": 108,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 24,
+        "column": 21,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 109,
+        "type": "SURAT",
+        "lexeme": "surat",
+        "literal": null,
+        "line": 25,
+        "column": 13,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 110,
+        "type": "INT_LITERAL",
+        "lexeme": "2",
+        "literal": 2,
+        "line": 25,
+        "column": 19,
+        "length": 1,
+        "category": "Literal"
+      },
+      {
+        "index": 111,
+        "type": "COLON",
+        "lexeme": ":",
+        "literal": null,
+        "line": 25,
+        "column": 20,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 112,
+        "type": "LIKHO",
+        "lexeme": "likho",
+        "literal": null,
+        "line": 26,
+        "column": 17,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 113,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 26,
+        "column": 22,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 114,
+        "type": "STRING_LITERAL",
+        "lexeme": "\"Second\"",
+        "literal": "Second",
+        "line": 26,
+        "column": 23,
+        "length": 8,
+        "category": "Literal"
+      },
+      {
+        "index": 115,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 26,
+        "column": 31,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 116,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 26,
+        "column": 32,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 117,
+        "type": "ROKO",
+        "lexeme": "roko",
+        "literal": null,
+        "line": 27,
+        "column": 17,
+        "length": 4,
+        "category": "Keyword"
+      },
+      {
+        "index": 118,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 27,
+        "column": 21,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 119,
+        "type": "BAAQI",
+        "lexeme": "baaqi",
+        "literal": null,
+        "line": 28,
+        "column": 13,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 120,
+        "type": "COLON",
+        "lexeme": ":",
+        "literal": null,
+        "line": 28,
+        "column": 18,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 121,
+        "type": "LIKHO",
+        "lexeme": "likho",
+        "literal": null,
+        "line": 29,
+        "column": 17,
+        "length": 5,
+        "category": "Keyword"
+      },
+      {
+        "index": 122,
+        "type": "LPAREN",
+        "lexeme": "(",
+        "literal": null,
+        "line": 29,
+        "column": 22,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 123,
+        "type": "STRING_LITERAL",
+        "lexeme": "\"Default\"",
+        "literal": "Default",
+        "line": 29,
+        "column": 23,
+        "length": 9,
+        "category": "Literal"
+      },
+      {
+        "index": 124,
+        "type": "RPAREN",
+        "lexeme": ")",
+        "literal": null,
+        "line": 29,
+        "column": 32,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 125,
+        "type": "SEMICOLON",
+        "lexeme": ";",
+        "literal": null,
+        "line": 29,
+        "column": 33,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 126,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 30,
+        "column": 9,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 127,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 31,
+        "column": 5,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 128,
+        "type": "RBRACE",
+        "lexeme": "}",
+        "literal": null,
+        "line": 32,
+        "column": 1,
+        "length": 1,
+        "category": "Delimiter"
+      },
+      {
+        "index": 129,
+        "type": "EOF",
+        "lexeme": "",
+        "literal": null,
+        "line": 33,
+        "column": 1,
+        "length": 0,
+        "category": "Delimiter"
+      }
+    ]
+  },
+  "ast": {
+    "root": {
+      "node_type": "Program",
+      "line": 1,
+      "column": 1,
+      "name": "ControlFlow",
+      "declarations": [
+        {
+          "node_type": "FunctionDecl",
+          "line": 2,
+          "column": 5,
+          "name": "shuru",
+          "params": [],
+          "return_type": "khali",
+          "body": {
+            "node_type": "Block",
+            "line": 2,
+            "column": 18,
+            "statements": [
+              {
+                "node_type": "VarDecl",
+                "line": 3,
+                "column": 9,
+                "var_type": "poora",
+                "name": "score",
+                "array_size": null,
+                "init": {
+                  "node_type": "IntLiteral",
+                  "line": 3,
+                  "column": 29,
+                  "value": 85
+                }
+              },
+              {
+                "node_type": "IfStmt",
+                "line": 4,
+                "column": 9,
+                "condition": {
+                  "node_type": "BinaryExpr",
+                  "line": 4,
+                  "column": 21,
+                  "left": {
+                    "node_type": "Identifier",
+                    "line": 4,
+                    "column": 15,
+                    "name": "score"
+                  },
+                  "op": ">=",
+                  "right": {
+                    "node_type": "IntLiteral",
+                    "line": 4,
+                    "column": 24,
+                    "value": 90
+                  }
+                },
+                "then_block": {
+                  "node_type": "Block",
+                  "line": 4,
+                  "column": 28,
+                  "statements": [
+                    {
+                      "node_type": "PrintStmt",
+                      "line": 5,
+                      "column": 13,
+                      "args": [
+                        {
+                          "node_type": "StringLiteral",
+                          "line": 5,
+                          "column": 19,
+                          "value": "Grade A"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "else_ifs": [
+                  [
+                    {
+                      "node_type": "BinaryExpr",
+                      "line": 6,
+                      "column": 29,
+                      "left": {
+                        "node_type": "Identifier",
+                        "line": 6,
+                        "column": 23,
+                        "name": "score"
+                      },
+                      "op": ">=",
+                      "right": {
+                        "node_type": "IntLiteral",
+                        "line": 6,
+                        "column": 32,
+                        "value": 80
+                      }
+                    },
+                    {
+                      "node_type": "Block",
+                      "line": 6,
+                      "column": 36,
+                      "statements": [
+                        {
+                          "node_type": "PrintStmt",
+                          "line": 7,
+                          "column": 13,
+                          "args": [
+                            {
+                              "node_type": "StringLiteral",
+                              "line": 7,
+                              "column": 19,
+                              "value": "Grade B"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  [
+                    {
+                      "node_type": "BinaryExpr",
+                      "line": 8,
+                      "column": 29,
+                      "left": {
+                        "node_type": "Identifier",
+                        "line": 8,
+                        "column": 23,
+                        "name": "score"
+                      },
+                      "op": ">=",
+                      "right": {
+                        "node_type": "IntLiteral",
+                        "line": 8,
+                        "column": 32,
+                        "value": 70
+                      }
+                    },
+                    {
+                      "node_type": "Block",
+                      "line": 8,
+                      "column": 36,
+                      "statements": [
+                        {
+                          "node_type": "PrintStmt",
+                          "line": 9,
+                          "column": 13,
+                          "args": [
+                            {
+                              "node_type": "StringLiteral",
+                              "line": 9,
+                              "column": 19,
+                              "value": "Grade C"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                ],
+                "else_block": {
+                  "node_type": "Block",
+                  "line": 10,
+                  "column": 17,
+                  "statements": [
+                    {
+                      "node_type": "PrintStmt",
+                      "line": 11,
+                      "column": 13,
+                      "args": [
+                        {
+                          "node_type": "StringLiteral",
+                          "line": 11,
+                          "column": 19,
+                          "value": "Grade F"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "node_type": "VarDecl",
+                "line": 14,
+                "column": 9,
+                "var_type": "poora",
+                "name": "count",
+                "array_size": null,
+                "init": {
+                  "node_type": "IntLiteral",
+                  "line": 14,
+                  "column": 29,
+                  "value": 3
+                }
+              },
+              {
+                "node_type": "WhileStmt",
+                "line": 15,
+                "column": 9,
+                "cond": {
+                  "node_type": "BinaryExpr",
+                  "line": 15,
+                  "column": 23,
+                  "left": {
+                    "node_type": "Identifier",
+                    "line": 15,
+                    "column": 17,
+                    "name": "count"
+                  },
+                  "op": ">",
+                  "right": {
+                    "node_type": "IntLiteral",
+                    "line": 15,
+                    "column": 25,
+                    "value": 0
+                  }
+                },
+                "body": {
+                  "node_type": "Block",
+                  "line": 15,
+                  "column": 28,
+                  "statements": [
+                    {
+                      "node_type": "PrintStmt",
+                      "line": 16,
+                      "column": 13,
+                      "args": [
+                        {
+                          "node_type": "StringLiteral",
+                          "line": 16,
+                          "column": 19,
+                          "value": "Countdown: "
+                        },
+                        {
+                          "node_type": "Identifier",
+                          "line": 16,
+                          "column": 34,
+                          "name": "count"
+                        }
+                      ]
+                    },
+                    {
+                      "node_type": "AssignmentStmt",
+                      "line": 17,
+                      "column": 19,
+                      "target": {
+                        "node_type": "Identifier",
+                        "line": 17,
+                        "column": 13,
+                        "name": "count"
+                      },
+                      "op": "-=",
+                      "value": {
+                        "node_type": "IntLiteral",
+                        "line": 17,
+                        "column": 22,
+                        "value": 1
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "node_type": "VarDecl",
+                "line": 20,
+                "column": 9,
+                "var_type": "poora",
+                "name": "key",
+                "array_size": null,
+                "init": {
+                  "node_type": "IntLiteral",
+                  "line": 20,
+                  "column": 27,
+                  "value": 2
+                }
+              },
+              {
+                "node_type": "SwitchStmt",
+                "line": 21,
+                "column": 9,
+                "expr": {
+                  "node_type": "Identifier",
+                  "line": 21,
+                  "column": 16,
+                  "name": "key"
+                },
+                "cases": [
+                  {
+                    "node_type": "CaseClause",
+                    "line": 22,
+                    "column": 13,
+                    "value": {
+                      "node_type": "IntLiteral",
+                      "line": 22,
+                      "column": 19,
+                      "value": 1
+                    },
+                    "statements": [
+                      {
+                        "node_type": "PrintStmt",
+                        "line": 23,
+                        "column": 17,
+                        "args": [
+                          {
+                            "node_type": "StringLiteral",
+                            "line": 23,
+                            "column": 23,
+                            "value": "First"
+                          }
+                        ]
+                      },
+                      {
+                        "node_type": "BreakStmt",
+                        "line": 24,
+                        "column": 17
+                      }
+                    ]
+                  },
+                  {
+                    "node_type": "CaseClause",
+                    "line": 25,
+                    "column": 13,
+                    "value": {
+                      "node_type": "IntLiteral",
+                      "line": 25,
+                      "column": 19,
+                      "value": 2
+                    },
+                    "statements": [
+                      {
+                        "node_type": "PrintStmt",
+                        "line": 26,
+                        "column": 17,
+                        "args": [
+                          {
+                            "node_type": "StringLiteral",
+                            "line": 26,
+                            "column": 23,
+                            "value": "Second"
+                          }
+                        ]
+                      },
+                      {
+                        "node_type": "BreakStmt",
+                        "line": 27,
+                        "column": 17
+                      }
+                    ]
+                  }
+                ],
+                "default_block": {
+                  "node_type": "Block",
+                  "line": 28,
+                  "column": 13,
+                  "statements": [
+                    {
+                      "node_type": "PrintStmt",
+                      "line": 29,
+                      "column": 17,
+                      "args": [
+                        {
+                          "node_type": "StringLiteral",
+                          "line": 29,
+                          "column": 23,
+                          "value": "Default"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pretty_str": "Program (name='ControlFlow')\n  FunctionDecl (name='shuru', params=[], return_type='khali')\n    Block\n      VarDecl (var_type='poora', name='score', array_size=None)\n        IntLiteral (value=85)\n      IfStmt\n        BinaryExpr (op='>=')\n          Identifier (name='score')\n          IntLiteral (value=90)\n        Block\n          PrintStmt\n            StringLiteral (value='Grade A')\n        ElseIf:\n          BinaryExpr (op='>=')\n            Identifier (name='score')\n            IntLiteral (value=80)\n          Block\n            PrintStmt\n              StringLiteral (value='Grade B')\n        ElseIf:\n          BinaryExpr (op='>=')\n            Identifier (name='score')\n            IntLiteral (value=70)\n          Block\n            PrintStmt\n              StringLiteral (value='Grade C')\n        Block\n          PrintStmt\n            StringLiteral (value='Grade F')\n      VarDecl (var_type='poora', name='count', array_size=None)\n        IntLiteral (value=3)\n      WhileStmt\n        BinaryExpr (op='>')\n          Identifier (name='count')\n          IntLiteral (value=0)\n        Block\n          PrintStmt\n            StringLiteral (value='Countdown: ')\n            Identifier (name='count')\n          AssignmentStmt (op='-=')\n            Identifier (name='count')\n            IntLiteral (value=1)\n      VarDecl (var_type='poora', name='key', array_size=None)\n        IntLiteral (value=2)\n      SwitchStmt\n        Identifier (name='key')\n        CaseClause\n          IntLiteral (value=1)\n          PrintStmt\n            StringLiteral (value='First')\n          BreakStmt\n        CaseClause\n          IntLiteral (value=2)\n          PrintStmt\n            StringLiteral (value='Second')\n          BreakStmt\n        Block\n          PrintStmt\n            StringLiteral (value='Default')"
+  },
+  "symbol_table": {
+    "table_text": "+-------------------+-------+------------+----------+------------------+----------+\n| Scope             | Level | Identifier | Kind     | Type / Signature | Line:Col |\n+-------------------+-------+------------+----------+------------------+----------+\n| global            | 0     | shuru      | FUNCTION | () -> khali      | 2:5      |\n| global.func_shuru | 1     | score      | VARIABLE | poora            | 3:9      |\n| global.func_shuru | 1     | count      | VARIABLE | poora            | 14:9     |\n| global.func_shuru | 1     | key        | VARIABLE | poora            | 20:9     |\n+-------------------+-------+------------+----------+------------------+----------+",
+    "scopes": [
+      {
+        "name": "global",
+        "level": 0,
+        "symbols": [
+          {
+            "scope_name": "global",
+            "scope_level": 0,
+            "name": "shuru",
+            "kind": "FUNCTION",
+            "type": "khali",
+            "signature": "() -> khali",
+            "line": 2,
+            "column": 5,
+            "details": ""
+          }
+        ]
+      },
+      {
+        "name": "global.func_shuru",
+        "level": 1,
+        "symbols": [
+          {
+            "scope_name": "global.func_shuru",
+            "scope_level": 1,
+            "name": "score",
+            "kind": "VARIABLE",
+            "type": "poora",
+            "signature": "poora",
+            "line": 3,
+            "column": 9,
+            "details": ""
+          },
+          {
+            "scope_name": "global.func_shuru",
+            "scope_level": 1,
+            "name": "count",
+            "kind": "VARIABLE",
+            "type": "poora",
+            "signature": "poora",
+            "line": 14,
+            "column": 9,
+            "details": ""
+          },
+          {
+            "scope_name": "global.func_shuru",
+            "scope_level": 1,
+            "name": "key",
+            "kind": "VARIABLE",
+            "type": "poora",
+            "signature": "poora",
+            "line": 20,
+            "column": 9,
+            "details": ""
+          }
+        ]
+      },
+      {
+        "name": "global.func_shuru.block",
+        "level": 2,
+        "symbols": []
+      },
+      {
+        "name": "global.func_shuru.block",
+        "level": 2,
+        "symbols": []
+      },
+      {
+        "name": "global.func_shuru.block",
+        "level": 2,
+        "symbols": []
+      },
+      {
+        "name": "global.func_shuru.block",
+        "level": 2,
+        "symbols": []
+      },
+      {
+        "name": "global.func_shuru.block",
+        "level": 2,
+        "symbols": []
+      }
+    ],
+    "all_symbols": [
+      {
+        "scope_name": "global",
+        "scope_level": 0,
+        "name": "shuru",
+        "kind": "FUNCTION",
+        "type": "khali",
+        "signature": "() -> khali",
+        "line": 2,
+        "column": 5,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_shuru",
+        "scope_level": 1,
+        "name": "score",
+        "kind": "VARIABLE",
+        "type": "poora",
+        "signature": "poora",
+        "line": 3,
+        "column": 9,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_shuru",
+        "scope_level": 1,
+        "name": "count",
+        "kind": "VARIABLE",
+        "type": "poora",
+        "signature": "poora",
+        "line": 14,
+        "column": 9,
+        "details": ""
+      },
+      {
+        "scope_name": "global.func_shuru",
+        "scope_level": 1,
+        "name": "key",
+        "kind": "VARIABLE",
+        "type": "poora",
+        "signature": "poora",
+        "line": 20,
+        "column": 9,
+        "details": ""
+      }
+    ]
+  },
+  "tac": {
+    "instruction_count": 48,
+    "text": "(000) func begin shuru\n(001)     score = 85\n(002)     if score >= 90 goto L0\n(003)     goto L1\n(004) L0:\n(005)     print 'Grade A'\n(006)     goto L6\n(007) L1:\n(008)     if score >= 80 goto L2\n(009)     goto L3\n(010) L2:\n(011)     print 'Grade B'\n(012)     goto L6\n(013) L3:\n(014)     if score >= 70 goto L4\n(015)     goto L5\n(016) L4:\n(017)     print 'Grade C'\n(018)     goto L6\n(019) L5:\n(020)     print 'Grade F'\n(021) L6:\n(022)     count = 3\n(023) L7:\n(024)     if count > 0 goto L8\n(025)     goto L9\n(026) L8:\n(027)     print 'Countdown: '\n(028)     print count\n(029)     t0 = count - 1\n(030)     count = t0\n(031)     goto L7\n(032) L9:\n(033)     key = 2\n(034)     if key == 1 goto L11\n(035)     if key == 2 goto L12\n(036)     goto L13\n(037) L11:\n(038)     print 'First'\n(039)     goto L10\n(040) L12:\n(041)     print 'Second'\n(042)     goto L10\n(043) L13:\n(044)     print 'Default'\n(045) L10:\n(046)     return\n(047) func end shuru",
+    "triples": "+-------+------------+---------------+------------+\n| Index | Operator   | Argument 1    | Argument 2 |\n+-------+------------+---------------+------------+\n| (0)   | FUNC_BEGIN | shuru         | -          |\n| (1)   | ASSIGN     | 85            | -          |\n| (2)   | IF_GE      | score         | 90         |\n| (3)   | JMP        | -             | -          |\n| (4)   | LABEL      | -             | -          |\n| (5)   | PRINT      | 'Grade A'     | last       |\n| (6)   | JMP        | -             | -          |\n| (7)   | LABEL      | -             | -          |\n| (8)   | IF_GE      | score         | 80         |\n| (9)   | JMP        | -             | -          |\n| (10)  | LABEL      | -             | -          |\n| (11)  | PRINT      | 'Grade B'     | last       |\n| (12)  | JMP        | -             | -          |\n| (13)  | LABEL      | -             | -          |\n| (14)  | IF_GE      | score         | 70         |\n| (15)  | JMP        | -             | -          |\n| (16)  | LABEL      | -             | -          |\n| (17)  | PRINT      | 'Grade C'     | last       |\n| (18)  | JMP        | -             | -          |\n| (19)  | LABEL      | -             | -          |\n| (20)  | PRINT      | 'Grade F'     | last       |\n| (21)  | LABEL      | -             | -          |\n| (22)  | ASSIGN     | 3             | -          |\n| (23)  | LABEL      | -             | -          |\n| (24)  | IF_GT      | count         | 0          |\n| (25)  | JMP        | -             | -          |\n| (26)  | LABEL      | -             | -          |\n| (27)  | PRINT      | 'Countdown: ' | more       |\n| (28)  | PRINT      | count         | last       |\n| (29)  | SUB        | count         | 1          |\n| (30)  | ASSIGN     | (29)          | -          |\n| (31)  | JMP        | -             | -          |\n| (32)  | LABEL      | -             | -          |\n| (33)  | ASSIGN     | 2             | -          |\n| (34)  | IF_EQ      | key           | 1          |\n| (35)  | IF_EQ      | key           | 2          |\n| (36)  | JMP        | -             | -          |\n| (37)  | LABEL      | -             | -          |\n| (38)  | PRINT      | 'First'       | last       |\n| (39)  | JMP        | -             | -          |\n| (40)  | LABEL      | -             | -          |\n| (41)  | PRINT      | 'Second'      | last       |\n| (42)  | JMP        | -             | -          |\n| (43)  | LABEL      | -             | -          |\n| (44)  | PRINT      | 'Default'     | last       |\n| (45)  | LABEL      | -             | -          |\n| (46)  | RETURN     | -             | -          |\n| (47)  | FUNC_END   | shuru         | -          |\n+-------+------------+---------------+------------+",
+    "indirect_triples": "=== Indirect Triples Representation ===\nPointer Table:\n+---------+---------------+\n| Pointer | Triple Target |\n+---------+---------------+\n| [0]     | (0)           |\n| [1]     | (1)           |\n| [2]     | (2)           |\n| [3]     | (3)           |\n| [4]     | (4)           |\n| [5]     | (5)           |\n| [6]     | (6)           |\n| [7]     | (7)           |\n| [8]     | (8)           |\n| [9]     | (9)           |\n| ... (38 more pointers) ... |\n+---------+---------------+\n\nTriple Array (Identical to Triples):\n+-------+------------+---------------+------------+\n| Index | Operator   | Argument 1    | Argument 2 |\n+-------+------------+---------------+------------+\n| (0)   | FUNC_BEGIN | shuru         | -          |\n| (1)   | ASSIGN     | 85            | -          |\n| (2)   | IF_GE      | score         | 90         |\n| (3)   | JMP        | -             | -          |\n| (4)   | LABEL      | -             | -          |\n| (5)   | PRINT      | 'Grade A'     | last       |\n| (6)   | JMP        | -             | -          |\n| (7)   | LABEL      | -             | -          |\n| (8)   | IF_GE      | score         | 80         |\n| (9)   | JMP        | -             | -          |\n| (10)  | LABEL      | -             | -          |\n| (11)  | PRINT      | 'Grade B'     | last       |\n| (12)  | JMP        | -             | -          |\n| (13)  | LABEL      | -             | -          |\n| (14)  | IF_GE      | score         | 70         |\n| (15)  | JMP        | -             | -          |\n| (16)  | LABEL      | -             | -          |\n| (17)  | PRINT      | 'Grade C'     | last       |\n| (18)  | JMP        | -             | -          |\n| (19)  | LABEL      | -             | -          |\n| (20)  | PRINT      | 'Grade F'     | last       |\n| (21)  | LABEL      | -             | -          |\n| (22)  | ASSIGN     | 3             | -          |\n| (23)  | LABEL      | -             | -          |\n| (24)  | IF_GT      | count         | 0          |\n| (25)  | JMP        | -             | -          |\n| (26)  | LABEL      | -             | -          |\n| (27)  | PRINT      | 'Countdown: ' | more       |\n| (28)  | PRINT      | count         | last       |\n| (29)  | SUB        | count         | 1          |\n| (30)  | ASSIGN     | (29)          | -          |\n| (31)  | JMP        | -             | -          |\n| (32)  | LABEL      | -             | -          |\n| (33)  | ASSIGN     | 2             | -          |\n| (34)  | IF_EQ      | key           | 1          |\n| (35)  | IF_EQ      | key           | 2          |\n| (36)  | JMP        | -             | -          |\n| (37)  | LABEL      | -             | -          |\n| (38)  | PRINT      | 'First'       | last       |\n| (39)  | JMP        | -             | -          |\n| (40)  | LABEL      | -             | -          |\n| (41)  | PRINT      | 'Second'      | last       |\n| (42)  | JMP        | -             | -          |\n| (43)  | LABEL      | -             | -          |\n| (44)  | PRINT      | 'Default'     | last       |\n| (45)  | LABEL      | -             | -          |\n| (46)  | RETURN     | -             | -          |\n| (47)  | FUNC_END   | shuru         | -          |\n+-------+------------+---------------+------------+",
+    "instructions": [
+      {
+        "index": 0,
+        "op": "FUNC_BEGIN",
+        "arg1": "shuru",
+        "arg2": null,
+        "result": null,
+        "text": "func begin shuru"
+      },
+      {
+        "index": 1,
+        "op": "ASSIGN",
+        "arg1": "85",
+        "arg2": null,
+        "result": "score",
+        "text": "score = 85"
+      },
+      {
+        "index": 2,
+        "op": "IF_GE",
+        "arg1": "score",
+        "arg2": "90",
+        "result": "L0",
+        "text": "if score >= 90 goto L0"
+      },
+      {
+        "index": 3,
+        "op": "JMP",
+        "arg1": null,
+        "arg2": null,
+        "result": "L1",
+        "text": "goto L1"
+      },
+      {
+        "index": 4,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L0",
+        "text": "L0:"
+      },
+      {
+        "index": 5,
+        "op": "PRINT",
+        "arg1": "'Grade A'",
+        "arg2": "last",
+        "result": null,
+        "text": "print 'Grade A'"
+      },
+      {
+        "index": 6,
+        "op": "JMP",
+        "arg1": null,
+        "arg2": null,
+        "result": "L6",
+        "text": "goto L6"
+      },
+      {
+        "index": 7,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L1",
+        "text": "L1:"
+      },
+      {
+        "index": 8,
+        "op": "IF_GE",
+        "arg1": "score",
+        "arg2": "80",
+        "result": "L2",
+        "text": "if score >= 80 goto L2"
+      },
+      {
+        "index": 9,
+        "op": "JMP",
+        "arg1": null,
+        "arg2": null,
+        "result": "L3",
+        "text": "goto L3"
+      },
+      {
+        "index": 10,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L2",
+        "text": "L2:"
+      },
+      {
+        "index": 11,
+        "op": "PRINT",
+        "arg1": "'Grade B'",
+        "arg2": "last",
+        "result": null,
+        "text": "print 'Grade B'"
+      },
+      {
+        "index": 12,
+        "op": "JMP",
+        "arg1": null,
+        "arg2": null,
+        "result": "L6",
+        "text": "goto L6"
+      },
+      {
+        "index": 13,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L3",
+        "text": "L3:"
+      },
+      {
+        "index": 14,
+        "op": "IF_GE",
+        "arg1": "score",
+        "arg2": "70",
+        "result": "L4",
+        "text": "if score >= 70 goto L4"
+      },
+      {
+        "index": 15,
+        "op": "JMP",
+        "arg1": null,
+        "arg2": null,
+        "result": "L5",
+        "text": "goto L5"
+      },
+      {
+        "index": 16,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L4",
+        "text": "L4:"
+      },
+      {
+        "index": 17,
+        "op": "PRINT",
+        "arg1": "'Grade C'",
+        "arg2": "last",
+        "result": null,
+        "text": "print 'Grade C'"
+      },
+      {
+        "index": 18,
+        "op": "JMP",
+        "arg1": null,
+        "arg2": null,
+        "result": "L6",
+        "text": "goto L6"
+      },
+      {
+        "index": 19,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L5",
+        "text": "L5:"
+      },
+      {
+        "index": 20,
+        "op": "PRINT",
+        "arg1": "'Grade F'",
+        "arg2": "last",
+        "result": null,
+        "text": "print 'Grade F'"
+      },
+      {
+        "index": 21,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L6",
+        "text": "L6:"
+      },
+      {
+        "index": 22,
+        "op": "ASSIGN",
+        "arg1": "3",
+        "arg2": null,
+        "result": "count",
+        "text": "count = 3"
+      },
+      {
+        "index": 23,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L7",
+        "text": "L7:"
+      },
+      {
+        "index": 24,
+        "op": "IF_GT",
+        "arg1": "count",
+        "arg2": "0",
+        "result": "L8",
+        "text": "if count > 0 goto L8"
+      },
+      {
+        "index": 25,
+        "op": "JMP",
+        "arg1": null,
+        "arg2": null,
+        "result": "L9",
+        "text": "goto L9"
+      },
+      {
+        "index": 26,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L8",
+        "text": "L8:"
+      },
+      {
+        "index": 27,
+        "op": "PRINT",
+        "arg1": "'Countdown: '",
+        "arg2": "more",
+        "result": null,
+        "text": "print 'Countdown: '"
+      },
+      {
+        "index": 28,
+        "op": "PRINT",
+        "arg1": "count",
+        "arg2": "last",
+        "result": null,
+        "text": "print count"
+      },
+      {
+        "index": 29,
+        "op": "SUB",
+        "arg1": "count",
+        "arg2": "1",
+        "result": "t0",
+        "text": "t0 = count - 1"
+      },
+      {
+        "index": 30,
+        "op": "ASSIGN",
+        "arg1": "t0",
+        "arg2": null,
+        "result": "count",
+        "text": "count = t0"
+      },
+      {
+        "index": 31,
+        "op": "JMP",
+        "arg1": null,
+        "arg2": null,
+        "result": "L7",
+        "text": "goto L7"
+      },
+      {
+        "index": 32,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L9",
+        "text": "L9:"
+      },
+      {
+        "index": 33,
+        "op": "ASSIGN",
+        "arg1": "2",
+        "arg2": null,
+        "result": "key",
+        "text": "key = 2"
+      },
+      {
+        "index": 34,
+        "op": "IF_EQ",
+        "arg1": "key",
+        "arg2": "1",
+        "result": "L11",
+        "text": "if key == 1 goto L11"
+      },
+      {
+        "index": 35,
+        "op": "IF_EQ",
+        "arg1": "key",
+        "arg2": "2",
+        "result": "L12",
+        "text": "if key == 2 goto L12"
+      },
+      {
+        "index": 36,
+        "op": "JMP",
+        "arg1": null,
+        "arg2": null,
+        "result": "L13",
+        "text": "goto L13"
+      },
+      {
+        "index": 37,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L11",
+        "text": "L11:"
+      },
+      {
+        "index": 38,
+        "op": "PRINT",
+        "arg1": "'First'",
+        "arg2": "last",
+        "result": null,
+        "text": "print 'First'"
+      },
+      {
+        "index": 39,
+        "op": "JMP",
+        "arg1": null,
+        "arg2": null,
+        "result": "L10",
+        "text": "goto L10"
+      },
+      {
+        "index": 40,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L12",
+        "text": "L12:"
+      },
+      {
+        "index": 41,
+        "op": "PRINT",
+        "arg1": "'Second'",
+        "arg2": "last",
+        "result": null,
+        "text": "print 'Second'"
+      },
+      {
+        "index": 42,
+        "op": "JMP",
+        "arg1": null,
+        "arg2": null,
+        "result": "L10",
+        "text": "goto L10"
+      },
+      {
+        "index": 43,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L13",
+        "text": "L13:"
+      },
+      {
+        "index": 44,
+        "op": "PRINT",
+        "arg1": "'Default'",
+        "arg2": "last",
+        "result": null,
+        "text": "print 'Default'"
+      },
+      {
+        "index": 45,
+        "op": "LABEL",
+        "arg1": null,
+        "arg2": null,
+        "result": "L10",
+        "text": "L10:"
+      },
+      {
+        "index": 46,
+        "op": "RETURN",
+        "arg1": null,
+        "arg2": null,
+        "result": null,
+        "text": "return"
+      },
+      {
+        "index": 47,
+        "op": "FUNC_END",
+        "arg1": "shuru",
+        "arg2": null,
+        "result": null,
+        "text": "func end shuru"
+      }
+    ],
+    "cfg": {
+      "shuru": {
+        "function_name": "shuru",
+        "mermaid": "flowchart TD\n    B0[\"<b>B0</b><br/>func begin shuru<br/>score = 85<br/>if score >= 90 goto L0\"]\n    B1[\"<b>B1</b><br/>goto L1\"]\n    B2[\"<b>B2</b><br/>L0:<br/>print 'Grade A'<br/>goto L6\"]\n    B3[\"<b>B3</b><br/>L1:<br/>if score >= 80 goto L2\"]\n    B4[\"<b>B4</b><br/>goto L3\"]\n    B5[\"<b>B5</b><br/>L2:<br/>print 'Grade B'<br/>goto L6\"]\n    B6[\"<b>B6</b><br/>L3:<br/>if score >= 70 goto L4\"]\n    B7[\"<b>B7</b><br/>goto L5\"]\n    B8[\"<b>B8</b><br/>L4:<br/>print 'Grade C'<br/>goto L6\"]\n    B9[\"<b>B9</b><br/>L5:<br/>print 'Grade F'\"]\n    B10[\"<b>B10</b><br/>L6:<br/>count = 3\"]\n    B11[\"<b>B11</b><br/>L7:<br/>if count > 0 goto L8\"]\n    B12[\"<b>B12</b><br/>goto L9\"]\n    B13[\"<b>B13</b><br/>L8:<br/>print 'Countdown: '<br/>print count<br/>t0 = count - 1<br/>... (+2 more)\"]\n    B14[\"<b>B14</b><br/>L9:<br/>key = 2<br/>if key == 1 goto L11\"]\n    B15[\"<b>B15</b><br/>if key == 2 goto L12\"]\n    B16[\"<b>B16</b><br/>goto L13\"]\n    B17[\"<b>B17</b><br/>L11:<br/>print 'First'<br/>goto L10\"]\n    B18[\"<b>B18</b><br/>L12:<br/>print 'Second'<br/>goto L10\"]\n    B19[\"<b>B19</b><br/>L13:<br/>print 'Default'\"]\n    B20[\"<b>B20</b><br/>L10:<br/>return\"]\n    B21[\"<b>B21</b><br/>func end shuru\"]\n    B0 -->|true| B2\n    B0 -->|false| B1\n    B1 -->|jump| B3\n    B2 -->|jump| B10\n    B3 -->|true| B5\n    B3 -->|false| B4\n    B4 -->|jump| B6\n    B5 -->|jump| B10\n    B6 -->|true| B8\n    B6 -->|false| B7\n    B7 -->|jump| B9\n    B8 -->|jump| B10\n    B9 --> B10\n    B10 --> B11\n    B11 -->|true| B13\n    B11 -->|false| B12\n    B12 -->|jump| B14\n    B13 -->|jump| B11\n    B14 -->|true| B17\n    B14 -->|false| B15\n    B15 -->|true| B18\n    B15 -->|false| B16\n    B16 -->|jump| B19\n    B17 -->|jump| B20\n    B18 -->|jump| B20\n    B19 --> B20",
+        "dot": "digraph CFG_shuru {\n    node [shape=box, fontname=\"Courier\"];\n    B0 [label=\"B0:\\nfunc begin shuru\\nscore = 85\\nif score >= 90 goto L0\"];\n    B1 [label=\"B1:\\ngoto L1\"];\n    B2 [label=\"B2:\\nL0:\\nprint 'Grade A'\\ngoto L6\"];\n    B3 [label=\"B3:\\nL1:\\nif score >= 80 goto L2\"];\n    B4 [label=\"B4:\\ngoto L3\"];\n    B5 [label=\"B5:\\nL2:\\nprint 'Grade B'\\ngoto L6\"];\n    B6 [label=\"B6:\\nL3:\\nif score >= 70 goto L4\"];\n    B7 [label=\"B7:\\ngoto L5\"];\n    B8 [label=\"B8:\\nL4:\\nprint 'Grade C'\\ngoto L6\"];\n    B9 [label=\"B9:\\nL5:\\nprint 'Grade F'\"];\n    B10 [label=\"B10:\\nL6:\\ncount = 3\"];\n    B11 [label=\"B11:\\nL7:\\nif count > 0 goto L8\"];\n    B12 [label=\"B12:\\ngoto L9\"];\n    B13 [label=\"B13:\\nL8:\\nprint 'Countdown: '\\nprint count\\nt0 = count - 1\\ncount = t0\\ngoto L7\"];\n    B14 [label=\"B14:\\nL9:\\nkey = 2\\nif key == 1 goto L11\"];\n    B15 [label=\"B15:\\nif key == 2 goto L12\"];\n    B16 [label=\"B16:\\ngoto L13\"];\n    B17 [label=\"B17:\\nL11:\\nprint 'First'\\ngoto L10\"];\n    B18 [label=\"B18:\\nL12:\\nprint 'Second'\\ngoto L10\"];\n    B19 [label=\"B19:\\nL13:\\nprint 'Default'\"];\n    B20 [label=\"B20:\\nL10:\\nreturn\"];\n    B21 [label=\"B21:\\nfunc end shuru\"];\n    B0 -> B2 [label=\"true\"];\n    B0 -> B1 [label=\"false\"];\n    B1 -> B3 [label=\"jump\"];\n    B2 -> B10 [label=\"jump\"];\n    B3 -> B5 [label=\"true\"];\n    B3 -> B4 [label=\"false\"];\n    B4 -> B6 [label=\"jump\"];\n    B5 -> B10 [label=\"jump\"];\n    B6 -> B8 [label=\"true\"];\n    B6 -> B7 [label=\"false\"];\n    B7 -> B9 [label=\"jump\"];\n    B8 -> B10 [label=\"jump\"];\n    B9 -> B10;\n    B10 -> B11;\n    B11 -> B13 [label=\"true\"];\n    B11 -> B12 [label=\"false\"];\n    B12 -> B14 [label=\"jump\"];\n    B13 -> B11 [label=\"jump\"];\n    B14 -> B17 [label=\"true\"];\n    B14 -> B15 [label=\"false\"];\n    B15 -> B18 [label=\"true\"];\n    B15 -> B16 [label=\"false\"];\n    B16 -> B19 [label=\"jump\"];\n    B17 -> B20 [label=\"jump\"];\n    B18 -> B20 [label=\"jump\"];\n    B19 -> B20;\n}",
+        "blocks": [
+          {
+            "id": 0,
+            "name": "B0",
+            "instructions": [
+              "func begin shuru",
+              "score = 85",
+              "if score >= 90 goto L0"
+            ],
+            "successors": [
+              2,
+              1
+            ],
+            "predecessors": [],
+            "dominators": [
+              0
+            ],
+            "idom": null
+          },
+          {
+            "id": 1,
+            "name": "B1",
+            "instructions": [
+              "goto L1"
+            ],
+            "successors": [
+              3
+            ],
+            "predecessors": [
+              0
+            ],
+            "dominators": [
+              0,
+              1
+            ],
+            "idom": 0
+          },
+          {
+            "id": 2,
+            "name": "B2",
+            "instructions": [
+              "L0:",
+              "print 'Grade A'",
+              "goto L6"
+            ],
+            "successors": [
+              10
+            ],
+            "predecessors": [
+              0
+            ],
+            "dominators": [
+              0,
+              2
+            ],
+            "idom": 0
+          },
+          {
+            "id": 3,
+            "name": "B3",
+            "instructions": [
+              "L1:",
+              "if score >= 80 goto L2"
+            ],
+            "successors": [
+              5,
+              4
+            ],
+            "predecessors": [
+              1
+            ],
+            "dominators": [
+              0,
+              1,
+              3
+            ],
+            "idom": 1
+          },
+          {
+            "id": 4,
+            "name": "B4",
+            "instructions": [
+              "goto L3"
+            ],
+            "successors": [
+              6
+            ],
+            "predecessors": [
+              3
+            ],
+            "dominators": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "idom": 3
+          },
+          {
+            "id": 5,
+            "name": "B5",
+            "instructions": [
+              "L2:",
+              "print 'Grade B'",
+              "goto L6"
+            ],
+            "successors": [
+              10
+            ],
+            "predecessors": [
+              3
+            ],
+            "dominators": [
+              0,
+              1,
+              3,
+              5
+            ],
+            "idom": 3
+          },
+          {
+            "id": 6,
+            "name": "B6",
+            "instructions": [
+              "L3:",
+              "if score >= 70 goto L4"
+            ],
+            "successors": [
+              8,
+              7
+            ],
+            "predecessors": [
+              4
+            ],
+            "dominators": [
+              0,
+              1,
+              3,
+              4,
+              6
+            ],
+            "idom": 4
+          },
+          {
+            "id": 7,
+            "name": "B7",
+            "instructions": [
+              "goto L5"
+            ],
+            "successors": [
+              9
+            ],
+            "predecessors": [
+              6
+            ],
+            "dominators": [
+              0,
+              1,
+              3,
+              4,
+              6,
+              7
+            ],
+            "idom": 6
+          },
+          {
+            "id": 8,
+            "name": "B8",
+            "instructions": [
+              "L4:",
+              "print 'Grade C'",
+              "goto L6"
+            ],
+            "successors": [
+              10
+            ],
+            "predecessors": [
+              6
+            ],
+            "dominators": [
+              0,
+              1,
+              3,
+              4,
+              6,
+              8
+            ],
+            "idom": 6
+          },
+          {
+            "id": 9,
+            "name": "B9",
+            "instructions": [
+              "L5:",
+              "print 'Grade F'"
+            ],
+            "successors": [
+              10
+            ],
+            "predecessors": [
+              7
+            ],
+            "dominators": [
+              0,
+              1,
+              3,
+              4,
+              6,
+              7,
+              9
+            ],
+            "idom": 7
+          },
+          {
+            "id": 10,
+            "name": "B10",
+            "instructions": [
+              "L6:",
+              "count = 3"
+            ],
+            "successors": [
+              11
+            ],
+            "predecessors": [
+              2,
+              5,
+              8,
+              9
+            ],
+            "dominators": [
+              0,
+              10
+            ],
+            "idom": 0
+          },
+          {
+            "id": 11,
+            "name": "B11",
+            "instructions": [
+              "L7:",
+              "if count > 0 goto L8"
+            ],
+            "successors": [
+              13,
+              12
+            ],
+            "predecessors": [
+              10,
+              13
+            ],
+            "dominators": [
+              0,
+              10,
+              11
+            ],
+            "idom": 10
+          },
+          {
+            "id": 12,
+            "name": "B12",
+            "instructions": [
+              "goto L9"
+            ],
+            "successors": [
+              14
+            ],
+            "predecessors": [
+              11
+            ],
+            "dominators": [
+              0,
+              10,
+              11,
+              12
+            ],
+            "idom": 11
+          },
+          {
+            "id": 13,
+            "name": "B13",
+            "instructions": [
+              "L8:",
+              "print 'Countdown: '",
+              "print count",
+              "t0 = count - 1",
+              "count = t0",
+              "goto L7"
+            ],
+            "successors": [
+              11
+            ],
+            "predecessors": [
+              11
+            ],
+            "dominators": [
+              0,
+              10,
+              11,
+              13
+            ],
+            "idom": 11
+          },
+          {
+            "id": 14,
+            "name": "B14",
+            "instructions": [
+              "L9:",
+              "key = 2",
+              "if key == 1 goto L11"
+            ],
+            "successors": [
+              17,
+              15
+            ],
+            "predecessors": [
+              12
+            ],
+            "dominators": [
+              0,
+              10,
+              11,
+              12,
+              14
+            ],
+            "idom": 12
+          },
+          {
+            "id": 15,
+            "name": "B15",
+            "instructions": [
+              "if key == 2 goto L12"
+            ],
+            "successors": [
+              18,
+              16
+            ],
+            "predecessors": [
+              14
+            ],
+            "dominators": [
+              0,
+              10,
+              11,
+              12,
+              14,
+              15
+            ],
+            "idom": 14
+          },
+          {
+            "id": 16,
+            "name": "B16",
+            "instructions": [
+              "goto L13"
+            ],
+            "successors": [
+              19
+            ],
+            "predecessors": [
+              15
+            ],
+            "dominators": [
+              0,
+              10,
+              11,
+              12,
+              14,
+              15,
+              16
+            ],
+            "idom": 15
+          },
+          {
+            "id": 17,
+            "name": "B17",
+            "instructions": [
+              "L11:",
+              "print 'First'",
+              "goto L10"
+            ],
+            "successors": [
+              20
+            ],
+            "predecessors": [
+              14
+            ],
+            "dominators": [
+              0,
+              10,
+              11,
+              12,
+              14,
+              17
+            ],
+            "idom": 14
+          },
+          {
+            "id": 18,
+            "name": "B18",
+            "instructions": [
+              "L12:",
+              "print 'Second'",
+              "goto L10"
+            ],
+            "successors": [
+              20
+            ],
+            "predecessors": [
+              15
+            ],
+            "dominators": [
+              0,
+              10,
+              11,
+              12,
+              14,
+              15,
+              18
+            ],
+            "idom": 15
+          },
+          {
+            "id": 19,
+            "name": "B19",
+            "instructions": [
+              "L13:",
+              "print 'Default'"
+            ],
+            "successors": [
+              20
+            ],
+            "predecessors": [
+              16
+            ],
+            "dominators": [
+              0,
+              10,
+              11,
+              12,
+              14,
+              15,
+              16,
+              19
+            ],
+            "idom": 16
+          },
+          {
+            "id": 20,
+            "name": "B20",
+            "instructions": [
+              "L10:",
+              "return"
+            ],
+            "successors": [],
+            "predecessors": [
+              17,
+              18,
+              19
+            ],
+            "dominators": [
+              0,
+              10,
+              11,
+              12,
+              14,
+              20
+            ],
+            "idom": 14
+          },
+          {
+            "id": 21,
+            "name": "B21",
+            "instructions": [
+              "func end shuru"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              21
+            ],
+            "idom": null
+          }
+        ],
+        "loops": [
+          {
+            "header": 11,
+            "tail": 13,
+            "blocks": [
+              11,
+              13
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "optimizations": {
+    "initial_count": 48,
+    "final_count": 14,
+    "instructions_removed": 34,
+    "reduction_percentage": 70.83,
+    "iterations": 5,
+    "summary_table": "\n=== Optimization Pipeline Summary ===\nInitial Instructions: 48\nFinal Instructions:   14\nTotal Reduction:      34 (70.8%)\nIterations to Convergence: 5\n+-----------+------------------------------+--------+-------+---------+\n| Iteration | Pass Name                    | Before | After | Removed |\n+-----------+------------------------------+--------+-------+---------+\n| 1         | Constant Propagation         | 48     | 48    | 0       |\n| 1         | Constant Folding             | 48     | 46    | 2       |\n| 1         | Peephole Optimization        | 46     | 43    | 3       |\n| 1         | Unreachable Code Elimination | 43     | 34    | 9       |\n| 2         | Constant Propagation         | 34     | 34    | 0       |\n| 2         | Constant Folding             | 34     | 34    | 0       |\n| 2         | Dead Code Elimination        | 34     | 33    | 1       |\n| 2         | Peephole Optimization        | 33     | 32    | 1       |\n| 2         | Unreachable Code Elimination | 32     | 26    | 6       |\n| 3         | Constant Propagation         | 26     | 26    | 0       |\n| 3         | Constant Folding             | 26     | 25    | 1       |\n| 3         | Dead Code Elimination        | 25     | 24    | 1       |\n| 3         | Peephole Optimization        | 24     | 23    | 1       |\n| 3         | Unreachable Code Elimination | 23     | 16    | 7       |\n| 4         | Peephole Optimization        | 16     | 15    | 1       |\n| 4         | Unreachable Code Elimination | 15     | 14    | 1       |\n+-----------+------------------------------+--------+-------+---------+",
+    "diffs_text": "\n=======================================================\n          OPTIMIZATION PASS-BY-PASS DIFFS             \n=======================================================\n\n[Iteration 1] Constant Propagation\nInstructions: 48 -> 48 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     score = 85\n-(002)     if score >= 90 goto L0\n+(002)     if 85 >= 90 goto L0\n (003)     goto L1\n (004) L0:\n (005)     print 'Grade A'\n@@ -32,7 +32,7 @@\n (031)     goto L7\n (032) L9:\n (033)     key = 2\n-(034)     if key == 1 goto L11\n+(034)     if 2 == 1 goto L11\n (035)     if key == 2 goto L12\n (036)     goto L13\n (037) L11:\n\n[Iteration 1] Constant Folding\nInstructions: 48 -> 46 (Delta: +2)\n-------------------------------------------------------\n--- before_constant_folding\n+++ after_constant_folding\n@@ -1,48 +1,46 @@\n (000) func begin shuru\n (001)     score = 85\n-(002)     if 85 >= 90 goto L0\n-(003)     goto L1\n-(004) L0:\n-(005)     print 'Grade A'\n-(006)     goto L6\n-(007) L1:\n-(008)     if score >= 80 goto L2\n-(009)     goto L3\n-(010) L2:\n-(011)     print 'Grade B'\n-(012)     goto L6\n-(013) L3:\n-(014)     if score >= 70 goto L4\n-(015)     goto L5\n-(016) L4:\n-(017)     print 'Grade C'\n-(018)     goto L6\n-(019) L5:\n-(020)     print 'Grade F'\n-(021) L6:\n-(022)     count = 3\n-(023) L7:\n-(024)     if count > 0 goto L8\n-(025)     goto L9\n-(026) L8:\n-(027)     print 'Countdown: '\n-(028)     print count\n-(029)     t0 = count - 1\n-(030)     count = t0\n-(031)     goto L7\n-(032) L9:\n-(033)     key = 2\n-(034)     if 2 == 1 goto L11\n-(035)     if key == 2 goto L12\n-(036)     goto L13\n-(037) L11:\n-(038)     print 'First'\n-(039)     goto L10\n-(040) L12:\n-(041)     print 'Second'\n-(042)     goto L10\n-(043) L13:\n-(044)     print 'Default'\n-(045) L10:\n-(046)     return\n-(047) func end shuru+(002)     goto L1\n+(003) L0:\n+(004)     print 'Grade A'\n+(005)     goto L6\n+(006) L1:\n+(007)     if score >= 80 goto L2\n+(008)     goto L3\n+(009) L2:\n+(010)     print 'Grade B'\n+(011)     goto L6\n+(012) L3:\n+(013)     if score >= 70 goto L4\n+(014)     goto L5\n+(015) L4:\n+(016)     print 'Grade C'\n+(017)     goto L6\n+(018) L5:\n+(019)     print 'Grade F'\n+(020) L6:\n+(021)     count = 3\n+(022) L7:\n+(023)     if count > 0 goto L8\n+(024)     goto L9\n+(025) L8:\n+(026)     print 'Countdown: '\n+(027)     print count\n+(028)     t0 = count - 1\n+(029)     count = t0\n+(030)     goto L7\n+(031) L9:\n+(032)     key = 2\n+(033)     if key == 2 goto L12\n+(034)     goto L13\n+(035) L11:\n+(036)     print 'First'\n+(037)     goto L10\n+(038) L12:\n+(039)     print 'Second'\n+(040)     goto L10\n+(041) L13:\n+(042)     print 'Default'\n+(043) L10:\n+(044)     return\n+(045) func end shuru\n\n[Iteration 1] Peephole Optimization\nInstructions: 46 -> 43 (Delta: +3)\n-------------------------------------------------------\n--- before_peephole_optimization\n+++ after_peephole_optimization\n@@ -5,42 +5,39 @@\n (004)     print 'Grade A'\n (005)     goto L6\n (006) L1:\n-(007)     if score >= 80 goto L2\n-(008)     goto L3\n-(009) L2:\n-(010)     print 'Grade B'\n-(011)     goto L6\n-(012) L3:\n-(013)     if score >= 70 goto L4\n-(014)     goto L5\n-(015) L4:\n-(016)     print 'Grade C'\n-(017)     goto L6\n-(018) L5:\n-(019)     print 'Grade F'\n-(020) L6:\n-(021)     count = 3\n-(022) L7:\n-(023)     if count > 0 goto L8\n-(024)     goto L9\n-(025) L8:\n-(026)     print 'Countdown: '\n-(027)     print count\n-(028)     t0 = count - 1\n-(029)     count = t0\n-(030)     goto L7\n-(031) L9:\n-(032)     key = 2\n-(033)     if key == 2 goto L12\n-(034)     goto L13\n-(035) L11:\n-(036)     print 'First'\n+(007)     if score < 80 goto L3\n+(008) L2:\n+(009)     print 'Grade B'\n+(010)     goto L6\n+(011) L3:\n+(012)     if score < 70 goto L5\n+(013) L4:\n+(014)     print 'Grade C'\n+(015)     goto L6\n+(016) L5:\n+(017)     print 'Grade F'\n+(018) L6:\n+(019)     count = 3\n+(020) L7:\n+(021)     if count <= 0 goto L9\n+(022) L8:\n+(023)     print 'Countdown: '\n+(024)     print count\n+(025)     t0 = count - 1\n+(026)     count = t0\n+(027)     goto L7\n+(028) L9:\n+(029)     key = 2\n+(030)     if key == 2 goto L12\n+(031)     goto L13\n+(032) L11:\n+(033)     print 'First'\n+(034)     goto L10\n+(035) L12:\n+(036)     print 'Second'\n (037)     goto L10\n-(038) L12:\n-(039)     print 'Second'\n-(040)     goto L10\n-(041) L13:\n-(042)     print 'Default'\n-(043) L10:\n-(044)     return\n-(045) func end shuru+(038) L13:\n+(039)     print 'Default'\n+(040) L10:\n+(041)     return\n+(042) func end shuru\n\n[Iteration 1] Unreachable Code Elimination\nInstructions: 43 -> 34 (Delta: +9)\n-------------------------------------------------------\n--- before_unreachable_code_elimination\n+++ after_unreachable_code_elimination\n@@ -1,43 +1,34 @@\n (000) func begin shuru\n (001)     score = 85\n (002)     goto L1\n-(003) L0:\n-(004)     print 'Grade A'\n-(005)     goto L6\n-(006) L1:\n-(007)     if score < 80 goto L3\n-(008) L2:\n-(009)     print 'Grade B'\n+(003) L1:\n+(004)     if score < 80 goto L3\n+(005)     print 'Grade B'\n+(006)     goto L6\n+(007) L3:\n+(008)     if score < 70 goto L5\n+(009)     print 'Grade C'\n (010)     goto L6\n-(011) L3:\n-(012)     if score < 70 goto L5\n-(013) L4:\n-(014)     print 'Grade C'\n-(015)     goto L6\n-(016) L5:\n-(017)     print 'Grade F'\n-(018) L6:\n-(019)     count = 3\n-(020) L7:\n-(021)     if count <= 0 goto L9\n-(022) L8:\n-(023)     print 'Countdown: '\n-(024)     print count\n-(025)     t0 = count - 1\n-(026)     count = t0\n-(027)     goto L7\n-(028) L9:\n-(029)     key = 2\n-(030)     if key == 2 goto L12\n-(031)     goto L13\n-(032) L11:\n-(033)     print 'First'\n-(034)     goto L10\n-(035) L12:\n-(036)     print 'Second'\n-(037)     goto L10\n-(038) L13:\n-(039)     print 'Default'\n-(040) L10:\n-(041)     return\n-(042) func end shuru+(011) L5:\n+(012)     print 'Grade F'\n+(013) L6:\n+(014)     count = 3\n+(015) L7:\n+(016)     if count <= 0 goto L9\n+(017)     print 'Countdown: '\n+(018)     print count\n+(019)     t0 = count - 1\n+(020)     count = t0\n+(021)     goto L7\n+(022) L9:\n+(023)     key = 2\n+(024)     if key == 2 goto L12\n+(025)     goto L13\n+(026) L12:\n+(027)     print 'Second'\n+(028)     goto L10\n+(029) L13:\n+(030)     print 'Default'\n+(031) L10:\n+(032)     return\n+(033) func end shuru\n\n[Iteration 2] Constant Propagation\nInstructions: 34 -> 34 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_propagation\n+++ after_constant_propagation\n@@ -22,7 +22,7 @@\n (021)     goto L7\n (022) L9:\n (023)     key = 2\n-(024)     if key == 2 goto L12\n+(024)     if 2 == 2 goto L12\n (025)     goto L13\n (026) L12:\n (027)     print 'Second'\n\n[Iteration 2] Constant Folding\nInstructions: 34 -> 34 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_folding\n+++ after_constant_folding\n@@ -22,7 +22,7 @@\n (021)     goto L7\n (022) L9:\n (023)     key = 2\n-(024)     if 2 == 2 goto L12\n+(024)     goto L12\n (025)     goto L13\n (026) L12:\n (027)     print 'Second'\n\n[Iteration 2] Dead Code Elimination\nInstructions: 34 -> 33 (Delta: +1)\n-------------------------------------------------------\n--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -21,14 +21,13 @@\n (020)     count = t0\n (021)     goto L7\n (022) L9:\n-(023)     key = 2\n-(024)     goto L12\n-(025)     goto L13\n-(026) L12:\n-(027)     print 'Second'\n-(028)     goto L10\n-(029) L13:\n-(030)     print 'Default'\n-(031) L10:\n-(032)     return\n-(033) func end shuru+(023)     goto L12\n+(024)     goto L13\n+(025) L12:\n+(026)     print 'Second'\n+(027)     goto L10\n+(028) L13:\n+(029)     print 'Default'\n+(030) L10:\n+(031)     return\n+(032) func end shuru\n\n[Iteration 2] Peephole Optimization\nInstructions: 33 -> 32 (Delta: +1)\n-------------------------------------------------------\n--- before_peephole_optimization\n+++ after_peephole_optimization\n@@ -1,33 +1,32 @@\n (000) func begin shuru\n (001)     score = 85\n-(002)     goto L1\n-(003) L1:\n-(004)     if score < 80 goto L3\n-(005)     print 'Grade B'\n-(006)     goto L6\n-(007) L3:\n-(008)     if score < 70 goto L5\n-(009)     print 'Grade C'\n-(010)     goto L6\n-(011) L5:\n-(012)     print 'Grade F'\n-(013) L6:\n-(014)     count = 3\n-(015) L7:\n-(016)     if count <= 0 goto L9\n-(017)     print 'Countdown: '\n-(018)     print count\n-(019)     t0 = count - 1\n-(020)     count = t0\n-(021)     goto L7\n-(022) L9:\n-(023)     goto L12\n-(024)     goto L13\n-(025) L12:\n-(026)     print 'Second'\n-(027)     goto L10\n-(028) L13:\n-(029)     print 'Default'\n-(030) L10:\n-(031)     return\n-(032) func end shuru+(002) L1:\n+(003)     if score < 80 goto L3\n+(004)     print 'Grade B'\n+(005)     goto L6\n+(006) L3:\n+(007)     if score < 70 goto L5\n+(008)     print 'Grade C'\n+(009)     goto L6\n+(010) L5:\n+(011)     print 'Grade F'\n+(012) L6:\n+(013)     count = 3\n+(014) L7:\n+(015)     if count <= 0 goto L9\n+(016)     print 'Countdown: '\n+(017)     print count\n+(018)     t0 = count - 1\n+(019)     count = t0\n+(020)     goto L7\n+(021) L9:\n+(022)     goto L12\n+(023)     goto L13\n+(024) L12:\n+(025)     print 'Second'\n+(026)     goto L10\n+(027) L13:\n+(028)     print 'Default'\n+(029) L10:\n+(030)     return\n+(031) func end shuru\n\n[Iteration 2] Unreachable Code Elimination\nInstructions: 32 -> 26 (Delta: +6)\n-------------------------------------------------------\n--- before_unreachable_code_elimination\n+++ after_unreachable_code_elimination\n@@ -1,32 +1,26 @@\n (000) func begin shuru\n (001)     score = 85\n-(002) L1:\n-(003)     if score < 80 goto L3\n-(004)     print 'Grade B'\n-(005)     goto L6\n-(006) L3:\n-(007)     if score < 70 goto L5\n-(008)     print 'Grade C'\n-(009)     goto L6\n-(010) L5:\n-(011)     print 'Grade F'\n-(012) L6:\n-(013)     count = 3\n-(014) L7:\n-(015)     if count <= 0 goto L9\n-(016)     print 'Countdown: '\n-(017)     print count\n-(018)     t0 = count - 1\n-(019)     count = t0\n-(020)     goto L7\n-(021) L9:\n-(022)     goto L12\n-(023)     goto L13\n-(024) L12:\n-(025)     print 'Second'\n-(026)     goto L10\n-(027) L13:\n-(028)     print 'Default'\n-(029) L10:\n-(030)     return\n-(031) func end shuru+(002)     if score < 80 goto L3\n+(003)     print 'Grade B'\n+(004)     goto L6\n+(005) L3:\n+(006)     if score < 70 goto L5\n+(007)     print 'Grade C'\n+(008)     goto L6\n+(009) L5:\n+(010)     print 'Grade F'\n+(011) L6:\n+(012)     count = 3\n+(013) L7:\n+(014)     if count <= 0 goto L9\n+(015)     print 'Countdown: '\n+(016)     print count\n+(017)     t0 = count - 1\n+(018)     count = t0\n+(019)     goto L7\n+(020) L9:\n+(021)     print 'Second'\n+(022)     goto L10\n+(023) L10:\n+(024)     return\n+(025) func end shuru\n\n[Iteration 3] Constant Propagation\nInstructions: 26 -> 26 (Delta: +0)\n-------------------------------------------------------\n--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     score = 85\n-(002)     if score < 80 goto L3\n+(002)     if 85 < 80 goto L3\n (003)     print 'Grade B'\n (004)     goto L6\n (005) L3:\n\n[Iteration 3] Constant Folding\nInstructions: 26 -> 25 (Delta: +1)\n-------------------------------------------------------\n--- before_constant_folding\n+++ after_constant_folding\n@@ -1,26 +1,25 @@\n (000) func begin shuru\n (001)     score = 85\n-(002)     if 85 < 80 goto L3\n-(003)     print 'Grade B'\n-(004)     goto L6\n-(005) L3:\n-(006)     if score < 70 goto L5\n-(007)     print 'Grade C'\n-(008)     goto L6\n-(009) L5:\n-(010)     print 'Grade F'\n-(011) L6:\n-(012)     count = 3\n-(013) L7:\n-(014)     if count <= 0 goto L9\n-(015)     print 'Countdown: '\n-(016)     print count\n-(017)     t0 = count - 1\n-(018)     count = t0\n-(019)     goto L7\n-(020) L9:\n-(021)     print 'Second'\n-(022)     goto L10\n-(023) L10:\n-(024)     return\n-(025) func end shuru+(002)     print 'Grade B'\n+(003)     goto L6\n+(004) L3:\n+(005)     if score < 70 goto L5\n+(006)     print 'Grade C'\n+(007)     goto L6\n+(008) L5:\n+(009)     print 'Grade F'\n+(010) L6:\n+(011)     count = 3\n+(012) L7:\n+(013)     if count <= 0 goto L9\n+(014)     print 'Countdown: '\n+(015)     print count\n+(016)     t0 = count - 1\n+(017)     count = t0\n+(018)     goto L7\n+(019) L9:\n+(020)     print 'Second'\n+(021)     goto L10\n+(022) L10:\n+(023)     return\n+(024) func end shuru\n\n[Iteration 3] Dead Code Elimination\nInstructions: 25 -> 24 (Delta: +1)\n-------------------------------------------------------\n--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -1,25 +1,24 @@\n (000) func begin shuru\n-(001)     score = 85\n-(002)     print 'Grade B'\n-(003)     goto L6\n-(004) L3:\n-(005)     if score < 70 goto L5\n-(006)     print 'Grade C'\n-(007)     goto L6\n-(008) L5:\n-(009)     print 'Grade F'\n-(010) L6:\n-(011)     count = 3\n-(012) L7:\n-(013)     if count <= 0 goto L9\n-(014)     print 'Countdown: '\n-(015)     print count\n-(016)     t0 = count - 1\n-(017)     count = t0\n-(018)     goto L7\n-(019) L9:\n-(020)     print 'Second'\n-(021)     goto L10\n-(022) L10:\n-(023)     return\n-(024) func end shuru+(001)     print 'Grade B'\n+(002)     goto L6\n+(003) L3:\n+(004)     if score < 70 goto L5\n+(005)     print 'Grade C'\n+(006)     goto L6\n+(007) L5:\n+(008)     print 'Grade F'\n+(009) L6:\n+(010)     count = 3\n+(011) L7:\n+(012)     if count <= 0 goto L9\n+(013)     print 'Countdown: '\n+(014)     print count\n+(015)     t0 = count - 1\n+(016)     count = t0\n+(017)     goto L7\n+(018) L9:\n+(019)     print 'Second'\n+(020)     goto L10\n+(021) L10:\n+(022)     return\n+(023) func end shuru\n\n[Iteration 3] Peephole Optimization\nInstructions: 24 -> 23 (Delta: +1)\n-------------------------------------------------------\n--- before_peephole_optimization\n+++ after_peephole_optimization\n@@ -18,7 +18,6 @@\n (017)     goto L7\n (018) L9:\n (019)     print 'Second'\n-(020)     goto L10\n-(021) L10:\n-(022)     return\n-(023) func end shuru+(020) L10:\n+(021)     return\n+(022) func end shuru\n\n[Iteration 3] Unreachable Code Elimination\nInstructions: 23 -> 16 (Delta: +7)\n-------------------------------------------------------\n--- before_unreachable_code_elimination\n+++ after_unreachable_code_elimination\n@@ -1,23 +1,16 @@\n (000) func begin shuru\n (001)     print 'Grade B'\n (002)     goto L6\n-(003) L3:\n-(004)     if score < 70 goto L5\n-(005)     print 'Grade C'\n-(006)     goto L6\n-(007) L5:\n-(008)     print 'Grade F'\n-(009) L6:\n-(010)     count = 3\n-(011) L7:\n-(012)     if count <= 0 goto L9\n-(013)     print 'Countdown: '\n-(014)     print count\n-(015)     t0 = count - 1\n-(016)     count = t0\n-(017)     goto L7\n-(018) L9:\n-(019)     print 'Second'\n-(020) L10:\n-(021)     return\n-(022) func end shuru+(003) L6:\n+(004)     count = 3\n+(005) L7:\n+(006)     if count <= 0 goto L9\n+(007)     print 'Countdown: '\n+(008)     print count\n+(009)     t0 = count - 1\n+(010)     count = t0\n+(011)     goto L7\n+(012) L9:\n+(013)     print 'Second'\n+(014)     return\n+(015) func end shuru\n\n[Iteration 4] Peephole Optimization\nInstructions: 16 -> 15 (Delta: +1)\n-------------------------------------------------------\n--- before_peephole_optimization\n+++ after_peephole_optimization\n@@ -1,16 +1,15 @@\n (000) func begin shuru\n (001)     print 'Grade B'\n-(002)     goto L6\n-(003) L6:\n-(004)     count = 3\n-(005) L7:\n-(006)     if count <= 0 goto L9\n-(007)     print 'Countdown: '\n-(008)     print count\n-(009)     t0 = count - 1\n-(010)     count = t0\n-(011)     goto L7\n-(012) L9:\n-(013)     print 'Second'\n-(014)     return\n-(015) func end shuru+(002) L6:\n+(003)     count = 3\n+(004) L7:\n+(005)     if count <= 0 goto L9\n+(006)     print 'Countdown: '\n+(007)     print count\n+(008)     t0 = count - 1\n+(009)     count = t0\n+(010)     goto L7\n+(011) L9:\n+(012)     print 'Second'\n+(013)     return\n+(014) func end shuru\n\n[Iteration 4] Unreachable Code Elimination\nInstructions: 15 -> 14 (Delta: +1)\n-------------------------------------------------------\n--- before_unreachable_code_elimination\n+++ after_unreachable_code_elimination\n@@ -1,15 +1,14 @@\n (000) func begin shuru\n (001)     print 'Grade B'\n-(002) L6:\n-(003)     count = 3\n-(004) L7:\n-(005)     if count <= 0 goto L9\n-(006)     print 'Countdown: '\n-(007)     print count\n-(008)     t0 = count - 1\n-(009)     count = t0\n-(010)     goto L7\n-(011) L9:\n-(012)     print 'Second'\n-(013)     return\n-(014) func end shuru+(002)     count = 3\n+(003) L7:\n+(004)     if count <= 0 goto L9\n+(005)     print 'Countdown: '\n+(006)     print count\n+(007)     t0 = count - 1\n+(008)     count = t0\n+(009)     goto L7\n+(010) L9:\n+(011)     print 'Second'\n+(012)     return\n+(013) func end shuru",
+    "reports": [
+      {
+        "pass_name": "Constant Propagation",
+        "iteration": 1,
+        "before_count": 48,
+        "after_count": 48,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     score = 85\n-(002)     if score >= 90 goto L0\n+(002)     if 85 >= 90 goto L0\n (003)     goto L1\n (004) L0:\n (005)     print 'Grade A'\n@@ -32,7 +32,7 @@\n (031)     goto L7\n (032) L9:\n (033)     key = 2\n-(034)     if key == 1 goto L11\n+(034)     if 2 == 1 goto L11\n (035)     if key == 2 goto L12\n (036)     goto L13\n (037) L11:"
+      },
+      {
+        "pass_name": "Constant Folding",
+        "iteration": 1,
+        "before_count": 48,
+        "after_count": 46,
+        "instructions_removed": 2,
+        "diff": "--- before_constant_folding\n+++ after_constant_folding\n@@ -1,48 +1,46 @@\n (000) func begin shuru\n (001)     score = 85\n-(002)     if 85 >= 90 goto L0\n-(003)     goto L1\n-(004) L0:\n-(005)     print 'Grade A'\n-(006)     goto L6\n-(007) L1:\n-(008)     if score >= 80 goto L2\n-(009)     goto L3\n-(010) L2:\n-(011)     print 'Grade B'\n-(012)     goto L6\n-(013) L3:\n-(014)     if score >= 70 goto L4\n-(015)     goto L5\n-(016) L4:\n-(017)     print 'Grade C'\n-(018)     goto L6\n-(019) L5:\n-(020)     print 'Grade F'\n-(021) L6:\n-(022)     count = 3\n-(023) L7:\n-(024)     if count > 0 goto L8\n-(025)     goto L9\n-(026) L8:\n-(027)     print 'Countdown: '\n-(028)     print count\n-(029)     t0 = count - 1\n-(030)     count = t0\n-(031)     goto L7\n-(032) L9:\n-(033)     key = 2\n-(034)     if 2 == 1 goto L11\n-(035)     if key == 2 goto L12\n-(036)     goto L13\n-(037) L11:\n-(038)     print 'First'\n-(039)     goto L10\n-(040) L12:\n-(041)     print 'Second'\n-(042)     goto L10\n-(043) L13:\n-(044)     print 'Default'\n-(045) L10:\n-(046)     return\n-(047) func end shuru+(002)     goto L1\n+(003) L0:\n+(004)     print 'Grade A'\n+(005)     goto L6\n+(006) L1:\n+(007)     if score >= 80 goto L2\n+(008)     goto L3\n+(009) L2:\n+(010)     print 'Grade B'\n+(011)     goto L6\n+(012) L3:\n+(013)     if score >= 70 goto L4\n+(014)     goto L5\n+(015) L4:\n+(016)     print 'Grade C'\n+(017)     goto L6\n+(018) L5:\n+(019)     print 'Grade F'\n+(020) L6:\n+(021)     count = 3\n+(022) L7:\n+(023)     if count > 0 goto L8\n+(024)     goto L9\n+(025) L8:\n+(026)     print 'Countdown: '\n+(027)     print count\n+(028)     t0 = count - 1\n+(029)     count = t0\n+(030)     goto L7\n+(031) L9:\n+(032)     key = 2\n+(033)     if key == 2 goto L12\n+(034)     goto L13\n+(035) L11:\n+(036)     print 'First'\n+(037)     goto L10\n+(038) L12:\n+(039)     print 'Second'\n+(040)     goto L10\n+(041) L13:\n+(042)     print 'Default'\n+(043) L10:\n+(044)     return\n+(045) func end shuru"
+      },
+      {
+        "pass_name": "Peephole Optimization",
+        "iteration": 1,
+        "before_count": 46,
+        "after_count": 43,
+        "instructions_removed": 3,
+        "diff": "--- before_peephole_optimization\n+++ after_peephole_optimization\n@@ -5,42 +5,39 @@\n (004)     print 'Grade A'\n (005)     goto L6\n (006) L1:\n-(007)     if score >= 80 goto L2\n-(008)     goto L3\n-(009) L2:\n-(010)     print 'Grade B'\n-(011)     goto L6\n-(012) L3:\n-(013)     if score >= 70 goto L4\n-(014)     goto L5\n-(015) L4:\n-(016)     print 'Grade C'\n-(017)     goto L6\n-(018) L5:\n-(019)     print 'Grade F'\n-(020) L6:\n-(021)     count = 3\n-(022) L7:\n-(023)     if count > 0 goto L8\n-(024)     goto L9\n-(025) L8:\n-(026)     print 'Countdown: '\n-(027)     print count\n-(028)     t0 = count - 1\n-(029)     count = t0\n-(030)     goto L7\n-(031) L9:\n-(032)     key = 2\n-(033)     if key == 2 goto L12\n-(034)     goto L13\n-(035) L11:\n-(036)     print 'First'\n+(007)     if score < 80 goto L3\n+(008) L2:\n+(009)     print 'Grade B'\n+(010)     goto L6\n+(011) L3:\n+(012)     if score < 70 goto L5\n+(013) L4:\n+(014)     print 'Grade C'\n+(015)     goto L6\n+(016) L5:\n+(017)     print 'Grade F'\n+(018) L6:\n+(019)     count = 3\n+(020) L7:\n+(021)     if count <= 0 goto L9\n+(022) L8:\n+(023)     print 'Countdown: '\n+(024)     print count\n+(025)     t0 = count - 1\n+(026)     count = t0\n+(027)     goto L7\n+(028) L9:\n+(029)     key = 2\n+(030)     if key == 2 goto L12\n+(031)     goto L13\n+(032) L11:\n+(033)     print 'First'\n+(034)     goto L10\n+(035) L12:\n+(036)     print 'Second'\n (037)     goto L10\n-(038) L12:\n-(039)     print 'Second'\n-(040)     goto L10\n-(041) L13:\n-(042)     print 'Default'\n-(043) L10:\n-(044)     return\n-(045) func end shuru+(038) L13:\n+(039)     print 'Default'\n+(040) L10:\n+(041)     return\n+(042) func end shuru"
+      },
+      {
+        "pass_name": "Unreachable Code Elimination",
+        "iteration": 1,
+        "before_count": 43,
+        "after_count": 34,
+        "instructions_removed": 9,
+        "diff": "--- before_unreachable_code_elimination\n+++ after_unreachable_code_elimination\n@@ -1,43 +1,34 @@\n (000) func begin shuru\n (001)     score = 85\n (002)     goto L1\n-(003) L0:\n-(004)     print 'Grade A'\n-(005)     goto L6\n-(006) L1:\n-(007)     if score < 80 goto L3\n-(008) L2:\n-(009)     print 'Grade B'\n+(003) L1:\n+(004)     if score < 80 goto L3\n+(005)     print 'Grade B'\n+(006)     goto L6\n+(007) L3:\n+(008)     if score < 70 goto L5\n+(009)     print 'Grade C'\n (010)     goto L6\n-(011) L3:\n-(012)     if score < 70 goto L5\n-(013) L4:\n-(014)     print 'Grade C'\n-(015)     goto L6\n-(016) L5:\n-(017)     print 'Grade F'\n-(018) L6:\n-(019)     count = 3\n-(020) L7:\n-(021)     if count <= 0 goto L9\n-(022) L8:\n-(023)     print 'Countdown: '\n-(024)     print count\n-(025)     t0 = count - 1\n-(026)     count = t0\n-(027)     goto L7\n-(028) L9:\n-(029)     key = 2\n-(030)     if key == 2 goto L12\n-(031)     goto L13\n-(032) L11:\n-(033)     print 'First'\n-(034)     goto L10\n-(035) L12:\n-(036)     print 'Second'\n-(037)     goto L10\n-(038) L13:\n-(039)     print 'Default'\n-(040) L10:\n-(041)     return\n-(042) func end shuru+(011) L5:\n+(012)     print 'Grade F'\n+(013) L6:\n+(014)     count = 3\n+(015) L7:\n+(016)     if count <= 0 goto L9\n+(017)     print 'Countdown: '\n+(018)     print count\n+(019)     t0 = count - 1\n+(020)     count = t0\n+(021)     goto L7\n+(022) L9:\n+(023)     key = 2\n+(024)     if key == 2 goto L12\n+(025)     goto L13\n+(026) L12:\n+(027)     print 'Second'\n+(028)     goto L10\n+(029) L13:\n+(030)     print 'Default'\n+(031) L10:\n+(032)     return\n+(033) func end shuru"
+      },
+      {
+        "pass_name": "Constant Propagation",
+        "iteration": 2,
+        "before_count": 34,
+        "after_count": 34,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_propagation\n+++ after_constant_propagation\n@@ -22,7 +22,7 @@\n (021)     goto L7\n (022) L9:\n (023)     key = 2\n-(024)     if key == 2 goto L12\n+(024)     if 2 == 2 goto L12\n (025)     goto L13\n (026) L12:\n (027)     print 'Second'"
+      },
+      {
+        "pass_name": "Constant Folding",
+        "iteration": 2,
+        "before_count": 34,
+        "after_count": 34,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_folding\n+++ after_constant_folding\n@@ -22,7 +22,7 @@\n (021)     goto L7\n (022) L9:\n (023)     key = 2\n-(024)     if 2 == 2 goto L12\n+(024)     goto L12\n (025)     goto L13\n (026) L12:\n (027)     print 'Second'"
+      },
+      {
+        "pass_name": "Dead Code Elimination",
+        "iteration": 2,
+        "before_count": 34,
+        "after_count": 33,
+        "instructions_removed": 1,
+        "diff": "--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -21,14 +21,13 @@\n (020)     count = t0\n (021)     goto L7\n (022) L9:\n-(023)     key = 2\n-(024)     goto L12\n-(025)     goto L13\n-(026) L12:\n-(027)     print 'Second'\n-(028)     goto L10\n-(029) L13:\n-(030)     print 'Default'\n-(031) L10:\n-(032)     return\n-(033) func end shuru+(023)     goto L12\n+(024)     goto L13\n+(025) L12:\n+(026)     print 'Second'\n+(027)     goto L10\n+(028) L13:\n+(029)     print 'Default'\n+(030) L10:\n+(031)     return\n+(032) func end shuru"
+      },
+      {
+        "pass_name": "Peephole Optimization",
+        "iteration": 2,
+        "before_count": 33,
+        "after_count": 32,
+        "instructions_removed": 1,
+        "diff": "--- before_peephole_optimization\n+++ after_peephole_optimization\n@@ -1,33 +1,32 @@\n (000) func begin shuru\n (001)     score = 85\n-(002)     goto L1\n-(003) L1:\n-(004)     if score < 80 goto L3\n-(005)     print 'Grade B'\n-(006)     goto L6\n-(007) L3:\n-(008)     if score < 70 goto L5\n-(009)     print 'Grade C'\n-(010)     goto L6\n-(011) L5:\n-(012)     print 'Grade F'\n-(013) L6:\n-(014)     count = 3\n-(015) L7:\n-(016)     if count <= 0 goto L9\n-(017)     print 'Countdown: '\n-(018)     print count\n-(019)     t0 = count - 1\n-(020)     count = t0\n-(021)     goto L7\n-(022) L9:\n-(023)     goto L12\n-(024)     goto L13\n-(025) L12:\n-(026)     print 'Second'\n-(027)     goto L10\n-(028) L13:\n-(029)     print 'Default'\n-(030) L10:\n-(031)     return\n-(032) func end shuru+(002) L1:\n+(003)     if score < 80 goto L3\n+(004)     print 'Grade B'\n+(005)     goto L6\n+(006) L3:\n+(007)     if score < 70 goto L5\n+(008)     print 'Grade C'\n+(009)     goto L6\n+(010) L5:\n+(011)     print 'Grade F'\n+(012) L6:\n+(013)     count = 3\n+(014) L7:\n+(015)     if count <= 0 goto L9\n+(016)     print 'Countdown: '\n+(017)     print count\n+(018)     t0 = count - 1\n+(019)     count = t0\n+(020)     goto L7\n+(021) L9:\n+(022)     goto L12\n+(023)     goto L13\n+(024) L12:\n+(025)     print 'Second'\n+(026)     goto L10\n+(027) L13:\n+(028)     print 'Default'\n+(029) L10:\n+(030)     return\n+(031) func end shuru"
+      },
+      {
+        "pass_name": "Unreachable Code Elimination",
+        "iteration": 2,
+        "before_count": 32,
+        "after_count": 26,
+        "instructions_removed": 6,
+        "diff": "--- before_unreachable_code_elimination\n+++ after_unreachable_code_elimination\n@@ -1,32 +1,26 @@\n (000) func begin shuru\n (001)     score = 85\n-(002) L1:\n-(003)     if score < 80 goto L3\n-(004)     print 'Grade B'\n-(005)     goto L6\n-(006) L3:\n-(007)     if score < 70 goto L5\n-(008)     print 'Grade C'\n-(009)     goto L6\n-(010) L5:\n-(011)     print 'Grade F'\n-(012) L6:\n-(013)     count = 3\n-(014) L7:\n-(015)     if count <= 0 goto L9\n-(016)     print 'Countdown: '\n-(017)     print count\n-(018)     t0 = count - 1\n-(019)     count = t0\n-(020)     goto L7\n-(021) L9:\n-(022)     goto L12\n-(023)     goto L13\n-(024) L12:\n-(025)     print 'Second'\n-(026)     goto L10\n-(027) L13:\n-(028)     print 'Default'\n-(029) L10:\n-(030)     return\n-(031) func end shuru+(002)     if score < 80 goto L3\n+(003)     print 'Grade B'\n+(004)     goto L6\n+(005) L3:\n+(006)     if score < 70 goto L5\n+(007)     print 'Grade C'\n+(008)     goto L6\n+(009) L5:\n+(010)     print 'Grade F'\n+(011) L6:\n+(012)     count = 3\n+(013) L7:\n+(014)     if count <= 0 goto L9\n+(015)     print 'Countdown: '\n+(016)     print count\n+(017)     t0 = count - 1\n+(018)     count = t0\n+(019)     goto L7\n+(020) L9:\n+(021)     print 'Second'\n+(022)     goto L10\n+(023) L10:\n+(024)     return\n+(025) func end shuru"
+      },
+      {
+        "pass_name": "Constant Propagation",
+        "iteration": 3,
+        "before_count": 26,
+        "after_count": 26,
+        "instructions_removed": 0,
+        "diff": "--- before_constant_propagation\n+++ after_constant_propagation\n@@ -1,6 +1,6 @@\n (000) func begin shuru\n (001)     score = 85\n-(002)     if score < 80 goto L3\n+(002)     if 85 < 80 goto L3\n (003)     print 'Grade B'\n (004)     goto L6\n (005) L3:"
+      },
+      {
+        "pass_name": "Constant Folding",
+        "iteration": 3,
+        "before_count": 26,
+        "after_count": 25,
+        "instructions_removed": 1,
+        "diff": "--- before_constant_folding\n+++ after_constant_folding\n@@ -1,26 +1,25 @@\n (000) func begin shuru\n (001)     score = 85\n-(002)     if 85 < 80 goto L3\n-(003)     print 'Grade B'\n-(004)     goto L6\n-(005) L3:\n-(006)     if score < 70 goto L5\n-(007)     print 'Grade C'\n-(008)     goto L6\n-(009) L5:\n-(010)     print 'Grade F'\n-(011) L6:\n-(012)     count = 3\n-(013) L7:\n-(014)     if count <= 0 goto L9\n-(015)     print 'Countdown: '\n-(016)     print count\n-(017)     t0 = count - 1\n-(018)     count = t0\n-(019)     goto L7\n-(020) L9:\n-(021)     print 'Second'\n-(022)     goto L10\n-(023) L10:\n-(024)     return\n-(025) func end shuru+(002)     print 'Grade B'\n+(003)     goto L6\n+(004) L3:\n+(005)     if score < 70 goto L5\n+(006)     print 'Grade C'\n+(007)     goto L6\n+(008) L5:\n+(009)     print 'Grade F'\n+(010) L6:\n+(011)     count = 3\n+(012) L7:\n+(013)     if count <= 0 goto L9\n+(014)     print 'Countdown: '\n+(015)     print count\n+(016)     t0 = count - 1\n+(017)     count = t0\n+(018)     goto L7\n+(019) L9:\n+(020)     print 'Second'\n+(021)     goto L10\n+(022) L10:\n+(023)     return\n+(024) func end shuru"
+      },
+      {
+        "pass_name": "Dead Code Elimination",
+        "iteration": 3,
+        "before_count": 25,
+        "after_count": 24,
+        "instructions_removed": 1,
+        "diff": "--- before_dead_code_elimination\n+++ after_dead_code_elimination\n@@ -1,25 +1,24 @@\n (000) func begin shuru\n-(001)     score = 85\n-(002)     print 'Grade B'\n-(003)     goto L6\n-(004) L3:\n-(005)     if score < 70 goto L5\n-(006)     print 'Grade C'\n-(007)     goto L6\n-(008) L5:\n-(009)     print 'Grade F'\n-(010) L6:\n-(011)     count = 3\n-(012) L7:\n-(013)     if count <= 0 goto L9\n-(014)     print 'Countdown: '\n-(015)     print count\n-(016)     t0 = count - 1\n-(017)     count = t0\n-(018)     goto L7\n-(019) L9:\n-(020)     print 'Second'\n-(021)     goto L10\n-(022) L10:\n-(023)     return\n-(024) func end shuru+(001)     print 'Grade B'\n+(002)     goto L6\n+(003) L3:\n+(004)     if score < 70 goto L5\n+(005)     print 'Grade C'\n+(006)     goto L6\n+(007) L5:\n+(008)     print 'Grade F'\n+(009) L6:\n+(010)     count = 3\n+(011) L7:\n+(012)     if count <= 0 goto L9\n+(013)     print 'Countdown: '\n+(014)     print count\n+(015)     t0 = count - 1\n+(016)     count = t0\n+(017)     goto L7\n+(018) L9:\n+(019)     print 'Second'\n+(020)     goto L10\n+(021) L10:\n+(022)     return\n+(023) func end shuru"
+      },
+      {
+        "pass_name": "Peephole Optimization",
+        "iteration": 3,
+        "before_count": 24,
+        "after_count": 23,
+        "instructions_removed": 1,
+        "diff": "--- before_peephole_optimization\n+++ after_peephole_optimization\n@@ -18,7 +18,6 @@\n (017)     goto L7\n (018) L9:\n (019)     print 'Second'\n-(020)     goto L10\n-(021) L10:\n-(022)     return\n-(023) func end shuru+(020) L10:\n+(021)     return\n+(022) func end shuru"
+      },
+      {
+        "pass_name": "Unreachable Code Elimination",
+        "iteration": 3,
+        "before_count": 23,
+        "after_count": 16,
+        "instructions_removed": 7,
+        "diff": "--- before_unreachable_code_elimination\n+++ after_unreachable_code_elimination\n@@ -1,23 +1,16 @@\n (000) func begin shuru\n (001)     print 'Grade B'\n (002)     goto L6\n-(003) L3:\n-(004)     if score < 70 goto L5\n-(005)     print 'Grade C'\n-(006)     goto L6\n-(007) L5:\n-(008)     print 'Grade F'\n-(009) L6:\n-(010)     count = 3\n-(011) L7:\n-(012)     if count <= 0 goto L9\n-(013)     print 'Countdown: '\n-(014)     print count\n-(015)     t0 = count - 1\n-(016)     count = t0\n-(017)     goto L7\n-(018) L9:\n-(019)     print 'Second'\n-(020) L10:\n-(021)     return\n-(022) func end shuru+(003) L6:\n+(004)     count = 3\n+(005) L7:\n+(006)     if count <= 0 goto L9\n+(007)     print 'Countdown: '\n+(008)     print count\n+(009)     t0 = count - 1\n+(010)     count = t0\n+(011)     goto L7\n+(012) L9:\n+(013)     print 'Second'\n+(014)     return\n+(015) func end shuru"
+      },
+      {
+        "pass_name": "Peephole Optimization",
+        "iteration": 4,
+        "before_count": 16,
+        "after_count": 15,
+        "instructions_removed": 1,
+        "diff": "--- before_peephole_optimization\n+++ after_peephole_optimization\n@@ -1,16 +1,15 @@\n (000) func begin shuru\n (001)     print 'Grade B'\n-(002)     goto L6\n-(003) L6:\n-(004)     count = 3\n-(005) L7:\n-(006)     if count <= 0 goto L9\n-(007)     print 'Countdown: '\n-(008)     print count\n-(009)     t0 = count - 1\n-(010)     count = t0\n-(011)     goto L7\n-(012) L9:\n-(013)     print 'Second'\n-(014)     return\n-(015) func end shuru+(002) L6:\n+(003)     count = 3\n+(004) L7:\n+(005)     if count <= 0 goto L9\n+(006)     print 'Countdown: '\n+(007)     print count\n+(008)     t0 = count - 1\n+(009)     count = t0\n+(010)     goto L7\n+(011) L9:\n+(012)     print 'Second'\n+(013)     return\n+(014) func end shuru"
+      },
+      {
+        "pass_name": "Unreachable Code Elimination",
+        "iteration": 4,
+        "before_count": 15,
+        "after_count": 14,
+        "instructions_removed": 1,
+        "diff": "--- before_unreachable_code_elimination\n+++ after_unreachable_code_elimination\n@@ -1,15 +1,14 @@\n (000) func begin shuru\n (001)     print 'Grade B'\n-(002) L6:\n-(003)     count = 3\n-(004) L7:\n-(005)     if count <= 0 goto L9\n-(006)     print 'Countdown: '\n-(007)     print count\n-(008)     t0 = count - 1\n-(009)     count = t0\n-(010)     goto L7\n-(011) L9:\n-(012)     print 'Second'\n-(013)     return\n-(014) func end shuru+(002)     count = 3\n+(003) L7:\n+(004)     if count <= 0 goto L9\n+(005)     print 'Countdown: '\n+(006)     print count\n+(007)     t0 = count - 1\n+(008)     count = t0\n+(009)     goto L7\n+(010) L9:\n+(011)     print 'Second'\n+(012)     return\n+(013) func end shuru"
+      }
+    ],
+    "optimized_tac": {
+      "instruction_count": 14,
+      "text": "(000) func begin shuru\n(001)     print 'Grade B'\n(002)     count = 3\n(003) L7:\n(004)     if count <= 0 goto L9\n(005)     print 'Countdown: '\n(006)     print count\n(007)     t0 = count - 1\n(008)     count = t0\n(009)     goto L7\n(010) L9:\n(011)     print 'Second'\n(012)     return\n(013) func end shuru",
+      "instructions": [
+        {
+          "index": 0,
+          "op": "FUNC_BEGIN",
+          "arg1": "shuru",
+          "arg2": null,
+          "result": null,
+          "text": "func begin shuru"
+        },
+        {
+          "index": 1,
+          "op": "PRINT",
+          "arg1": "'Grade B'",
+          "arg2": "last",
+          "result": null,
+          "text": "print 'Grade B'"
+        },
+        {
+          "index": 2,
+          "op": "ASSIGN",
+          "arg1": "3",
+          "arg2": null,
+          "result": "count",
+          "text": "count = 3"
+        },
+        {
+          "index": 3,
+          "op": "LABEL",
+          "arg1": null,
+          "arg2": null,
+          "result": "L7",
+          "text": "L7:"
+        },
+        {
+          "index": 4,
+          "op": "IF_LE",
+          "arg1": "count",
+          "arg2": "0",
+          "result": "L9",
+          "text": "if count <= 0 goto L9"
+        },
+        {
+          "index": 5,
+          "op": "PRINT",
+          "arg1": "'Countdown: '",
+          "arg2": "more",
+          "result": null,
+          "text": "print 'Countdown: '"
+        },
+        {
+          "index": 6,
+          "op": "PRINT",
+          "arg1": "count",
+          "arg2": "last",
+          "result": null,
+          "text": "print count"
+        },
+        {
+          "index": 7,
+          "op": "SUB",
+          "arg1": "count",
+          "arg2": "1",
+          "result": "t0",
+          "text": "t0 = count - 1"
+        },
+        {
+          "index": 8,
+          "op": "ASSIGN",
+          "arg1": "t0",
+          "arg2": null,
+          "result": "count",
+          "text": "count = t0"
+        },
+        {
+          "index": 9,
+          "op": "JMP",
+          "arg1": null,
+          "arg2": null,
+          "result": "L7",
+          "text": "goto L7"
+        },
+        {
+          "index": 10,
+          "op": "LABEL",
+          "arg1": null,
+          "arg2": null,
+          "result": "L9",
+          "text": "L9:"
+        },
+        {
+          "index": 11,
+          "op": "PRINT",
+          "arg1": "'Second'",
+          "arg2": "last",
+          "result": null,
+          "text": "print 'Second'"
+        },
+        {
+          "index": 12,
+          "op": "RETURN",
+          "arg1": null,
+          "arg2": null,
+          "result": null,
+          "text": "return"
+        },
+        {
+          "index": 13,
+          "op": "FUNC_END",
+          "arg1": "shuru",
+          "arg2": null,
+          "result": null,
+          "text": "func end shuru"
+        }
+      ]
+    },
+    "optimized_cfg": {
+      "shuru": {
+        "function_name": "shuru",
+        "mermaid": "flowchart TD\n    B0[\"<b>B0</b><br/>func begin shuru<br/>print 'Grade B'<br/>count = 3\"]\n    B1[\"<b>B1</b><br/>L7:<br/>if count <= 0 goto L9\"]\n    B2[\"<b>B2</b><br/>print 'Countdown: '<br/>print count<br/>t0 = count - 1<br/>count = t0<br/>... (+1 more)\"]\n    B3[\"<b>B3</b><br/>L9:<br/>print 'Second'<br/>return\"]\n    B4[\"<b>B4</b><br/>func end shuru\"]\n    B0 --> B1\n    B1 -->|true| B3\n    B1 -->|false| B2\n    B2 -->|jump| B1",
+        "dot": "digraph CFG_shuru {\n    node [shape=box, fontname=\"Courier\"];\n    B0 [label=\"B0:\\nfunc begin shuru\\nprint 'Grade B'\\ncount = 3\"];\n    B1 [label=\"B1:\\nL7:\\nif count <= 0 goto L9\"];\n    B2 [label=\"B2:\\nprint 'Countdown: '\\nprint count\\nt0 = count - 1\\ncount = t0\\ngoto L7\"];\n    B3 [label=\"B3:\\nL9:\\nprint 'Second'\\nreturn\"];\n    B4 [label=\"B4:\\nfunc end shuru\"];\n    B0 -> B1;\n    B1 -> B3 [label=\"true\"];\n    B1 -> B2 [label=\"false\"];\n    B2 -> B1 [label=\"jump\"];\n}",
+        "blocks": [
+          {
+            "id": 0,
+            "name": "B0",
+            "instructions": [
+              "func begin shuru",
+              "print 'Grade B'",
+              "count = 3"
+            ],
+            "successors": [
+              1
+            ],
+            "predecessors": [],
+            "dominators": [
+              0
+            ],
+            "idom": null
+          },
+          {
+            "id": 1,
+            "name": "B1",
+            "instructions": [
+              "L7:",
+              "if count <= 0 goto L9"
+            ],
+            "successors": [
+              3,
+              2
+            ],
+            "predecessors": [
+              0,
+              2
+            ],
+            "dominators": [
+              0,
+              1
+            ],
+            "idom": 0
+          },
+          {
+            "id": 2,
+            "name": "B2",
+            "instructions": [
+              "print 'Countdown: '",
+              "print count",
+              "t0 = count - 1",
+              "count = t0",
+              "goto L7"
+            ],
+            "successors": [
+              1
+            ],
+            "predecessors": [
+              1
+            ],
+            "dominators": [
+              0,
+              1,
+              2
+            ],
+            "idom": 1
+          },
+          {
+            "id": 3,
+            "name": "B3",
+            "instructions": [
+              "L9:",
+              "print 'Second'",
+              "return"
+            ],
+            "successors": [],
+            "predecessors": [
+              1
+            ],
+            "dominators": [
+              0,
+              1,
+              3
+            ],
+            "idom": 1
+          },
+          {
+            "id": 4,
+            "name": "B4",
+            "instructions": [
+              "func end shuru"
+            ],
+            "successors": [],
+            "predecessors": [],
+            "dominators": [
+              4
+            ],
+            "idom": null
+          }
+        ],
+        "loops": [
+          {
+            "header": 1,
+            "tail": 2,
+            "blocks": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "assembly": {
+    "instruction_count": 28,
+    "total_cycles": 34,
+    "text": "; ===========================================================\n;            ZUBAAN TARGET ASSEMBLY LISTING                  \n; Architecture: 8 General Registers (R0-R7), SP, FP, PC      \n; ===========================================================\n\n.text\n_start:                              ; Program initialization entry\n    MOV    SP, 0x10000               ; Initialize Stack Pointer (64KB)\n    MOV    FP, 0x10000               ; Initialize Frame Pointer\n    CALL   func_shuru                ; Call main entry function 'shuru'\n    HALT                             ; Halt execution after main returns\nfunc_shuru:                          ; Function entry: shuru\n    PUSH   FP                        ; Save caller frame pointer\n    MOV    FP, SP                    ; Establish callee frame pointer\n    OUT    'Grade B'                 ; print 'Grade B'\n    OUT    '\\n'                      ; Newline\n    MOV    R1, 3                     ; count = 3\nL7:                                  ; L7:\n    CMP    R1, 0                     ; Compare operands\n    JLE    L9                        ; if count <= 0 goto L9\n    OUT    'Countdown: '             ; print 'Countdown: '\n    OUT    R1                        ; print count\n    OUT    '\\n'                      ; Newline\n    SUB    R2, R1, 1                 ; t0 = count - 1\n    MOV    R1, R2                    ; count = t0\n    JMP    L7                        ; goto L7\nL9:                                  ; L9:\n    OUT    'Second'                  ; print 'Second'\n    OUT    '\\n'                      ; Newline\n    JMP    .L_shuru_epilogue         ; Jump to function epilogue\n.L_shuru_epilogue:                   ; Function epilogue: shuru\n    MOV    SP, FP                    ; Restore Stack Pointer\n    POP    FP                        ; Restore caller Frame Pointer\n    RET                              ; Return to caller",
+    "instructions": [
+      {
+        "pc": 0,
+        "op": "LABEL",
+        "operands": [
+          "_start"
+        ],
+        "cycles": 0,
+        "comment": "Program initialization entry",
+        "text": "_start:                              ; Program initialization entry"
+      },
+      {
+        "pc": 1,
+        "op": "MOV",
+        "operands": [
+          "SP",
+          "0x10000"
+        ],
+        "cycles": 1,
+        "comment": "Initialize Stack Pointer (64KB)",
+        "text": "    MOV    SP, 0x10000               ; Initialize Stack Pointer (64KB)"
+      },
+      {
+        "pc": 2,
+        "op": "MOV",
+        "operands": [
+          "FP",
+          "0x10000"
+        ],
+        "cycles": 1,
+        "comment": "Initialize Frame Pointer",
+        "text": "    MOV    FP, 0x10000               ; Initialize Frame Pointer"
+      },
+      {
+        "pc": 3,
+        "op": "CALL",
+        "operands": [
+          "func_shuru"
+        ],
+        "cycles": 3,
+        "comment": "Call main entry function 'shuru'",
+        "text": "    CALL   func_shuru                ; Call main entry function 'shuru'"
+      },
+      {
+        "pc": 4,
+        "op": "HALT",
+        "operands": [],
+        "cycles": 1,
+        "comment": "Halt execution after main returns",
+        "text": "    HALT                             ; Halt execution after main returns"
+      },
+      {
+        "pc": 5,
+        "op": "LABEL",
+        "operands": [
+          "func_shuru"
+        ],
+        "cycles": 0,
+        "comment": "Function entry: shuru",
+        "text": "func_shuru:                          ; Function entry: shuru"
+      },
+      {
+        "pc": 6,
+        "op": "PUSH",
+        "operands": [
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Save caller frame pointer",
+        "text": "    PUSH   FP                        ; Save caller frame pointer"
+      },
+      {
+        "pc": 7,
+        "op": "MOV",
+        "operands": [
+          "FP",
+          "SP"
+        ],
+        "cycles": 1,
+        "comment": "Establish callee frame pointer",
+        "text": "    MOV    FP, SP                    ; Establish callee frame pointer"
+      },
+      {
+        "pc": 8,
+        "op": "OUT",
+        "operands": [
+          "'Grade B'"
+        ],
+        "cycles": 2,
+        "comment": "print 'Grade B'",
+        "text": "    OUT    'Grade B'                 ; print 'Grade B'"
+      },
+      {
+        "pc": 9,
+        "op": "OUT",
+        "operands": [
+          "'\\n'"
+        ],
+        "cycles": 2,
+        "comment": "Newline",
+        "text": "    OUT    '\\n'                      ; Newline"
+      },
+      {
+        "pc": 10,
+        "op": "MOV",
+        "operands": [
+          "R1",
+          "3"
+        ],
+        "cycles": 1,
+        "comment": "count = 3",
+        "text": "    MOV    R1, 3                     ; count = 3"
+      },
+      {
+        "pc": 11,
+        "op": "LABEL",
+        "operands": [
+          "L7"
+        ],
+        "cycles": 0,
+        "comment": "L7:",
+        "text": "L7:                                  ; L7:"
+      },
+      {
+        "pc": 12,
+        "op": "CMP",
+        "operands": [
+          "R1",
+          "0"
+        ],
+        "cycles": 1,
+        "comment": "Compare operands",
+        "text": "    CMP    R1, 0                     ; Compare operands"
+      },
+      {
+        "pc": 13,
+        "op": "JLE",
+        "operands": [
+          "L9"
+        ],
+        "cycles": 2,
+        "comment": "if count <= 0 goto L9",
+        "text": "    JLE    L9                        ; if count <= 0 goto L9"
+      },
+      {
+        "pc": 14,
+        "op": "OUT",
+        "operands": [
+          "'Countdown: '"
+        ],
+        "cycles": 2,
+        "comment": "print 'Countdown: '",
+        "text": "    OUT    'Countdown: '             ; print 'Countdown: '"
+      },
+      {
+        "pc": 15,
+        "op": "OUT",
+        "operands": [
+          "R1"
+        ],
+        "cycles": 2,
+        "comment": "print count",
+        "text": "    OUT    R1                        ; print count"
+      },
+      {
+        "pc": 16,
+        "op": "OUT",
+        "operands": [
+          "'\\n'"
+        ],
+        "cycles": 2,
+        "comment": "Newline",
+        "text": "    OUT    '\\n'                      ; Newline"
+      },
+      {
+        "pc": 17,
+        "op": "SUB",
+        "operands": [
+          "R2",
+          "R1",
+          "1"
+        ],
+        "cycles": 1,
+        "comment": "t0 = count - 1",
+        "text": "    SUB    R2, R1, 1                 ; t0 = count - 1"
+      },
+      {
+        "pc": 18,
+        "op": "MOV",
+        "operands": [
+          "R1",
+          "R2"
+        ],
+        "cycles": 1,
+        "comment": "count = t0",
+        "text": "    MOV    R1, R2                    ; count = t0"
+      },
+      {
+        "pc": 19,
+        "op": "JMP",
+        "operands": [
+          "L7"
+        ],
+        "cycles": 1,
+        "comment": "goto L7",
+        "text": "    JMP    L7                        ; goto L7"
+      },
+      {
+        "pc": 20,
+        "op": "LABEL",
+        "operands": [
+          "L9"
+        ],
+        "cycles": 0,
+        "comment": "L9:",
+        "text": "L9:                                  ; L9:"
+      },
+      {
+        "pc": 21,
+        "op": "OUT",
+        "operands": [
+          "'Second'"
+        ],
+        "cycles": 2,
+        "comment": "print 'Second'",
+        "text": "    OUT    'Second'                  ; print 'Second'"
+      },
+      {
+        "pc": 22,
+        "op": "OUT",
+        "operands": [
+          "'\\n'"
+        ],
+        "cycles": 2,
+        "comment": "Newline",
+        "text": "    OUT    '\\n'                      ; Newline"
+      },
+      {
+        "pc": 23,
+        "op": "JMP",
+        "operands": [
+          ".L_shuru_epilogue"
+        ],
+        "cycles": 1,
+        "comment": "Jump to function epilogue",
+        "text": "    JMP    .L_shuru_epilogue         ; Jump to function epilogue"
+      },
+      {
+        "pc": 24,
+        "op": "LABEL",
+        "operands": [
+          ".L_shuru_epilogue"
+        ],
+        "cycles": 0,
+        "comment": "Function epilogue: shuru",
+        "text": ".L_shuru_epilogue:                   ; Function epilogue: shuru"
+      },
+      {
+        "pc": 25,
+        "op": "MOV",
+        "operands": [
+          "SP",
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Restore Stack Pointer",
+        "text": "    MOV    SP, FP                    ; Restore Stack Pointer"
+      },
+      {
+        "pc": 26,
+        "op": "POP",
+        "operands": [
+          "FP"
+        ],
+        "cycles": 1,
+        "comment": "Restore caller Frame Pointer",
+        "text": "    POP    FP                        ; Restore caller Frame Pointer"
+      },
+      {
+        "pc": 27,
+        "op": "RET",
+        "operands": [],
+        "cycles": 2,
+        "comment": "Return to caller",
+        "text": "    RET                              ; Return to caller"
+      }
+    ],
+    "register_allocations": {
+      "shuru": {
+        "func_name": "shuru",
+        "frame_size": 0,
+        "spill_count": 0,
+        "table_text": "\n=== Register Allocation: Function 'shuru' ===\nAllocatable Registers: R1, R2, R3, R4, R5\nScratch Registers:     R6, R7\nSpilled Variables:     0\nStack Frame Space:     0 bytes\n+----------+------------+--------+--------------------+----------+\n| Variable | Live Range | Length | Allocated Location | Status   |\n+----------+------------+--------+--------------------+----------+\n| count    | [02, 09]   | 8      | R1                 | Register |\n| t0       | [07, 09]   | 3      | R2                 | Register |\n+----------+------------+--------+--------------------+----------+",
+        "var_locations": {
+          "count": "R1",
+          "t0": "R2"
+        },
+        "intervals": [
+          {
+            "var": "count",
+            "start": 2,
+            "end": 9,
+            "length": 8,
+            "location": "R1",
+            "is_spilled": false
+          },
+          {
+            "var": "t0",
+            "start": 7,
+            "end": 9,
+            "length": 3,
+            "location": "R2",
+            "is_spilled": false
+          }
+        ]
+      }
+    }
+  },
+  "vm_simulation": {
+    "sample_input": "1\n",
+    "total_steps": 49,
+    "total_cycles": 61,
+    "stdout": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\nSecond\n",
+    "final_registers": {
+      "R0": 0,
+      "R1": 0,
+      "R2": 0,
+      "R3": 0,
+      "R4": 0,
+      "R5": 0,
+      "R6": 0,
+      "R7": 0
+    },
+    "final_sp": "0x10000",
+    "final_fp": "0x10000",
+    "halted": true,
+    "steps": [
+      {
+        "step": 1,
+        "pc": 0,
+        "next_pc": 1,
+        "instruction": "_start:                              ; Program initialization entry",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 0,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {},
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 2,
+        "pc": 1,
+        "next_pc": 2,
+        "instruction": "    MOV    SP, 0x10000               ; Initialize Stack Pointer (64KB)",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 1,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {},
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 3,
+        "pc": 2,
+        "next_pc": 3,
+        "instruction": "    MOV    FP, 0x10000               ; Initialize Frame Pointer",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 2,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {},
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 4,
+        "pc": 3,
+        "next_pc": 5,
+        "instruction": "    CALL   func_shuru                ; Call main entry function 'shuru'",
+        "op": "CALL",
+        "cycles": 3,
+        "total_cycles": 5,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFFC",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 5,
+        "pc": 5,
+        "next_pc": 6,
+        "instruction": "func_shuru:                          ; Function entry: shuru",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 5,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFFC",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 6,
+        "pc": 6,
+        "next_pc": 7,
+        "instruction": "    PUSH   FP                        ; Save caller frame pointer",
+        "op": "PUSH",
+        "cycles": 1,
+        "total_cycles": 6,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 7,
+        "pc": 7,
+        "next_pc": 8,
+        "instruction": "    MOV    FP, SP                    ; Establish callee frame pointer",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 7,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": ""
+      },
+      {
+        "step": 8,
+        "pc": 8,
+        "next_pc": 9,
+        "instruction": "    OUT    'Grade B'                 ; print 'Grade B'",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 9,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B"
+      },
+      {
+        "step": 9,
+        "pc": 9,
+        "next_pc": 10,
+        "instruction": "    OUT    '\\n'                      ; Newline",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 11,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\n"
+      },
+      {
+        "step": 10,
+        "pc": 10,
+        "next_pc": 11,
+        "instruction": "    MOV    R1, 3                     ; count = 3",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 12,
+        "registers": {
+          "R0": 0,
+          "R1": 3,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\n"
+      },
+      {
+        "step": 11,
+        "pc": 11,
+        "next_pc": 12,
+        "instruction": "L7:                                  ; L7:",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 12,
+        "registers": {
+          "R0": 0,
+          "R1": 3,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\n"
+      },
+      {
+        "step": 12,
+        "pc": 12,
+        "next_pc": 13,
+        "instruction": "    CMP    R1, 0                     ; Compare operands",
+        "op": "CMP",
+        "cycles": 1,
+        "total_cycles": 13,
+        "registers": {
+          "R0": 0,
+          "R1": 3,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\n"
+      },
+      {
+        "step": 13,
+        "pc": 13,
+        "next_pc": 14,
+        "instruction": "    JLE    L9                        ; if count <= 0 goto L9",
+        "op": "JLE",
+        "cycles": 2,
+        "total_cycles": 15,
+        "registers": {
+          "R0": 0,
+          "R1": 3,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\n"
+      },
+      {
+        "step": 14,
+        "pc": 14,
+        "next_pc": 15,
+        "instruction": "    OUT    'Countdown: '             ; print 'Countdown: '",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 17,
+        "registers": {
+          "R0": 0,
+          "R1": 3,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: "
+      },
+      {
+        "step": 15,
+        "pc": 15,
+        "next_pc": 16,
+        "instruction": "    OUT    R1                        ; print count",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 19,
+        "registers": {
+          "R0": 0,
+          "R1": 3,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3"
+      },
+      {
+        "step": 16,
+        "pc": 16,
+        "next_pc": 17,
+        "instruction": "    OUT    '\\n'                      ; Newline",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 21,
+        "registers": {
+          "R0": 0,
+          "R1": 3,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\n"
+      },
+      {
+        "step": 17,
+        "pc": 17,
+        "next_pc": 18,
+        "instruction": "    SUB    R2, R1, 1                 ; t0 = count - 1",
+        "op": "SUB",
+        "cycles": 1,
+        "total_cycles": 22,
+        "registers": {
+          "R0": 0,
+          "R1": 3,
+          "R2": 2,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\n"
+      },
+      {
+        "step": 18,
+        "pc": 18,
+        "next_pc": 19,
+        "instruction": "    MOV    R1, R2                    ; count = t0",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 23,
+        "registers": {
+          "R0": 0,
+          "R1": 2,
+          "R2": 2,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\n"
+      },
+      {
+        "step": 19,
+        "pc": 19,
+        "next_pc": 11,
+        "instruction": "    JMP    L7                        ; goto L7",
+        "op": "JMP",
+        "cycles": 1,
+        "total_cycles": 24,
+        "registers": {
+          "R0": 0,
+          "R1": 2,
+          "R2": 2,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\n"
+      },
+      {
+        "step": 20,
+        "pc": 11,
+        "next_pc": 12,
+        "instruction": "L7:                                  ; L7:",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 24,
+        "registers": {
+          "R0": 0,
+          "R1": 2,
+          "R2": 2,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\n"
+      },
+      {
+        "step": 21,
+        "pc": 12,
+        "next_pc": 13,
+        "instruction": "    CMP    R1, 0                     ; Compare operands",
+        "op": "CMP",
+        "cycles": 1,
+        "total_cycles": 25,
+        "registers": {
+          "R0": 0,
+          "R1": 2,
+          "R2": 2,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\n"
+      },
+      {
+        "step": 22,
+        "pc": 13,
+        "next_pc": 14,
+        "instruction": "    JLE    L9                        ; if count <= 0 goto L9",
+        "op": "JLE",
+        "cycles": 2,
+        "total_cycles": 27,
+        "registers": {
+          "R0": 0,
+          "R1": 2,
+          "R2": 2,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\n"
+      },
+      {
+        "step": 23,
+        "pc": 14,
+        "next_pc": 15,
+        "instruction": "    OUT    'Countdown: '             ; print 'Countdown: '",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 29,
+        "registers": {
+          "R0": 0,
+          "R1": 2,
+          "R2": 2,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: "
+      },
+      {
+        "step": 24,
+        "pc": 15,
+        "next_pc": 16,
+        "instruction": "    OUT    R1                        ; print count",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 31,
+        "registers": {
+          "R0": 0,
+          "R1": 2,
+          "R2": 2,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2"
+      },
+      {
+        "step": 25,
+        "pc": 16,
+        "next_pc": 17,
+        "instruction": "    OUT    '\\n'                      ; Newline",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 33,
+        "registers": {
+          "R0": 0,
+          "R1": 2,
+          "R2": 2,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\n"
+      },
+      {
+        "step": 26,
+        "pc": 17,
+        "next_pc": 18,
+        "instruction": "    SUB    R2, R1, 1                 ; t0 = count - 1",
+        "op": "SUB",
+        "cycles": 1,
+        "total_cycles": 34,
+        "registers": {
+          "R0": 0,
+          "R1": 2,
+          "R2": 1,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\n"
+      },
+      {
+        "step": 27,
+        "pc": 18,
+        "next_pc": 19,
+        "instruction": "    MOV    R1, R2                    ; count = t0",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 35,
+        "registers": {
+          "R0": 0,
+          "R1": 1,
+          "R2": 1,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\n"
+      },
+      {
+        "step": 28,
+        "pc": 19,
+        "next_pc": 11,
+        "instruction": "    JMP    L7                        ; goto L7",
+        "op": "JMP",
+        "cycles": 1,
+        "total_cycles": 36,
+        "registers": {
+          "R0": 0,
+          "R1": 1,
+          "R2": 1,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\n"
+      },
+      {
+        "step": 29,
+        "pc": 11,
+        "next_pc": 12,
+        "instruction": "L7:                                  ; L7:",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 36,
+        "registers": {
+          "R0": 0,
+          "R1": 1,
+          "R2": 1,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\n"
+      },
+      {
+        "step": 30,
+        "pc": 12,
+        "next_pc": 13,
+        "instruction": "    CMP    R1, 0                     ; Compare operands",
+        "op": "CMP",
+        "cycles": 1,
+        "total_cycles": 37,
+        "registers": {
+          "R0": 0,
+          "R1": 1,
+          "R2": 1,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\n"
+      },
+      {
+        "step": 31,
+        "pc": 13,
+        "next_pc": 14,
+        "instruction": "    JLE    L9                        ; if count <= 0 goto L9",
+        "op": "JLE",
+        "cycles": 2,
+        "total_cycles": 39,
+        "registers": {
+          "R0": 0,
+          "R1": 1,
+          "R2": 1,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\n"
+      },
+      {
+        "step": 32,
+        "pc": 14,
+        "next_pc": 15,
+        "instruction": "    OUT    'Countdown: '             ; print 'Countdown: '",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 41,
+        "registers": {
+          "R0": 0,
+          "R1": 1,
+          "R2": 1,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: "
+      },
+      {
+        "step": 33,
+        "pc": 15,
+        "next_pc": 16,
+        "instruction": "    OUT    R1                        ; print count",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 43,
+        "registers": {
+          "R0": 0,
+          "R1": 1,
+          "R2": 1,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1"
+      },
+      {
+        "step": 34,
+        "pc": 16,
+        "next_pc": 17,
+        "instruction": "    OUT    '\\n'                      ; Newline",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 45,
+        "registers": {
+          "R0": 0,
+          "R1": 1,
+          "R2": 1,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\n"
+      },
+      {
+        "step": 35,
+        "pc": 17,
+        "next_pc": 18,
+        "instruction": "    SUB    R2, R1, 1                 ; t0 = count - 1",
+        "op": "SUB",
+        "cycles": 1,
+        "total_cycles": 46,
+        "registers": {
+          "R0": 0,
+          "R1": 1,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\n"
+      },
+      {
+        "step": 36,
+        "pc": 18,
+        "next_pc": 19,
+        "instruction": "    MOV    R1, R2                    ; count = t0",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 47,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\n"
+      },
+      {
+        "step": 37,
+        "pc": 19,
+        "next_pc": 11,
+        "instruction": "    JMP    L7                        ; goto L7",
+        "op": "JMP",
+        "cycles": 1,
+        "total_cycles": 48,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\n"
+      },
+      {
+        "step": 38,
+        "pc": 11,
+        "next_pc": 12,
+        "instruction": "L7:                                  ; L7:",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 48,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 1,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\n"
+      },
+      {
+        "step": 39,
+        "pc": 12,
+        "next_pc": 13,
+        "instruction": "    CMP    R1, 0                     ; Compare operands",
+        "op": "CMP",
+        "cycles": 1,
+        "total_cycles": 49,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\n"
+      },
+      {
+        "step": 40,
+        "pc": 13,
+        "next_pc": 20,
+        "instruction": "    JLE    L9                        ; if count <= 0 goto L9",
+        "op": "JLE",
+        "cycles": 2,
+        "total_cycles": 51,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\n"
+      },
+      {
+        "step": 41,
+        "pc": 20,
+        "next_pc": 21,
+        "instruction": "L9:                                  ; L9:",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 51,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\n"
+      },
+      {
+        "step": 42,
+        "pc": 21,
+        "next_pc": 22,
+        "instruction": "    OUT    'Second'                  ; print 'Second'",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 53,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\nSecond"
+      },
+      {
+        "step": 43,
+        "pc": 22,
+        "next_pc": 23,
+        "instruction": "    OUT    '\\n'                      ; Newline",
+        "op": "OUT",
+        "cycles": 2,
+        "total_cycles": 55,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\nSecond\n"
+      },
+      {
+        "step": 44,
+        "pc": 23,
+        "next_pc": 24,
+        "instruction": "    JMP    .L_shuru_epilogue         ; Jump to function epilogue",
+        "op": "JMP",
+        "cycles": 1,
+        "total_cycles": 56,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\nSecond\n"
+      },
+      {
+        "step": 45,
+        "pc": 24,
+        "next_pc": 25,
+        "instruction": ".L_shuru_epilogue:                   ; Function epilogue: shuru",
+        "op": "LABEL",
+        "cycles": 0,
+        "total_cycles": 56,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\nSecond\n"
+      },
+      {
+        "step": 46,
+        "pc": 25,
+        "next_pc": 26,
+        "instruction": "    MOV    SP, FP                    ; Restore Stack Pointer",
+        "op": "MOV",
+        "cycles": 1,
+        "total_cycles": 57,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFF8",
+        "fp": "0xFFF8",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\nSecond\n"
+      },
+      {
+        "step": 47,
+        "pc": 26,
+        "next_pc": 27,
+        "instruction": "    POP    FP                        ; Restore caller Frame Pointer",
+        "op": "POP",
+        "cycles": 1,
+        "total_cycles": 58,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0xFFFC",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\nSecond\n"
+      },
+      {
+        "step": 48,
+        "pc": 27,
+        "next_pc": 4,
+        "instruction": "    RET                              ; Return to caller",
+        "op": "RET",
+        "cycles": 2,
+        "total_cycles": 60,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": false,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\nSecond\n"
+      },
+      {
+        "step": 49,
+        "pc": 4,
+        "next_pc": 5,
+        "instruction": "    HALT                             ; Halt execution after main returns",
+        "op": "HALT",
+        "cycles": 1,
+        "total_cycles": 61,
+        "registers": {
+          "R0": 0,
+          "R1": 0,
+          "R2": 0,
+          "R3": 0,
+          "R4": 0,
+          "R5": 0,
+          "R6": 0,
+          "R7": 0
+        },
+        "sp": "0x10000",
+        "fp": "0x10000",
+        "cmp_result": 0,
+        "stack_sample": {
+          "0xFFF8": 65536,
+          "0xFFFC": 4
+        },
+        "halted": true,
+        "stdout_accum": "Grade B\nCountdown: 3\nCountdown: 2\nCountdown: 1\nSecond\n"
+      }
+    ]
+  }
+}

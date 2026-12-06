@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging / build artifacts
+*.egg-info/
+dist/
+build/
+
+# Test & tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local archives & OS files
+cc.zip
+.DS_Store
+Thumbs.db

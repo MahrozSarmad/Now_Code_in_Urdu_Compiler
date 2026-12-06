@@ -1,0 +1,8 @@
+# Invalid: Variable redeclared within the same lexical scope
+zubaan RedeclaredVar {
+    kaam shuru() {
+        banao poora count = 10;
+        banao asharia count = 20.5; # Error: 'count' redeclared in same scope
+        likho(count);
+    }
+}

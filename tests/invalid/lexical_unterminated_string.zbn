@@ -1,0 +1,7 @@
+# Invalid: String literal missing closing quote before newline
+zubaan UnterminatedString {
+    kaam shuru() {
+        banao lafz name = "Khush Amdeed Zubaan;
+        likho(name);
+    }
+}

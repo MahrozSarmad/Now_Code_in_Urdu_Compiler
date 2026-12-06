@@ -1,0 +1,7 @@
+# Invalid: Illegal character '$' and '@' not in Zubaan alphabet
+zubaan IllegalChars {
+    kaam shuru() {
+        banao poora $price = 100;
+        banao poora @tax = 15;
+    }
+}

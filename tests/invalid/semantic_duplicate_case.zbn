@@ -1,0 +1,16 @@
+# Invalid: Duplicate 'surat' case labels in switch statement
+zubaan DuplicateCase {
+    kaam shuru() {
+        banao poora choice = 1;
+        chuno (choice) {
+            surat 1:
+                likho("First 1");
+                roko;
+            surat 1: # Error: duplicate case label '1'
+                likho("Duplicate 1");
+                roko;
+            baaqi:
+                likho("Default");
+        }
+    }
+}

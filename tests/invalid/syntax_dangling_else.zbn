@@ -1,0 +1,12 @@
+# Invalid: Zubaan disallows braceless if/else to prevent dangling-else ambiguity
+zubaan DanglingElseAttempt {
+    kaam shuru() {
+        banao poora a = 1;
+        banao poora b = 2;
+        agar (a == 1)
+            agar (b == 2)
+                likho("both");
+            warna
+                likho("which agar?");
+    }
+}

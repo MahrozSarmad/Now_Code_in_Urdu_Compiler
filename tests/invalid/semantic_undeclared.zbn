@@ -1,0 +1,7 @@
+# Invalid: Semantic error - variable used without prior declaration
+zubaan UndeclaredVar {
+    kaam shuru() {
+        total = 50; # Error: 'total' undeclared
+        likho(total);
+    }
+}

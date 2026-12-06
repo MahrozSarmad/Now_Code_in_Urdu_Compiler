@@ -1,0 +1,8 @@
+# Invalid: Assigning float to int without explicit cast
+zubaan TypeMismatch {
+    kaam shuru() {
+        banao poora x = 10;
+        x = 3.14159; # Error: cannot assign float 'asharia' to int 'poora' without explicit cast
+        likho(x);
+    }
+}

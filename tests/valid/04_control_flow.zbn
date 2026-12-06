@@ -1,0 +1,32 @@
+zubaan ControlFlow {
+    kaam shuru() {
+        banao poora score = 85;
+        agar (score >= 90) {
+            likho("Grade A");
+        } warna agar (score >= 80) {
+            likho("Grade B");
+        } warna agar (score >= 70) {
+            likho("Grade C");
+        } warna {
+            likho("Grade F");
+        }
+
+        banao poora count = 3;
+        jabtak (count > 0) {
+            likho("Countdown: ", count);
+            count -= 1;
+        }
+
+        banao poora key = 2;
+        chuno (key) {
+            surat 1:
+                likho("First");
+                roko;
+            surat 2:
+                likho("Second");
+                roko;
+            baaqi:
+                likho("Default");
+        }
+    }
+}

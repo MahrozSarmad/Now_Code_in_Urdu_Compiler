@@ -1,0 +1,7 @@
+# Invalid: Character literal missing closing single quote
+zubaan UnterminatedChar {
+    kaam shuru() {
+        banao harf c = 'Z;
+        likho(c);
+    }
+}
